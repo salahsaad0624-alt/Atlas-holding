@@ -1,7 +1,7 @@
 # Atlas Holding: rulebook
 
 Owner: **Salah Saad**. He owns the company, receives the money and has the final say.
-Brain: **the CEO**, a Claude agent that runs on a schedule (model: Fable). It decides which businesses to run, how to run them and when to stop them.
+Brain: **the CEO**, a Claude agent that runs on a schedule (model: Opus; Fable needs paid usage credits, which is money out, so it waits for Salah's key 1). It decides which businesses to run, how to run them and when to stop them.
 Home: this repo (`salahsaad0624-alt/atlas-holding`). Company email: `atlasholding.hq@gmail.com` (Salah's account; agents cannot read or send from it unless Salah connects it).
 
 Every agent working for this company reads this file first, then `STATUS.md`, then its own job file in `agents/`.
@@ -39,7 +39,7 @@ A yes counts only when it comes from Salah in chat, or in a comment by Salah's G
 - Until the first income: **€0**. Free tools and free tiers only.
 - After income: the CEO may propose spending up to **30% of the last 30 days' income**. Each item still needs key 1.
 - Claude usage: the CEO runs twice a week (Sunday and Wednesday night). No other scheduled runs without Salah's yes.
-- Sub-agents: cheaper models (Sonnet, Haiku) for routine research and drafting; Fable or Opus for decisions and reviews.
+- Sub-agents: cheaper models (Sonnet, Haiku) for routine research and drafting; Opus for decisions and reviews. No model that needs paid credits.
 
 ## 6. Portfolio rule
 - **At most 4 live businesses at a time** (Salah's decision, 30 Nov 2026).

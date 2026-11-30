@@ -45,7 +45,7 @@ Only money that Salah confirms, or that a payment platform the company uses show
 - Lead list of 2,973 Vlaams-Brabant companies from KBO open data (see the research file). The Excel file is on Salah's PC, not in this repo.
 
 ## Decisions
-- 30 Nov 2026: company founded as Atlas Holding. Rulebook agreed: 3 keys, €0 budget until income, max 4 live businesses, max 1 that needs Salah's meetings. CEO runs on Fable, twice a week.
+- 30 Nov 2026: company founded as Atlas Holding. Rulebook agreed: 3 keys, €0 budget until income, max 4 live businesses, max 1 that needs Salah's meetings. CEO runs twice a week on Opus (Fable needs paid usage credits, so it stays off until Salah decides to pay for it).
 
 ## Open items for Salah
 - (none yet; the CEO posts them on the Approvals issue)
