@@ -40,3 +40,8 @@ Sector ranking: 1) wholesalers and distributors (NACE 46), 2) small producers wi
 - Bespoke Automation (NL): API link from €1,500.
 - Codelines (BE): discovery sprint from €2,500.
 So €1,500 sells, but only as a fixed price for one concrete problem with a measurable time saving.
+
+## Lead list files (added 30 Nov 2026)
+- `data/leads-vlaams-brabant-2026-10.xlsx`: Salah's original workbook (tabs Uitleg, Samenvatting, Top 100, Alle bedrijven).
+- `data/leads-top100.csv` and `data/leads-all.csv`: the same rows as CSV, with the Score formula computed.
+- Contact fields come from the KBO and are the companies' own published details. Use them only for B2B outreach under rulebook section 4.
