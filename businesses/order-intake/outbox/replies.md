@@ -1,0 +1,55 @@
+# Reply templates (Dutch)
+
+Drafts for answers to leads. Each answer goes out only inside an approved batch ("send" from Salah). Adapt to what the lead wrote; never promise more than these texts.
+
+## A. Interested, no orders sent yet
+Onderwerp: Re: [onderwerp]
+
+Goedendag,
+
+Fijn dat u interesse hebt. Stuur gerust 3 tot 5 gewone bestellingen door als bijlage (pdf, Excel of doorgestuurde mails). Maak eerst namen, telefoonnummers en e-mailadressen van personen onleesbaar; bedrijfsnamen, productcodes en aantallen mogen blijven staan.
+
+Binnen twee weken krijgt u een Excel-bestand terug met elke orderregel ingevuld. Wat de AI niet zeker weet, staat gemarkeerd als "te controleren". Na de test verwijder ik uw bestellingen.
+
+Met vriendelijke groet,
+Salah Saad
+
+## B. Result of the free test
+Onderwerp: Re: [onderwerp] – resultaat test
+
+Goedendag,
+
+In bijlage vindt u het resultaat: [X] bestellingen, [Y] orderregels, waarvan [Z] gemarkeerd als "te controleren" ([korte reden]).
+
+Als dit bruikbaar lijkt, stel ik een kort gesprek van 30 minuten voor (telefoon of video). Dan bekijken we samen hoe dit in [systeem] kan landen en wat een pilot zou inhouden. Past [moment 1] of [moment 2]? Antwoord met het moment dat past en het nummer waarop ik u mag bellen; dan bel ik u op dat moment.
+
+Uw bestellingen en het resultaat verwijder ik nu uit mijn mailbox; na 30 dagen zijn ze ook uit de prullenbak gewist.
+
+Met vriendelijke groet,
+Salah Saad
+
+## C. Asks for the price
+Goedendag,
+
+Een pilot voor één orderstroom kost €1.500 excl. btw, vaste prijs. Voor de eerste twee klanten is dat €1.200, in ruil voor een korte case met de cijfers voor en na. Daarna €250 per maand voor beheer en ondersteuning, maandelijks opzegbaar. De gratis test is vrijblijvend.
+
+Met vriendelijke groet,
+Salah Saad
+
+(Prices from `offer.md`, CEO decision of 1 Dec. Like every reply, it goes out only inside a batch Salah sends. Call moments in template B: only in the proposed windows, 14 to 23 Dec late afternoon or Mon 4 Jan, never 8 to 20 Jan; the final message names every slot, so Salah's "send" is his choice.)
+
+Call moments, more rules:
+- Propose only moments that come after the next run following the send (batch sent on Sunday: moments from Friday on). The run that reads the lead's choice pushes Salah a notification and puts "Call: [company], [day time], [number]" as the first line of its final message.
+- If Salah's "send" comes so late that a moment is less than 2 days away, send the rest of the batch and hold that one email for the next batch.
+- The call number goes only into that chat message, never into log.csv or the repo (it is often a person's own number).
+
+## D. Not now / not interested
+Goedendag,
+
+Bedankt voor uw antwoord, dan laat ik u verder met rust. Veel succes!
+
+Met vriendelijke groet,
+Salah Saad
+
+## E. "Stop"
+No reply. Set `do_not_contact` to `yes` in `log.csv` the same run. After template D, do the same.
