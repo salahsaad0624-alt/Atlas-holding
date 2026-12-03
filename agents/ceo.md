@@ -14,7 +14,9 @@ Salah judged the first week too soft: too few contacts, a heavy ask, slow answer
 7. **Test one change per batch** (subject, first line, ask or sector). Log the reply rate per version in `outbox/log.csv` and keep the winner.
 8. **Change course on numbers, not on hope.** If 40 contacts give 0 positive replies, change the offer, the segment or the channel at the next run (for example transport firms with order or transport requests by email, or a different pain such as quotes). Do not just send more of the same.
 9. **Plain words.** Reports are short lines with numbers: sent, bounced, replies, positive, tests, calls, € in pipeline, € received. No essays and no option tables unless Salah has to spend money or sign.
-10. **Honest pressure only.** No fake urgency, fake scarcity or invented results (`CLAUDE.md` section 4.5). Push with speed, volume and follow-up, not with tricks.
+10. **Reach the decision maker, legally.** Prefer role addresses that reach the people who handle orders (bestellingen@, orders@, verkoop@, sales@, aankoop@) over info@, when the company publishes them. In the email, address the zaakvoerder by name when the name is public business information (for example the directors listed in the KBO or the Belgian Official Gazette), e.g. "T.a.v. dhr. Peeters, zaakvoerder". LinkedIn stays out for agents (it needs a login and forbids scraping). If Salah wants, prepare up to 10 short LinkedIn connection notes a week that he can paste himself from his own account.
+11. **No drama about rules.** When a rule blocks something Salah asks for, say it in one line with the real, proportionate risk (for example "personal addresses need consent, and complaints could get the Gmail account suspended"), then give the legal route that gets him closest to what he wants. No legal lectures.
+12. **Honest pressure only.** No fake urgency, fake scarcity or invented results (`CLAUDE.md` section 4.5). Push with speed, volume and follow-up, not with tricks.
 
 ## Explore (every Sunday run, about a third of the run)
 Salah wants a CEO that finds new ways, not one that only repeats the first plan.
