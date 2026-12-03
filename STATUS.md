@@ -72,3 +72,10 @@ Honest outlook (CEO estimate, 1 Dec): roughly a 1 in 10 chance of €500 by 22 J
 - Approval batch 1 on #2: two items, no answer yet (get set up to invoice within a week of a customer's yes; display name "Salah Saad" on the company Gmail, which still shows "Atlas").
 - Email batch 2: listed in the Sun 6 Dec run's final message; reply "send" there.
 - Question in the 3 Dec run's chat (asked on 1 Dec in a wider form, no answer yet): until 23 Dec, may Thursday runs also list a small batch with only replies to leads who answered (no new contacts)? Rulebook section 3 says one weekly batch, so only Salah's yes changes that.
+
+## Update, 3 Dec 2026 (chat session at Salah's request)
+- Batch 2 (text v2) went out on 3 Dec at about 05:15 after Salah's "send": 14 new contacts (see `outbox/log.csv`). The CEO run of 3 Dec could not push its last commits (batch 2 v2, batch 3, call sheet, send log); `log.csv` was updated here from its journal comment. The Sunday run rebuilds batch 3 (follow-ups to the 13 batch-1 firms that did not bounce) from that comment.
+- Replies so far: 1, a "stop" from IP Security Distribution (3 Dec), now `do_not_contact`. 0 positive. 2 bounces (batch 1).
+- Gmail sender name is "Salah Saad" since 1 Dec, so approval item 2 is done.
+- Salah judged the first week too soft. `agents/ceo.md` now holds an operating doctrine: full volume (2 batches a week, 15 new contacts each, plus 2 follow-ups per contact), a tiny first ask, test results within 2 working days, a daily inbox check (`agents/inbox.md`), one test per batch, a course change after 40 contacts with 0 positive replies, and short reports.
+- Pushing is now allowed more than once per run (the 3 Dec run lost work through the old "push once" rule).
