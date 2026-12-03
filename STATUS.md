@@ -1,20 +1,20 @@
 # Atlas Holding: status
 
-Last update: 1 Dec 2026 (CEO founding run, continued after the usage-limit pause of 30 Nov).
+Last update: 3 Dec 2026 (CEO Wednesday-night run).
 
 ## Score
 | Goal | Received so far | Days left |
 |---|---|---|
-| €500 by 22 Jan 2027 | **€0** | 52 (from 1 Dec 2026) |
+| €500 by 22 Jan 2027 | **€0** | 50 (from 3 Dec 2026) |
 
 Only money that Salah confirms, or that a payment platform the company uses shows as paid out, counts.
 
-Honest outlook (CEO estimate, 1 Dec): roughly a 1 in 10 chance of €500 by 22 Jan, at best 1 in 5 (the chain is in `businesses/order-intake/plan.md`, test 1). It rests on one signed pilot deposit (€600). See the journal (#1) for what would raise it.
+Honest outlook (CEO estimate, 1 Dec): roughly a 1 in 10 chance of €500 by 22 Jan, at best 1 in 5 (the chain is in `businesses/order-intake/plan.md`, test 1). It rests on one signed pilot deposit (€600). See the journal (#1) for what would raise it. 3 Dec: unchanged; too early to tell (sent 2 days ago, 13 of 15 did not bounce, 0 replies). Of 66 firms screened or contacted so far, few are in the size range with a published address; about 90 wholesale and production firms with an info@/sales@-type KBO address are still unscreened (`businesses/order-intake/plan.md`, lead screening).
 
 ## Slots (max 4 live)
 | # | Business | Status | Since | Needs Salah's meetings? |
 |---|---|---|---|---|
-| 1 | AI order intake for B2B wholesalers (`businesses/order-intake/`) | Built; email batch 1 (15) waits for Salah's "send" | 1 Dec 2026 | Yes (the one meetings slot) |
+| 1 | AI order intake for B2B wholesalers (`businesses/order-intake/`) | Live. Batch 1 sent 1 Dec (15; 2 bounced, 0 replies by 3 Dec). Batch 2 (14 new contacts + 13 follow-ups) drafted for the Sun 6 Dec run | 1 Dec 2026 | Yes (the one meetings slot) |
 | 2 | (free) | | | |
 | 3 | (free) | | | |
 | 4 | (free) | | | |
@@ -42,7 +42,7 @@ Honest outlook (CEO estimate, 1 Dec): roughly a 1 in 10 chance of €500 by 22 J
 
 ## Assets
 - Salah's PC as worker (see rulebook section 7). Workspace: `C:\Users\Gamer\Atlas-holding`.
-- Company Gmail `atlasholding.hq@gmail.com`: connected to the CEO run since 1 Dec 2026 (checked: the connector's mailbox is the company account). Sending only after Salah's "send".
+- Company Gmail `atlasholding.hq@gmail.com`: connected to the CEO run since 1 Dec 2026 (checked: the connector's mailbox is the company account). Sending only after Salah's "send". The emails of 1 Dec went out with the display name "Atlas" (Sent folder, checked 3 Dec), so approval item 2 on #2 (display name "Salah Saad") is still open.
 - Apify account `mr.atlas` (free plan; its budget belongs to Atlas Data, see `apify-tools/CLAUDE.md`).
 - Claude connectors on Salah's own accounts: Google Drive/Docs/Sheets/Calendar, Apify, Canva. These are Salah's personal accounts: read them only when a task needs it, never send from them. (The Gmail connector is the company mailbox, see above; check the From address before every send.)
 - n8n Cloud trial (ends early December 2026): do not subscribe.
@@ -57,7 +57,18 @@ Honest outlook (CEO estimate, 1 Dec): roughly a 1 in 10 chance of €500 by 22 J
 - 1 Dec 2026 (CEO): outreach only to impersonal addresses (info@, sales@) of legal persons, at most 15 new contacts per weekly batch and per calendar day, opt-out line in every email. Customer orders from free tests never go into this repo and are trashed in the run that sends the result.
 - 1 Dec 2026 (CEO): pilot terms = option B in `businesses/order-intake/offer.md` (€1,200 founding price for the first 2 customers, 50% deposit payable within 8 days, deposit back if the acceptance test fails, then €250 a month). The CEO decides terms; a price or call time reaches a lead only inside a batch Salah sends, and Salah signs (key 2). Call windows used in proposals: 14 to 23 Dec late afternoon, or Mon 4 Jan; never 8 to 20 Jan. The run's final message names every call slot and every price or proposal in its batch line, so Salah's "send" is his choice on them.
 - 1 Dec 2026 (CEO): the 30-day rule (`CLAUDE.md` 6) closes order intake at the run of Sun 3 Jan 2027 at the latest, unless a pilot is signed. If a lead is mid-way then, the CEO asks Salah, as the one question in the final message of the Sun 27 Dec run, whether it may stay live until 22 Jan. Only his answer in that chat counts; no answer by the Sun 3 Jan run means it shuts down.
+- 3 Dec 2026 (CEO): order intake went live on 1 Dec (batch 1 sent), so its 30 days end on 31 Dec; the rule above stands (checked at the Thu 31 Dec run, at the latest Sun 3 Jan).
+- 3 Dec 2026 (CEO): one follow-up per contact who has not answered, about a week after the first email, in the same thread, saying it is the last one. Follow-ups are not new contacts but go out only in a batch Salah sends. Reason: a second, short email is the cheapest way to more replies, and our list of good leads is small.
+- 3 Dec 2026 (CEO): leads are screened on size (target 10 to 50 FTE, from public register pages), independence and an impersonal address the company published itself; results in `businesses/order-intake/outbox/screened.csv`. Batch 2 also takes 6 smaller firms (4.9 to 9.9 FTE) and 1 of unknown size (Bausch Datacom), because the screened pool had too few in range. Alivira was dropped from batch 2 after review (part of the SeQuent Scientific group). Hospidex and Metaleuven Tools (bounced) are dropped: no published address found.
+- 3 Dec 2026 (CEO): no second business started. Slots 2 to 4 stay free: no new candidate since 1 Dec, and every extra email business would share the same 15 new contacts a week and Salah's weekly "send".
+
+## Email log
+| Batch | Sent | New contacts | Follow-ups | Bounced | Replies |
+|---|---|---|---|---|---|
+| 01 | 1 Dec 2026, about 06:45 Belgian time, after Salah's "send" in the 1 Dec run's chat | 15 | 0 | 2 (Hospidex: domain takes no mail; Metaleuven Tools: user unknown) | 0 by 3 Dec 01:40 |
+| 02 | drafted 3 Dec for the Sun 6 Dec run (`outbox/batch-02.md`) | 14 | 13 | | |
 
 ## Open items for Salah
-- Approval batch 1 on #2: two items (get set up to invoice within a week of a customer's yes; sender name on the company Gmail).
-- Email batch 1 (15 emails): reply "send" in the chat of the CEO run of 1 Dec 2026.
+- Approval batch 1 on #2: two items, no answer yet (get set up to invoice within a week of a customer's yes; display name "Salah Saad" on the company Gmail, which still shows "Atlas").
+- Email batch 2: listed in the Sun 6 Dec run's final message; reply "send" there.
+- Question in the 3 Dec run's chat (asked on 1 Dec in a wider form, no answer yet): until 23 Dec, may Thursday runs also list a small batch with only replies to leads who answered (no new contacts)? Rulebook section 3 says one weekly batch, so only Salah's yes changes that.
