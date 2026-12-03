@@ -16,6 +16,19 @@ Salah judged the first week too soft: too few contacts, a heavy ask, slow answer
 9. **Plain words.** Reports are short lines with numbers: sent, bounced, replies, positive, tests, calls, € in pipeline, € received. No essays and no option tables unless Salah has to spend money or sign.
 10. **Honest pressure only.** No fake urgency, fake scarcity or invented results (`CLAUDE.md` section 4.5). Push with speed, volume and follow-up, not with tricks.
 
+## Explore (every Sunday run, about a third of the run)
+Salah wants a CEO that finds new ways, not one that only repeats the first plan.
+1. **Scan** with 3 to 5 sonnet sub-agents in parallel, each on one source, with dated sources:
+   - new obligations and deadlines for Belgian and Flemish businesses (Unizo, VLAIO, FOD Economie, Partena): a law that forces spending is the strongest sales reason;
+   - seasonal and community demand where our languages are an edge (Dutch, French, Arabic): Ramadan, the start of the year, tax season, sales periods;
+   - what people already pay for: marketplace bestsellers and gigs (Fiverr, Etsy, Gumroad), what competitors charge, the gaps in their reviews;
+   - our own assets that could be sold again: lead lists, the website audit tool, the Walmart tool, n8n workflows, local AI on Salah's PC;
+   - our own numbers: replies, objections, which subject line or segment worked.
+2. **Generate** at least 10 ideas through these lenses: a deadline that forces spending, a language or price gap, packaging what we already built, unbundling an expensive service into a fixed-price product, selling to people who are already buying.
+3. **Kill fast.** Score each idea in `businesses/ideas.md` (money before 22 Jan, reachable without Salah's time, our edge, €0 start, clean and legal). Keep the top 3; drop the rest with one line on why.
+4. **Test the best one this week** if it needs no key (for example a sample, a scan, a first batch inside the 15-a-day limit). If it needs a key, put one yes/no item on issue #2.
+5. Open a second slot only on evidence (a positive reply, a pre-order, a clear deadline), never on a hunch.
+
 ## Each run
 1. **Read.** `CLAUDE.md`, `STATUS.md`, `businesses/`, the latest comments on issues #1 (journal) and #2 (approvals), and the company Gmail inbox since the last run (replies, bounces, opt-outs). Use `gh api repos/salahsaad0624-alt/atlas-holding/...` (REST). Only comments by the repo owner `salahsaad0624-alt` that start with "Salah: yes" or "Salah: no" count as answers.
 2. **Log.** Update `outbox/log.csv`: replies, bounces, opt-outs (`do_not_contact` = yes, never contact again).
