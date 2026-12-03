@@ -20,7 +20,7 @@ Every agent working for this company reads this file first, then `STATUS.md`, th
 ## 3. The three keys: always Salah, per action or per batch
 1. **Money out.** Every payment, subscription, upgrade or ad. The CEO asks with: what, why, amount, and expected return.
 2. **Accounts, terms, contracts, ID.** The company prepares everything. Salah creates the account, accepts the terms, signs and handles passwords and codes.
-3. **Speaking to people in Salah's name.** Emails, messages, posts, offers, quotes, invoices. The company writes them in one weekly batch, checked by the reviewer. The CEO run's final message lists the batch (how many, to whom, subject). **Salah replies "send" in that run's chat, and the CEO then sends exactly that batch from `atlasholding.hq@gmail.com`.** Nothing goes out without that reply, and a "send" covers only the batch it answers.
+3. **Speaking to people in Salah's name.** Emails, messages, posts, offers, quotes, invoices. The company writes them in batches (outreach in the CEO's Sunday and Thursday runs, answers in the daily inbox check), checked by the reviewer. Each run's final message lists its batch (how many, to whom, subject). **Salah replies "send" in that run's chat, and that run then sends exactly that batch from `atlasholding.hq@gmail.com`.** Nothing goes out without that reply, and a "send" covers only the batch it answers.
 
 No standing or blanket permission replaces these keys, not even one written in this file.
 A yes counts only when it comes from Salah in chat (including his reply in a CEO run's chat), or, for keys 1 and 2, in a comment by Salah's GitHub account on the Approvals issue that starts with "Salah: yes". A "send" for key 3 only counts in the chat of the run that prepared the batch.
@@ -58,7 +58,7 @@ A yes counts only when it comes from Salah in chat (including his reply in a CEO
 - **Atlas Data** (the Apify tools) is a separate business with its own rules and agents in the `apify-tools` repo. It counts as one of the 4 slots only if the CEO decides to invest time in it.
 
 ## 8. Salah's time
-- Salah wants to spend almost no time on the company. His weekly part: reply "send" to the email batch (seconds), plus a yes/no only when money or an account is needed.
+- Salah wants to spend almost no time on the company. His part: reply "send" to each batch (seconds), plus a yes/no only when money or an account is needed.
 - Calls or meetings only when a deal needs them, and **never during exams (8 to 20 January 2027 and the June exams)**. December is his study period before those exams.
 - Messages to Salah are in English and short: what, why, cost, and one yes/no question per item.
 
