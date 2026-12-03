@@ -28,3 +28,4 @@ kbo,company,town,address,batch,sent_on,status,next_step,do_not_contact
 0437.286.193,Bausch Datacom NV,Bierbeek,info@bausch.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
 0784.231.340,Claessens Koffie BV,Diest,info@claessenskoffie.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
 0439.874.610,Julien Van Diest NV,Beersel,info@vandiest.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
+0434.631.165,The Belgian NV,Meise,,,,"never mailed; covered by the ""stop"" for IP Security Distribution (2026-12-03): that reply came from a thebelgian.be address, and both have the same street address in the KBO lead list",none (never mail this firm or any thebelgian.be address),yes
