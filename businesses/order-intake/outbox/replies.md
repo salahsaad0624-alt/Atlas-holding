@@ -7,9 +7,9 @@ Onderwerp: Re: [onderwerp]
 
 Goedendag,
 
-Fijn dat u interesse hebt. Stuur gerust 3 tot 5 gewone bestellingen door als bijlage (pdf, Excel of doorgestuurde mails). Maak eerst namen, telefoonnummers en e-mailadressen van personen onleesbaar; bedrijfsnamen, productcodes en aantallen mogen blijven staan.
+Fijn dat u interesse hebt. Stuur gerust één gewone bestelling door als antwoord op deze mail (pdf, Excel of een doorgestuurde mail; meer mag ook, tot vijf). Maak eerst namen, telefoonnummers en e-mailadressen van personen onleesbaar; bedrijfsnamen, productcodes en aantallen mogen blijven staan.
 
-Binnen twee weken krijgt u een Excel-bestand terug met elke orderregel ingevuld. Wat de AI niet zeker weet, staat gemarkeerd als "te controleren". Na de test verwijder ik uw bestellingen.
+Binnen twee werkdagen krijgt u een Excel-bestand terug met elke orderregel ingevuld. Wat de AI niet zeker weet, staat gemarkeerd als "te controleren". Na de test verwijder ik uw bestellingen.
 
 Met vriendelijke groet,
 Salah Saad
@@ -35,6 +35,8 @@ Een pilot voor één orderstroom kost €1.500 excl. btw, vaste prijs. Voor de e
 
 Met vriendelijke groet,
 Salah Saad
+
+(Turnaround: "binnen twee werkdagen" since batch 03 (6 Dec, `agents/ceo.md` doctrine 4). It holds only if the daily inbox check extracts the order the working day it arrives and Salah says "send" that day; if a result will be late, say so in a one-line reply the same day, never promise a new date we cannot keep. For transport firms (text v3t), use "transportopdracht" and "regels voor uw planning" instead of "bestelling" and "orderregels".)
 
 (Prices from `offer.md`, CEO decision of 1 Dec. Like every reply, it goes out only inside a batch Salah sends. Call moments in template B: only in the proposed windows, 14 to 23 Dec late afternoon or Mon 4 Jan, never 8 to 20 Jan; the final message names every slot, so Salah's "send" is his choice.)
 

@@ -1,31 +1,53 @@
-kbo,company,town,address,batch,sent_on,status,next_step,do_not_contact
-0437.769.314,Colosseum NV,Tienen,info@colosseum.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0400.695.221,Pardaen NV,Kampenhout,info@pardaen.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0403.556.028,Cibo NV,Haacht,info@cibo.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0408.257.756,C.O.G.A.M. NV,Sint-Pieters-Leeuw,info@cogam.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0426.779.313,Gebr. Hermans NV,Londerzeel,info@gebr-hermans.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0442.014.647,Hospidex NV,Tienen,info@h-w.be,01,2026-12-01,bounced 2026-12-01 (domain h-w.be accepts no mail),dropped 3 Dec: no address published by the company found (see screened.csv),
-0834.625.909,Knapen BV,Bekkevoort,info@gereedschappenknapen.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0427.104.262,C.R.V. Corthouts NV,Diest,info@belkorn.com,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0413.305.122,Kartonnage Geyskens NV,Aarschot,info@kartonnage-geyskens.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0419.965.458,D.D.G. NV,Leuven,info@ddg.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0463.676.034,Mushroom City BV,Tielt-Winge,info@mushroomcity.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0452.474.316,Biographic BV,Diest,info@biographic.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0841.569.723,Industrial Packaging Materials BV,Rotselaar,info@i-p-m.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0459.325.979,Meuleman Bouwmaterialen NV,Grimbergen,info@meuleman-bouwmaterialen.be,01,2026-12-01,"sent, no reply by 2026-12-03",follow-up 1 in batch 03 (Sun 6 Dec),
-0805.623.008,Metaleuven Tools NV,Leuven,info@metaleuven-tools.be,01,2026-12-01,bounced 2026-12-01 (550 user unknown),dropped 3 Dec: no address published by the company found (see screened.csv),
-0435.594.732,Roomcentrale Driesen NV,Begijnendijk,info@driesen.biz,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0407.821.355,Molens Dedobbeleer NV,Halle,info@dedobbeleermills.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0894.044.149,Charling BV,Asse,info@deldiche.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0403.451.605,Krautli NV,Dilbeek,contact@krautli.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0400.000.977,Unil Lubricants NV,Sint-Pieters-Leeuw,info@unil.com,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0438.082.583,Sico NV,Merchtem,info@sico-inks.com,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0437.696.365,Derametal BV,Asse,info@derametal.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0563.699.662,IP Security Distribution NV,Meise,info@ipsecuritydistribution.be,02,2026-12-03,"replied ""stop"" on 2026-12-03 (opt-out)",none,yes
-0423.835.758,Carveen BV,Dilbeek,info@carveen.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0411.094.413,Bintz Technics NV,Zaventem,info@bintz.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0446.021.836,Refacom NV,Beersel,info@refacom.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0437.286.193,Bausch Datacom NV,Bierbeek,info@bausch.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0784.231.340,Claessens Koffie BV,Diest,info@claessenskoffie.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0439.874.610,Julien Van Diest NV,Beersel,info@vandiest.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-03 12:00",follow-up 1 on or after 2026-12-07,
-0434.631.165,The Belgian NV,Meise,,,,"never mailed; covered by the ""stop"" for IP Security Distribution (2026-12-03): that reply came from a thebelgian.be address, and both have the same street address in the KBO lead list",none (never mail this firm or any thebelgian.be address),yes
+kbo,company,town,address,batch,sent_on,status,next_step,do_not_contact,version,channel
+0437.769.314,Colosseum NV,Tienen,info@colosseum.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0400.695.221,Pardaen NV,Kampenhout,info@pardaen.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0403.556.028,Cibo NV,Haacht,info@cibo.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0408.257.756,C.O.G.A.M. NV,Sint-Pieters-Leeuw,info@cogam.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0426.779.313,Gebr. Hermans NV,Londerzeel,info@gebr-hermans.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0442.014.647,Hospidex NV,Tienen,info@h-w.be,01,2026-12-01,bounced 2026-12-01 (domain h-w.be accepts no mail),dropped 3 Dec: no address published by the company found (see screened.csv),,v1,email
+0834.625.909,Knapen BV,Bekkevoort,info@gereedschappenknapen.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0427.104.262,C.R.V. Corthouts NV,Diest,info@belkorn.com,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0413.305.122,Kartonnage Geyskens NV,Aarschot,info@kartonnage-geyskens.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0419.965.458,D.D.G. NV,Leuven,info@ddg.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0463.676.034,Mushroom City BV,Tielt-Winge,info@mushroomcity.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0452.474.316,Biographic BV,Diest,info@biographic.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0841.569.723,Industrial Packaging Materials BV,Rotselaar,info@i-p-m.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0459.325.979,Meuleman Bouwmaterialen NV,Grimbergen,info@meuleman-bouwmaterialen.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
+0805.623.008,Metaleuven Tools NV,Leuven,info@metaleuven-tools.be,01,2026-12-01,bounced 2026-12-01 (550 user unknown),dropped 3 Dec: no address published by the company found (see screened.csv),,v1,email
+0435.594.732,Roomcentrale Driesen NV,Begijnendijk,info@driesen.biz,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0407.821.355,Molens Dedobbeleer NV,Halle,info@dedobbeleermills.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0894.044.149,Charling BV,Asse,info@deldiche.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0403.451.605,Krautli NV,Dilbeek,contact@krautli.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0400.000.977,Unil Lubricants NV,Sint-Pieters-Leeuw,info@unil.com,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0438.082.583,Sico NV,Merchtem,info@sico-inks.com,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0437.696.365,Derametal BV,Asse,info@derametal.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0563.699.662,IP Security Distribution NV,Meise,info@ipsecuritydistribution.be,02,2026-12-03,"replied ""stop"" on 2026-12-03 (opt-out)",none,yes,v2,email
+0423.835.758,Carveen BV,Dilbeek,info@carveen.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0411.094.413,Bintz Technics NV,Zaventem,info@bintz.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0446.021.836,Refacom NV,Beersel,info@refacom.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0437.286.193,Bausch Datacom NV,Bierbeek,info@bausch.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0784.231.340,Claessens Koffie BV,Diest,info@claessenskoffie.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0439.874.610,Julien Van Diest NV,Beersel,info@vandiest.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
+0434.631.165,The Belgian NV,Meise,,,,"never mailed; covered by the ""stop"" for IP Security Distribution (2026-12-03): that reply came from a thebelgian.be address, and both have the same street address in the KBO lead list",none (never mail this firm or any thebelgian.be address),yes,,
+0849.506.303,United Contractors Team BV,Aarschot,info@uct.eu,03,,"drafted 2026-12-06, waits for Salah's ""send""",send with batch 03,,v3,email
+0413.916.717,Drukkerij Atlanta NV,Diest,info@drukkerijatlanta.be,03,,"drafted 2026-12-06, waits for Salah's ""send""",send with batch 03,,v3,email
+0457.067.364,Jef Casteels & C° NV,Aarschot,info@casteelsnv.be,03,,"drafted 2026-12-06, waits for Salah's ""send""",send with batch 03,,v3,email
+0447.057.855,B.B. Trans BV,Holsbeek,info@bbtrans.be,03,,"drafted 2026-12-06, waits for Salah's ""send""",send with batch 03,,v3t,email
+0400.667.111,Algemeen Baanvervoer Fr. en G. De Smedt NV,Meise,info@transdesmedt.be,03,,"drafted 2026-12-06, waits for Salah's ""send""",send with batch 03,,v3t,email
+0883.235.577,Transport T.D.M BV,Dilbeek,info@transporttdm.be,03,,"drafted 2026-12-06, waits for Salah's ""send""",send with batch 03,,v3t,email
+0455.423.512,Benelux Logistiek BV,Dilbeek,info@beneluxtrans.be,03,,"drafted 2026-12-06, waits for Salah's ""send""",send with batch 03,,v3t,email
+0474.018.610,Yaro BV,Dilbeek,info@beneluxtrans.be,,,never mailed separately: same address and directors as Benelux Logistiek (batch 03),none; the Benelux Logistiek email covers it,,,
+0437.769.314,Colosseum NV,Tienen,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0400.695.221,Pardaen NV,Kampenhout,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0403.556.028,Cibo NV,Haacht,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0426.779.313,Gebr. Hermans NV,Londerzeel,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0834.625.909,Knapen BV,Bekkevoort,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0427.104.262,C.R.V. Corthouts NV,Diest,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0419.965.458,D.D.G. NV,Leuven,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0463.676.034,Mushroom City BV,Tielt-Winge,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0459.325.979,Meuleman Bouwmaterialen NV,Grimbergen,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0435.594.732,Roomcentrale Driesen NV,Begijnendijk,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0407.821.355,Molens Dedobbeleer NV,Halle,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0894.044.149,Charling BV,Asse,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0403.451.605,Krautli NV,Dilbeek,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin
+0438.082.583,Sico NV,Merchtem,,li-2026-12-06,,"LinkedIn note prepared 2026-12-06 for the zaakvoerder (name kept out of this public repo), waits for Salah",Salah connects and pastes the note; log acceptance and answers here,,li1,linkedin

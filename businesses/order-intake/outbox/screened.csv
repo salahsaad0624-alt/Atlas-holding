@@ -52,3 +52,96 @@ kbo,company,checked_on,result,reason
 0441.561.618,Houthandel Van Hemelrijck,2026-12-03,excluded,7.7 FTE; no address
 0432.284.161,Bouwcentrale De Doncker,2026-12-03,excluded,"88.4 FTE, too large"
 0429.977.541,Demagro,2026-12-03,excluded,electro retail shop
+0882.765.326,SANIFORT PHARMA,2026-12-06,excluded,"1 FTE (companyweb.be 2025); 1 FTE (2025), micro; too small though wholesale fits"
+0432.766.389,EJ PRODUCTS,2026-12-06,excluded,1 FTE (busibee.be (year n/a)); 1 FTE; too small
+0459.054.874,R.M.G. FASHION FRAMES,2026-12-06,excluded,2.4 FTE (busibee.be 2025); 2.4 FTE; too small
+0413.916.717,DRUKKERIJ ATLANTA,2026-12-06,picked batch 03,"14.7 FTE (busibee.be (latest accounts)); 14.7 FTE, no group seen, but job printer so weaker fit"
+0451.027.234,BACKX RAAMINDUSTRIE,2026-12-06,excluded,"7 FTE (busibee.be (year n/a)); 7 FTE, below range; mixed installer"
+0474.059.190,ATLANTA PRINTING,2026-12-06,excluded,6.7 FTE (busibee.be 2024-25); 6.7 FTE; too small
+0533.711.618,TEONIA,2026-12-06,spare,FTE unknown and ownership unverified; plausible B2B maker
+0440.561.330,ALLPRINT,2026-12-06,excluded,5 FTE (busibee.be (year n/a)); 5 FTE; too small
+0535.751.289,BRUSSELEK,2026-12-06,excluded,4.7 FTE (companyweb.be 2026); 4.7 FTE; too small
+0755.728.780,BRICO MAT GABRIEL,2026-12-06,spare,"9.2 FTE (busibee.be (year n/a)); 9.2 FTE, independent; fit mixed with retail counter sales"
+1017.353.717,COMPAGNON PIZZAIOLO,2026-12-06,excluded,"Brand new startup, no size data, tiny; contact@ address"
+0413.830.605,MOEYERSONS,2026-12-06,spare,"25.7 FTE (companyweb 2025), no group seen; but it builds truck bodies to order, few large custom orders, so weak fit for order intake"
+0430.696.628,RIDEAUPRESS,2026-12-06,spare,"8.4 FTE (busibee.be (year n/a)); 8.4 FTE, B2B production"
+0478.659.069,TIP TOP PRINT,2026-12-06,excluded,"1.5 FTE (busibee.be); 1.5 FTE; too small, retail"
+0741.572.621,Woti,2026-12-06,excluded,1 FTE (companyweb.be 2025); 1 FTE; too small
+0777.741.446,SWOOKIES,2026-12-06,excluded,6.8 FTE (busibee.be 2025); 6.8 FTE; too small
+1006.896.820,FS FOOD,2026-12-06,excluded,5.6 FTE (busibee.be 2025); 5.6 FTE; too small
+0415.485.147,Liften Vanheylen Ascenseurs,2026-12-06,excluded,2 FTE (busibee.be); 2 FTE; not wholesale
+0439.914.497,EURO - CABLAGE,2026-12-06,excluded,0.9 FTE (companyweb.be 2024); 0.9 FTE; KBO address is accounting
+0876.998.081,ORTALDRAPE,2026-12-06,spare,FTE unknown; B2B fit unclear
+0550.572.295,Nanoskin,2026-12-06,excluded,1 FTE (busibee.be 2025); 1 FTE; too small
+0699.812.339,We Sell Our Furniture,2026-12-06,spare,"14.2 FTE (busibee, year not shown); fit unverified, may sell to consumers"
+0787.538.743,A&H,2026-12-06,excluded,3 FTE (busibee.be); 3 FTE; too small
+1005.251.283,DAL42,2026-12-06,excluded,"Startup, no size data, no web page found"
+1010.981.708,Elna,2026-12-06,excluded,1 FTE (busibee.be 2025); 1 FTE; too small
+0682.613.942,MAJU BOIS,2026-12-06,excluded,4.7 FTE (companyweb.be 2025); 4.7 FTE; too small
+0743.740.966,360° ENTREPRISE,2026-12-06,excluded,"no size shown, started 2020, tiny"
+0779.330.761,BOLIS CONSTRUCT,2026-12-06,excluded,2.5 FTE (busibee.be); 2.5 FTE; too small
+1007.227.709,TIP TOP POSE,2026-12-06,excluded,Bankrupt per busibee
+0425.052.218,HYDROKO,2026-12-06,spare,8 FTE (busibee.be company page (year not shown)); 8 FTE (spare band); no parent seen; B2B maker of smart water meters; own site not found in search so KBO address kept
+0477.957.206,Centho 't SAS,2026-12-06,excluded,4.5 FTE (busibee.be company page (year not shown)); Only 4.5 FTE (below 8)
+0845.577.011,Itémedical,2026-12-06,excluded,2.8 FTE (busibee.be (FY2025 data page)); Only 2.8 FTE; also lists holding-company activity
+0428.587.768,MA Precision,2026-12-06,excluded,7.1 FTE (busibee/companyweb 2025); 7.1 FTE in 2025 (below 8)
+0457.067.364,JEF CASTEELS & C°,2026-12-06,picked batch 03,13.4 FTE (busibee.be company page (year not shown)); metal doors and windows plus building-materials wholesale; independence and order channel not confirmed on own site (could not fetch); picked by the CEO because the pool is thin
+0895.962.868,INNOVATIEVE PRODUKTEN,2026-12-06,excluded,0.5 FTE (busibee.be company page (year not shown)); 0.5 FTE; one-man firm
+0752.631.413,Optimal Control,2026-12-06,excluded,unknown FTE (busibee.be (no FTE shown)); Looks like a podiatry practice with retail; not wholesale; FTE unknown
+0473.187.081,AANHANGWAGENS VERMEIR FRANK,2026-12-06,excluded,"3 FTE (busibee.be company page (year not shown)); 3 FTE; KBO address is an accounting mailbox, not an order address"
+0545.746.744,LUCIOX,2026-12-06,excluded,0.5 FTE (busibee.be company page (year not shown)); 0.5 FTE
+1011.839.662,IZOHOME,2026-12-06,excluded,"unknown FTE (busibee.be (no FTE shown)); Company 2 years old, no staff data, mixed retail/construction/development; too small and unclear"
+1019.855.921,AXEMED,2026-12-06,excluded,1 FTE (busibee.be company page (year not shown)); 1 FTE; founded 2025
+0417.295.186,Ateliers Bonte,2026-12-06,excluded,"14 FTE (busibee.be company page (year not shown)); Closing after 119 years (owner retiring, last orders in 3-4 months per made-in.be Dec 2026)"
+0444.630.182,PLAQUETTE-EXPRESS,2026-12-06,excluded,0.3 FTE (companyweb.be FY2025); 0.3 FTE; service firm
+0849.506.303,United Contractors Team,2026-12-06,picked batch 03,"23.3 FTE (busibee.be company page (year not shown)); 23.3 FTE; no parent seen; B2B machining; busibee lists a July 2026 restructuring notice (merger, division or transfer); not checked further; picked anyway, a bounce or a reply will tell"
+0762.982.697,UGANI PROSTHETICS,2026-12-06,excluded,3.5 FTE (busibee.be company page (year not shown)); 3.5 FTE; startup
+0462.620.021,VAN SINAY,2026-12-06,excluded,5 FTE (busibee.be company page (year not shown)); 5 FTE; dealer with car retail
+0402.315.220,Reparad,2026-12-06,excluded,3.9 FTE (busibee.be company page (year not shown)); 3.9 FTE; domain frigocore.be
+0437.560.169,DATABURO,2026-12-06,excluded,7 FTE (busibee.be company page (year not shown)); 7 FTE (below 8); project work
+0467.026.294,SERRURERIE CASIER,2026-12-06,excluded,4.4 FTE (companyweb.be 2025); 4.4 FTE
+0885.745.206,M.I.B.A,2026-12-06,excluded,"50.8 FTE (companyweb 2025), just above range; doors and windows for consumers, weak fit"
+0506.689.101,AUGIO,2026-12-06,excluded,1 FTE (busibee.be company page (year not shown)); 1 FTE; jewellery retail
+0752.687.633,STIELATELIER,2026-12-06,excluded,2 FTE (busibee.be company page (year not shown)); 2 FTE
+0791.850.689,FORCEBIT,2026-12-06,spare,unknown FTE (busibee.be (no FTE shown)); FTE unknown; young firm likely small; low priority
+0761.467.321,MEUBELARK,2026-12-06,excluded,1 FTE (companyweb.be FY2025); 1 FTE
+0568.721.589,EVN79,2026-12-06,excluded,"unknown FTE (busibee.be (no FTE shown)); Construction contractor, not order flow; KBO address is accounting@"
+0713.979.089,Inox Zwembaden B.art,2026-12-06,excluded,4.8 FTE (busibee.be company page (year not shown)); 4.8 FTE; project builder
+0779.257.220,STONE HALL,2026-12-06,excluded,2 FTE (busibee.be company page (year not shown)); 2 FTE
+0779.356.990,ARMATIS,2026-12-06,excluded,"14.8 FTE (busibee.be company page (year not shown)); 14.8 FTE but construction contractor (project quotes, not repeat orders); ownership unclear"
+0753.667.630,Sidra International Food,2026-12-06,excluded,3 FTE (busibee.be company page (year not shown)); 3 FTE
+0403.567.906,HEROES EN C°,2026-12-06,excluded,transport: 7.1 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE and not mainly a haulier
+0414.684.896,Rayden,2026-12-06,spare,"transport: 43.8 FTE (busibee, year not shown); no website; removals code suggests a mover, fit unclear"
+0448.357.358,VERVOER TRANSMET,2026-12-06,excluded,transport: 75.3 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); >60 FTE
+0826.216.306,TREKELS J.,2026-12-06,excluded,transport: unknown FTE (busibee.be (no staff data)); FTE unknown and mixed construction firm
+0402.607.804,Transport Marcel Depaire,2026-12-06,excluded,transport: 133.6 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); Too large and part of a group
+0421.412.243,ARNAUTS GASTRANSPORT,2026-12-06,excluded,transport: 6.8 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
+0447.057.855,B.B. TRANS,2026-12-06,picked batch 03,transport: 21 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); Fit and channel unverified on own site
+0474.018.610,YARO,2026-12-06,covered,transport: same address and directors as Benelux Logistiek (picked batch 03); never mailed separately
+0400.667.111,ALGEMEEN BAANVERVOER FR. en G. DE SMEDT,2026-12-06,picked batch 03,"transport: 10.3 FTE (busibee.be company page, 2025 (9 FTE 2024)); Just above 10 FTE; second KBO address is an old mobistar one, ignore"
+0431.889.827,EMMERECHTS EN ZONEN,2026-12-06,excluded,"transport: 7 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE, demolition firm"
+0875.487.851,B & S TRANSPORT,2026-12-06,spare,transport: 11 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); KBO address is boekhouding@ (accounting): not an order address; need info@ from own site
+0883.235.577,TRANSPORT T.D.M,2026-12-06,picked batch 03,transport: 12.8 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); Fit and channel unverified on own site
+0502.337.165,TRANSPORT VAN KERCKHOVE G,2026-12-06,excluded,transport: 7 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
+0664.685.471,Ilyas Trans,2026-12-06,excluded,"transport: unknown FTE (busibee.be (no staff data)); FTE unknown, no evidence of fit"
+0678.455.018,SEDKO,2026-12-06,excluded,transport: 4 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE; telenet admin address
+0692.801.120,BRUSSELS AIRFREIGHT SERVICES,2026-12-06,excluded,transport: 3 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
+0740.526.605,AK&CO SERVICES,2026-12-06,excluded,transport: 4.5 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
+0766.632.669,PM-Trans,2026-12-06,excluded,transport: 6 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
+0777.253.872,TRANSPORT GODTS,2026-12-06,spare,"transport: 15 FTE (busibee, year not shown); a director is linked to GROEP GODTS: check ownership before mailing"
+1041.241.253,BeMak Transport,2026-12-06,excluded,"transport: unknown FTE (not checked); Newly founded, no data"
+0455.423.512,BENELUX LOGISTIEK,2026-12-06,picked batch 03,transport: 16 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); Mail once for both Benelux Logistiek and Yaro; own-site check not possible
+0691.969.789,BOSCO II,2026-12-06,excluded,transport: unknown FTE (not checked); Not checked; address domain atnp.be does not match name
+0769.727.563,MYN,2026-12-06,excluded,transport: unknown FTE (not checked); Not checked; address domain mmaconsult.be suggests consultancy
+0787.651.480,ONNOCKX-TRANSPORT,2026-12-06,excluded,transport: 4 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
+0794.735.054,AGM COMPANY,2026-12-06,excluded,transport: unknown FTE (not checked); Gmail address
+0803.226.514,KAAVITRANS,2026-12-06,excluded,"transport: 1 FTE (companyweb.be, 2025); 1 FTE"
+1003.024.540,EB LOGISTICS,2026-12-06,excluded,transport: 0.5 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
+1013.457.879,SAVE TIME,2026-12-06,excluded,"transport: unknown FTE (not checked); Not checked, new firm"
+1024.553.590,H&M AUTOMOBILES,2026-12-06,excluded,transport: unknown FTE (not checked); Car dealer
+1013.765.905,KLAK SNEL TRANSPORT,2026-12-06,excluded,"transport: unknown FTE (not checked); Courier, founded 2024"
+1029.558.790,Distridi,2026-12-06,excluded,"transport: unknown FTE (not checked); Courier, founded Oct 2025"
+0773.820.666,IBAM LOGISTIQUE,2026-12-06,excluded,transport: unknown FTE (not checked); Courier
+0791.402.412,SVK GROUP,2026-12-06,excluded,transport: 5.1 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
+0791.696.578,AMD LOGISTICS,2026-12-06,excluded,"transport: unknown FTE (not checked); Courier, founded 2022"
+0793.712.101,VVS SERVICES,2026-12-06,excluded,"transport: unknown FTE (not checked); Gmail address, courier"

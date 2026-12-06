@@ -7,7 +7,7 @@ Background research: `research/order-intake-2026-10.md` (Salah's own, Oct 2026).
 - **Product:** incoming customer orders (email, PDF, Excel) are read by AI and turned into order lines ready to import into the system the customer already uses (Exact Online, Odoo, Business Central or Excel). An employee checks and approves every proposal; unknown product codes or odd quantities go to a person. If the AI fails, the old way of working stays in place.
 - **Customer:** wholesalers and small producers in Vlaams-Brabant with roughly 10 to 50 employees, where someone retypes orders every day.
 - **Ladder** (CEO decision of 1 Dec, see `offer.md`; a price reaches a customer only inside an email batch Salah sends):
-  1. Free test: the prospect sends 3 to 5 normal orders (all data of people removed); within two weeks we return them as a filled-in order list in Excel. No call needed.
+  1. Free test: the prospect sends one normal order (up to five; all data of people removed); within two working days we return it as filled-in order lines in Excel (since batch 03, 6 Dec). No call needed.
   2. Pilot, one order stream: list price €1,500 excl. VAT; founding price €1,200 for the first 2 customers in exchange for a case study. 50% on signing (payable within 8 days), 50% on acceptance; deposit back if the acceptance test fails.
   3. Monthly running and support: €250 a month from go-live.
   4. Later: all order streams plus quotes, €5,000 (from the October plan).
@@ -25,7 +25,7 @@ Background research: `research/order-intake-2026-10.md` (Salah's own, Oct 2026).
 ## How they find us
 Cold email from `atlasholding.hq@gmail.com`, in Dutch, signed by Salah, one batch of at most 15 new contacts a week (`CLAUDE.md` 3 and 4.4, `agents/ceo.md` step 5). Batch 1: `outbox/batch-01.md`. Every contact is logged in `outbox/log.csv`; anyone who says stop goes on the do-not-contact list in that file. Never more than 15 new contacts per calendar day: check `sent_on` in `log.csv` first. An unsent batch is listed again at the next run, never stacked: one batch never holds more than 15 new contacts, and no new contacts go out on a day that already has 15 in `sent_on`.
 
-Follow-up (CEO decision, 3 Dec 2026): every contact who has not answered gets exactly one follow-up, about a week after the first email, as a reply in the same thread, with the opt-out line. It says it is the last one; after that we only write again if they answer. Follow-ups are not new contacts, so they do not count toward the 15, but they go out only inside a batch Salah sends.
+Follow-ups (doctrine of 3 Dec, applied from 6 Dec): every contact who has not answered gets two follow-ups as replies in the same thread, with the opt-out line: fu1 at about day 4, fu2 at about day 10, and fu2 says it is the last. Stop at once on "stop", a bounce or any answer. Follow-ups are not new contacts, so they do not count toward the 15, but they go out only inside a batch Salah sends.
 
 ## Lead screening (from 3 Dec 2026)
 - Target: 10 to 50 FTE, B2B wholesale or production, independent, an impersonal address the company published itself (KBO register or its own website). Batch 2 also takes 6 smaller firms (4.9 to 9.9 FTE) and 1 of unknown size, because the screened pool had too few in range. Results per company, picked or not and why, in `outbox/screened.csv` so no run checks a company twice.
@@ -36,7 +36,7 @@ Follow-up (CEO decision, 3 Dec 2026): every contact who has not answered gets ex
 | When | Step | Who |
 |---|---|---|
 | 1 Dec (done) | Batch 1 sent: 15 emails, 2 bounced, 13 did not bounce | Salah said "send", CEO sent |
-| Every Thu and Sun run (01:38) | Read replies, run free tests, draft answers; batch 2 (Sun 6 Dec: 14 new contacts plus 13 follow-ups, drafted 3 Dec) and batch 3 (Sun 13 Dec), each only once the one before it is sent | CEO |
+| Every Thu and Sun run (01:38) | Read replies, draft answers; one batch per run (batch 2 went out 3 Dec; batch 03 drafted 6 Dec: 7 new + 26 follow-ups), each only once the one before it is sent. Free tests: the daily inbox check, within two working days | CEO |
 | 14 to 23 Dec (late afternoon), or Mon 4 Jan | 30-minute call with each lead whose free test worked: show the result, agree the pilot scope. Call times are proposed only inside an email batch. The run's final message names each call slot (company, day, time) and each price or proposal (company, amount, deposit refund) in its batch line, so Salah's "send" is his choice on them | Salah |
 | By 2 Jan (30-day rule) | Pilot agreement signed, deposit invoice (€600, payable within 8 days) sent | Salah signs and invoices (needs an enterprise number: approval item 1 on #2) |
 | By 22 Jan | Deposit paid | customer |
@@ -63,3 +63,8 @@ Emails sent, replies, free tests done, calls held, pilots signed, euros received
 | Date (run) | Emails sent | Bounced | Replies | Free tests | Calls | Pilots signed | € received |
 |---|---|---|---|---|---|---|---|
 | Thu 3 Dec | 15 (batch 1, 1 Dec) | 2 | 0 | 0 | 0 | 0 | 0 |
+| Sun 6 Dec | 29 (batch 1 + batch 2 of 3 Dec, 14) | 2 | 1 ("stop") | 0 | 0 | 0 | 0 |
+
+## Transport segment test (from 6 Dec 2026)
+Same product and offer for road hauliers of 10 to 50 FTE: transport orders that customers send by mail or pdf (loading and unloading address, date, pallets, weight) become lines for their planning, in Excel or a file their planning software can read. Text v3t in `outbox/make_batch.py`; free-test columns in `free-test.md`. Batch 03 mails 4 firms (B.B. Trans, Transport De Smedt, Transport T.D.M, Benelux Logistiek). Evidence is thin: no firm's own site could be read in the unattended run, so the order channel is unverified; the replies will tell. Kept if it gives a positive reply at a better rate than wholesale; dropped quietly otherwise.
+
