@@ -128,7 +128,7 @@ kbo,company,checked_on,result,reason
 0692.801.120,BRUSSELS AIRFREIGHT SERVICES,2026-12-06,excluded,transport: 3 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
 0740.526.605,AK&CO SERVICES,2026-12-06,excluded,transport: 4.5 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
 0766.632.669,PM-Trans,2026-12-06,excluded,transport: 6 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
-0777.253.872,TRANSPORT GODTS,2026-12-06,spare,"transport: 15 FTE (busibee, year not shown); a director is linked to GROEP GODTS: check ownership before mailing"
+0777.253.872,TRANSPORT GODTS,2026-12-06,excluded,6 Dec second screen: probably part of Groep Godts (same address; director linked); "transport: 15 FTE (busibee, year not shown); a director is linked to GROEP GODTS: check ownership before mailing"
 1041.241.253,BeMak Transport,2026-12-06,excluded,"transport: unknown FTE (not checked); Newly founded, no data"
 0455.423.512,BENELUX LOGISTIEK,2026-12-06,picked batch 03,transport: 16 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); Mail once for both Benelux Logistiek and Yaro; own-site check not possible
 0691.969.789,BOSCO II,2026-12-06,excluded,transport: unknown FTE (not checked); Not checked; address domain atnp.be does not match name
@@ -145,3 +145,27 @@ kbo,company,checked_on,result,reason
 0791.402.412,SVK GROUP,2026-12-06,excluded,transport: 5.1 FTE (busibee.be company page (stored copy Nov-Dec 2026; year not stated)); <8 FTE
 0791.696.578,AMD LOGISTICS,2026-12-06,excluded,"transport: unknown FTE (not checked); Courier, founded 2022"
 0793.712.101,VVS SERVICES,2026-12-06,excluded,"transport: unknown FTE (not checked); Gmail address, courier"
+0427.326.570,Baert,2026-12-06,no address found,49.7 FTE (companyweb.be latest accounts); No own-site address found (search returned only registers); upper FTE edge
+0400.975.234,Bouwmaterialen Stals,2026-12-06,no address found,15.8 FTE (busibee.be); No website/address found
+0400.891.694,Etn Denayer,2026-12-06,no address found,12 FTE (busibee.be (no year)); No website/address found
+0403.160.407,Beltracy,2026-12-06,no address found,16.1 FTE (busibee.be); No website/address found
+0431.312.379,Vadigran,2026-12-06,no address found,18.2 FTE (given (prospeo says 51-100 headcount; conflicting)); Only personal-name email formats seen; no impersonal address found
+0405.592.236,Carlens,2026-12-06,no address found,26.7 FTE (companyweb.be latest accounts); Domain carlenshout.be not surfaced by search; no address found
+0449.190.172,Grammet,2026-12-06,no address found,13 FTE (given); Search returned nothing relevant; search budget ran out
+0406.874.220,The Java Coffee Company,2026-12-06,no address found,27.5 FTE (busibee.be); Only a named person's address on busibee (not used); no impersonal address found
+0421.161.825,ORA Machines,2026-12-06,no address found,15.8 FTE (busibee.be); Only a named person's address on busibee (not used)
+0432.384.824,Dieusaert Medical Products & Logistics,2026-12-06,excluded,2 FTE (busibee.be); Below 10 FTE
+0458.279.072,Eurocap,2026-12-06,excluded,2.8 FTE (busibee.be); Below 10 FTE
+0402.651.453,Eurocork,2026-12-06,excluded,0.8 FTE (busibee.be); Below 10 FTE
+0469.742.690,Decatech Air Systems,2026-12-06,excluded,4.7 FTE (busibee.be); Below 10 FTE
+0405.895.609,La Dynamique Appliquee,2026-12-06,no address found,11.9 FTE (busibee.be); Only a named person's address on busibee (not used); FTE just above 10
+0444.777.959,BCA,2026-12-06,excluded,7.4 FTE (busibee.be); Below 10 FTE
+0459.133.464,Mench Industry,2026-12-06,no address found,12 FTE (busibee.be); No address found
+0411.954.545,Sign & Facade (Splen NV),2026-12-06,excluded,47.8 FTE (busibee.be (2025 accounts)); Marked bankrupt on busibee; group
+0415.742.790,Electro Mechanic Equipment,2026-12-06,no address found,33 FTE (busibee.be); Only a named person's address on busibee (not used)
+0435.511.489,Van Hessen,2026-12-06,no address found,39.1 FTE (busibee.be); No address found; possible foreign link
+0419.884.987,Mondial Gifts,2026-12-06,excluded,3.6 FTE (companyweb.be); Below 10 FTE
+0445.299.482,A & C Systems,2026-12-06,excluded,101.5 FTE (busibee.be); Above 50 FTE
+0429.607.456,Verbist Tools,2026-12-06,excluded,1.5 FTE (busibee.be); Below 10 FTE
+0696.615.495,VethoTools,2026-12-06,excluded,1 FTE (busibee.be); Below 10 FTE
+0401.837.742,Centrabel,2026-12-06,excluded,1.2 FTE (busibee.be); Below 10 FTE

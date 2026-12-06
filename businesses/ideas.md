@@ -13,7 +13,7 @@ Score (1 to 5 each, total out of 25): money before 22 Jan · reachable without S
 | # | Idea | Why now (evidence, seen 6 Dec 2026 unless noted) | Score (M·R·E·€·L = total) | Status |
 |---|---|---|---|---|
 | 1 | AI order intake for B2B wholesalers (slot 1) | see `order-intake/plan.md` | 2·4·4·5·5 = 20 | live since 1 Dec |
-| 2 | Transport order intake (segment of #1) | Doctrine 8 names it as the first course change; 5 of 35 transport firms passed screening (`order-intake/outbox/screened.csv`) | 2·4·4·5·5 = 20 | **testing**: 4 firms in batch 03 |
+| 2 | Transport order intake (segment of #1) | Doctrine 8 names it as the first course change; 4 of 35 transport firms picked (Yaro covered by Benelux Logistiek), order channel unverified (`order-intake/outbox/screened.csv`) | 2·4·4·5·5 = 20 | **testing**: 4 firms in batch 03 |
 | 3 | Ramadan pre-order / catering order intake for halal food businesses | Ramadan expected 8 Feb to 9 Mar 2027 ([wego.com](https://blog.wego.com/ramadan-in-belgium/)); no competitor price found | 2·2·5·5·4 = 18 | top 3, untested (reach) |
 | 4 | Ramadan marketing pack NL/FR/AR (posters, menus, social posts) for halal shops | Fiverr Ramadan flyer gigs from $5 ([fiverr](https://fiverr.com/ahadmairaj/ramadan-and-eid-al-fitar-design)); restaurant package $200 ([fiverr](https://fiverr.com/dwionline/get-a-complete-restaurant-marketing-package)) | 2·2·4·5·4 = 17 | killed: same reach problem as #3, design commodity with a $5 floor, close to translation (Salah's exclusion) |
 | 5 | Green-claims (EmpCo) wording scan for Flemish webshops | Rules apply since 27 Sep 2026 ([VLAIO](https://www.vlaio.be/nl/nieuws/ppwr-bereid-je-onderneming-voor-op-de-nieuwe-verpakkingsregels)); no competitor price found | 1·4·3·5·2 = 15 | parked: demand unproven and close to legal advice (rule 4.8 would need Salah) |
@@ -29,4 +29,4 @@ Score (1 to 5 each, total out of 25): money before 22 Jan · reachable without S
 | 15 | Self-serve "order PDF to Excel" tool | PDF-to-Excel at $0.06 to $0.12 a page ([invoicedataextraction.com](https://invoicedataextraction.com/nl/pricing)) | 1·5·2·5·5 = 18 on paper | killed: a commodity with no price room; keep #1 as a done-for-you service |
 
 ## Own numbers (lens 5)
-29 cold emails sent (1 and 3 Dec), 2 bounced, 1 "stop", 0 positive. Too early to read (no follow-up sent yet). The real constraint this week was lead supply: of 93 firms screened on 6 Dec, 7 passed (`order-intake/outbox/screened.csv`).
+29 cold emails sent (1 and 3 Dec), 2 bounced, 1 "stop", 0 positive. Too early to read (no follow-up sent yet). The real constraint this week was lead supply: of 93 firms screened on 6 Dec, 7 were picked (size and published address checked, order channel unverified for all; 2 picked despite doubts), and a second screen of 25 firms without a KBO address found no usable address (`order-intake/outbox/screened.csv`).

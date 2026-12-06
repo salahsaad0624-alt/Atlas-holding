@@ -4,7 +4,7 @@ kbo,company,town,address,batch,sent_on,status,next_step,do_not_contact,version,c
 0403.556.028,Cibo NV,Haacht,info@cibo.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
 0408.257.756,C.O.G.A.M. NV,Sint-Pieters-Leeuw,info@cogam.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
 0426.779.313,Gebr. Hermans NV,Londerzeel,info@gebr-hermans.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
-0442.014.647,Hospidex NV,Tienen,info@h-w.be,01,2026-12-01,bounced 2026-12-01 (domain h-w.be accepts no mail),dropped 3 Dec: no address published by the company found (see screened.csv),,v1,email
+0442.014.647,Hospidex NV,Tienen,info@h-w.be,01,2026-12-01,bounced 2026-12-01 (domain h-w.be accepts no mail),dropped 3 Dec: no address published by the company found (see screened.csv),yes,v1,email
 0834.625.909,Knapen BV,Bekkevoort,info@gereedschappenknapen.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
 0427.104.262,C.R.V. Corthouts NV,Diest,info@belkorn.com,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
 0413.305.122,Kartonnage Geyskens NV,Aarschot,info@kartonnage-geyskens.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
@@ -13,7 +13,7 @@ kbo,company,town,address,batch,sent_on,status,next_step,do_not_contact,version,c
 0452.474.316,Biographic BV,Diest,info@biographic.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
 0841.569.723,Industrial Packaging Materials BV,Rotselaar,info@i-p-m.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
 0459.325.979,Meuleman Bouwmaterialen NV,Grimbergen,info@meuleman-bouwmaterialen.be,01,2026-12-01,"sent, no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Thu 10 Dec",,v1,email
-0805.623.008,Metaleuven Tools NV,Leuven,info@metaleuven-tools.be,01,2026-12-01,bounced 2026-12-01 (550 user unknown),dropped 3 Dec: no address published by the company found (see screened.csv),,v1,email
+0805.623.008,Metaleuven Tools NV,Leuven,info@metaleuven-tools.be,01,2026-12-01,bounced 2026-12-01 (550 user unknown),dropped 3 Dec: no address published by the company found (see screened.csv),yes,v1,email
 0435.594.732,Roomcentrale Driesen NV,Begijnendijk,info@driesen.biz,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
 0407.821.355,Molens Dedobbeleer NV,Halle,info@dedobbeleermills.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email
 0894.044.149,Charling BV,Asse,info@deldiche.be,02,2026-12-03,"sent (text v2), no reply by 2026-12-06 01:40","follow-up 1 (fu1) in batch 03, drafted 6 Dec; follow-up 2 (last) from Sun 13 Dec",,v2,email

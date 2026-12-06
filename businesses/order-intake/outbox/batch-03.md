@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | 1 | United Contractors Team (BV, 0849.506.303) | Aarschot | info@uct.eu | KBO register email (snapshot 27 Oct 2026) | v3 | T.a.v. de zaakvoerder: hoeveel bestellingen typt United Contractors Team nog over? |
 | 2 | Drukkerij Atlanta (NV, 0413.916.717) | Diest | info@drukkerijatlanta.be | KBO register email (snapshot 27 Oct 2026) | v3 | T.a.v. de zaakvoerder: hoeveel bestellingen typt Drukkerij Atlanta nog over? |
-| 3 | Jef Casteels (NV, Jef Casteels & C°, 0457.067.364) | Aarschot | info@casteelsnv.be | KBO register email (snapshot 27 Oct 2026) | v3 | T.a.v. de zaakvoerder: hoeveel bestellingen typt Jef Casteels nog over? |
+| 3 | Casteels nv (NV, Jef Casteels & C°, 0457.067.364) | Aarschot | info@casteelsnv.be | KBO register email (snapshot 27 Oct 2026) | v3 | T.a.v. de zaakvoerder: hoeveel bestellingen typt Casteels nv nog over? |
 | 4 | B.B. Trans (BV, 0447.057.855) | Holsbeek | info@bbtrans.be | KBO register email (snapshot 27 Oct 2026) | v3t | T.a.v. de zaakvoerder: hoeveel transportopdrachten typt B.B. Trans nog over? |
 | 5 | Transport De Smedt (NV, Algemeen Baanvervoer Fr. en G. De Smedt, 0400.667.111) | Meise | info@transdesmedt.be | KBO register email (snapshot 27 Oct 2026) | v3t | T.a.v. de zaakvoerder: hoeveel transportopdrachten typt Transport De Smedt nog over? |
 | 6 | Transport T.D.M (BV, 0883.235.577) | Dilbeek | info@transporttdm.be | KBO register email (snapshot 27 Oct 2026) | v3t | T.a.v. de zaakvoerder: hoeveel transportopdrachten typt Transport T.D.M nog over? |
@@ -58,7 +58,7 @@ Hoeveel bestellingen typt iemand bij United Contractors Team elke dag over uit e
 
 Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke bestellingen leest en klaarzet als orderregels voor uw eigen systeem: Exact, Odoo, Business Central of gewoon Excel. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
 
-Eerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Binnen twee werkdagen krijgt u die gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
+Eerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
 
 Bent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de bestellingen verwerkt.
 
@@ -81,7 +81,7 @@ Hoeveel bestellingen typt iemand bij Drukkerij Atlanta elke dag over uit een mai
 
 Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke bestellingen leest en klaarzet als orderregels voor uw eigen systeem: Exact, Odoo, Business Central of gewoon Excel. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
 
-Eerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Binnen twee werkdagen krijgt u die gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
+Eerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
 
 Bent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de bestellingen verwerkt.
 
@@ -93,18 +93,18 @@ atlasholding.hq@gmail.com
 Liever geen mails meer van mij? Antwoord "stop" en ik mail u niet meer.
 ```
 
-### 3. Jef Casteels (v3)
+### 3. Casteels nv (v3)
 To: info@casteelsnv.be
-Subject: T.a.v. de zaakvoerder: hoeveel bestellingen typt Jef Casteels nog over?
+Subject: T.a.v. de zaakvoerder: hoeveel bestellingen typt Casteels nv nog over?
 
 ```text
 Goedendag,
 
-Hoeveel bestellingen typt iemand bij Jef Casteels elke dag over uit een mail of pdf? Vijf? Vijftig? Telkens opnieuw productcodes, aantallen en leverdata intikken, en hopen dat er geen tikfout tussen zit.
+Hoeveel bestellingen typt iemand bij Casteels nv elke dag over uit een mail of pdf? Vijf? Vijftig? Telkens opnieuw productcodes, aantallen en leverdata intikken, en hopen dat er geen tikfout tussen zit.
 
 Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke bestellingen leest en klaarzet als orderregels voor uw eigen systeem: Exact, Odoo, Business Central of gewoon Excel. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
 
-Eerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Binnen twee werkdagen krijgt u die gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
+Eerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
 
 Bent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de bestellingen verwerkt.
 
@@ -125,9 +125,9 @@ Goedendag,
 
 Hoeveel transportopdrachten typt iemand bij B.B. Trans elke dag over uit een mail of pdf? Laadadres, losadres, datum, aantal paletten, gewicht: telkens opnieuw intikken in de planning, en hopen dat er geen tikfout tussen zit.
 
-Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke opdrachten leest en klaarzet als regels voor uw planning, in Excel of in een bestand dat uw planningssoftware kan inlezen. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
+Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke opdrachten leest en klaarzet als regels voor uw planning: in Excel, of in een importbestand wanneer uw planningssoftware dat toelaat. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
 
-Eerst zien, dan geloven? Stuur me als antwoord één gewone transportopdracht door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Binnen twee werkdagen krijgt u die gratis terug als ingevulde regels in Excel. Daarna verwijder ik de opdracht, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
+Eerst zien, dan geloven? Stuur me als antwoord één gewone transportopdracht door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde regels in Excel. Daarna verwijder ik de opdracht, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
 
 Bent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de planning doet.
 
@@ -148,9 +148,9 @@ Goedendag,
 
 Hoeveel transportopdrachten typt iemand bij Transport De Smedt elke dag over uit een mail of pdf? Laadadres, losadres, datum, aantal paletten, gewicht: telkens opnieuw intikken in de planning, en hopen dat er geen tikfout tussen zit.
 
-Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke opdrachten leest en klaarzet als regels voor uw planning, in Excel of in een bestand dat uw planningssoftware kan inlezen. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
+Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke opdrachten leest en klaarzet als regels voor uw planning: in Excel, of in een importbestand wanneer uw planningssoftware dat toelaat. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
 
-Eerst zien, dan geloven? Stuur me als antwoord één gewone transportopdracht door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Binnen twee werkdagen krijgt u die gratis terug als ingevulde regels in Excel. Daarna verwijder ik de opdracht, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
+Eerst zien, dan geloven? Stuur me als antwoord één gewone transportopdracht door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde regels in Excel. Daarna verwijder ik de opdracht, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
 
 Bent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de planning doet.
 
@@ -171,9 +171,9 @@ Goedendag,
 
 Hoeveel transportopdrachten typt iemand bij Transport T.D.M elke dag over uit een mail of pdf? Laadadres, losadres, datum, aantal paletten, gewicht: telkens opnieuw intikken in de planning, en hopen dat er geen tikfout tussen zit.
 
-Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke opdrachten leest en klaarzet als regels voor uw planning, in Excel of in een bestand dat uw planningssoftware kan inlezen. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
+Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke opdrachten leest en klaarzet als regels voor uw planning: in Excel, of in een importbestand wanneer uw planningssoftware dat toelaat. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
 
-Eerst zien, dan geloven? Stuur me als antwoord één gewone transportopdracht door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Binnen twee werkdagen krijgt u die gratis terug als ingevulde regels in Excel. Daarna verwijder ik de opdracht, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
+Eerst zien, dan geloven? Stuur me als antwoord één gewone transportopdracht door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde regels in Excel. Daarna verwijder ik de opdracht, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
 
 Bent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de planning doet.
 
@@ -194,9 +194,9 @@ Goedendag,
 
 Hoeveel transportopdrachten typt iemand bij Benelux Logistiek elke dag over uit een mail of pdf? Laadadres, losadres, datum, aantal paletten, gewicht: telkens opnieuw intikken in de planning, en hopen dat er geen tikfout tussen zit.
 
-Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke opdrachten leest en klaarzet als regels voor uw planning, in Excel of in een bestand dat uw planningssoftware kan inlezen. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
+Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke opdrachten leest en klaarzet als regels voor uw planning: in Excel, of in een importbestand wanneer uw planningssoftware dat toelaat. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
 
-Eerst zien, dan geloven? Stuur me als antwoord één gewone transportopdracht door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Binnen twee werkdagen krijgt u die gratis terug als ingevulde regels in Excel. Daarna verwijder ik de opdracht, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
+Eerst zien, dan geloven? Stuur me als antwoord één gewone transportopdracht door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde regels in Excel. Daarna verwijder ik de opdracht, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
 
 Bent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de planning doet.
 
@@ -217,7 +217,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij Colosseum bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -238,7 +238,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij Pardaen bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -259,7 +259,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij Cibo bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -280,7 +280,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij C.O.G.A.M. bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -301,7 +301,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij Gebr. Hermans bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -322,7 +322,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij Knapen bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -343,7 +343,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij C.R.V. Corthouts bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -364,7 +364,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij Kartonnage Geyskens bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -385,7 +385,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij D.D.G. bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -406,7 +406,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij Mushroom City bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -427,7 +427,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij Biographic bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -448,7 +448,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij Industrial Packaging Materials bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -469,7 +469,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van dinsdag 1 december: komen er bij Meuleman Bouwmaterialen bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -490,7 +490,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Driesen bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -511,7 +511,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Molens Dedobbeleer bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -532,7 +532,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Deldiche bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -553,7 +553,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Krautli bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -574,7 +574,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Unil bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -595,7 +595,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Sico bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -616,7 +616,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Derametal bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -637,7 +637,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Carveen bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -658,7 +658,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Bintz Technics bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -679,7 +679,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Refacom bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -700,7 +700,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Bausch Datacom bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -721,7 +721,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Claessens Koffie bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -742,7 +742,7 @@ Goedendag,
 
 Een korte opvolging van mijn mail van donderdag 3 december: komen er bij Zaden Van Diest bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 

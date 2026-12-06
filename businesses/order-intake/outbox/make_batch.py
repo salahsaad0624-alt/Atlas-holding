@@ -5,7 +5,8 @@ batch-02 was sent with text v2 (the text is kept in the Sent folder and in batch
 From batch-03 on, the JSON is an object {"new": [...], "followups": [...]} and every entry names
 its template in "tpl":
   new contacts:  v3 (wholesale/production), v3t (transport firms)
-  follow-ups:    fu1 (first follow-up, about day 4), fu2 (second and last, about day 10)
+  follow-ups:    fu1 (first follow-up, about day 4), fu2 (second and last, about day 10);
+                 fu1t / fu2t are the same for transport firms (text v3t)
 A follow-up is a reply in the thread of the first email (Gmail reply tool,
 messageId = first_message_id, `to` set explicitly).
 Fields: new = kbo, name, legal, town, to, source, tpl; follow-up = kbo, name, to, first_message_id,
@@ -39,7 +40,7 @@ Hoeveel bestellingen typt iemand bij {name} elke dag over uit een mail of pdf? V
 
 Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke bestellingen leest en klaarzet als orderregels voor uw eigen systeem: Exact, Odoo, Business Central of gewoon Excel. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
 
-Eerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Binnen twee werkdagen krijgt u die gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
+Eerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
 
 Bent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de bestellingen verwerkt.
 
@@ -49,9 +50,9 @@ Bent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of
 
 Hoeveel transportopdrachten typt iemand bij {name} elke dag over uit een mail of pdf? Laadadres, losadres, datum, aantal paletten, gewicht: telkens opnieuw intikken in de planning, en hopen dat er geen tikfout tussen zit.
 
-Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke opdrachten leest en klaarzet als regels voor uw planning, in Excel of in een bestand dat uw planningssoftware kan inlezen. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
+Dat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke opdrachten leest en klaarzet als regels voor uw planning: in Excel, of in een importbestand wanneer uw planningssoftware dat toelaat. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.
 
-Eerst zien, dan geloven? Stuur me als antwoord één gewone transportopdracht door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Binnen twee werkdagen krijgt u die gratis terug als ingevulde regels in Excel. Daarna verwijder ik de opdracht, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
+Eerst zien, dan geloven? Stuur me als antwoord één gewone transportopdracht door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde regels in Excel. Daarna verwijder ik de opdracht, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon "ja".
 
 Bent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de planning doet.
 
@@ -60,14 +61,30 @@ Bent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of
 
 Een korte opvolging van mijn mail van {first_date}: komen er bij {name} bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Binnen twee werkdagen krijgt u die terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
 """ + SIGN,
+    "fu1t": """Goedendag,
+
+Een korte opvolging van mijn mail van {first_date}: komen er bij {name} transportopdrachten binnen per mail of pdf die iemand daarna overtypt in de planning?
+
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone transportopdracht door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde regels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+
+Doet een collega de planning? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
+
+""" + SIGN,
+    "fu2t": """Goedendag,
+
+Dit is mijn laatste mail hierover. Typt iemand bij {name} transportopdrachten over uit mail of pdf, dan zet ik er gratis één om in ingevulde regels in Excel, normaal binnen twee werkdagen. Stuur er gewoon één als antwoord door (namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar).
+
+Is het niets voor jullie, dan hoort u niets meer van mij, tenzij u zelf antwoordt.
+
+""" + SIGN,
     "fu2": """Goedendag,
 
-Dit is mijn laatste mail hierover. Typt iemand bij {name} bestellingen over uit mail of pdf, dan zet ik er gratis één om in ingevulde orderregels in Excel, binnen twee werkdagen. Stuur er gewoon één als antwoord door (namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar).
+Dit is mijn laatste mail hierover. Typt iemand bij {name} bestellingen over uit mail of pdf, dan zet ik er gratis één om in ingevulde orderregels in Excel, normaal binnen twee werkdagen. Stuur er gewoon één als antwoord door (namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar).
 
 Is het niets voor jullie, dan hoort u niets meer van mij, tenzij u zelf antwoordt.
 
@@ -76,7 +93,7 @@ Is het niets voor jullie, dan hoort u niets meer van mij, tenzij u zelf antwoord
 
 
 def subject(e):
-    if e["tpl"] in ("fu1", "fu2"):
+    if e["tpl"].startswith("fu"):
         s = e["first_subject"]
         return s if s.lower().startswith("re:") else "Re: " + s
     return SUBJECTS[e["tpl"]].format(**e)
