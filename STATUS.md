@@ -1,20 +1,22 @@
 # Atlas Holding: status
 
-Last update: 6 Dec 2026 (CEO Sunday run, weekly report).
+Last update: 10 Dec 2026 (CEO Thursday run).
 
 ## Score
 | Goal | Received so far | Days left |
 |---|---|---|
-| €500 by 22 Jan 2027 | **€0** | 47 (from 6 Dec 2026) |
+| €500 by 22 Jan 2027 | **€0** | 43 (from 10 Dec 2026) |
 
 Only money that Salah confirms, or that a payment platform the company uses shows as paid out, counts.
 
-Honest outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 10 on 1 Dec: 29 emails sent, 0 positive so far, and the Vlaams-Brabant lead pool is nearly used up (93 firms screened on 6 Dec, 7 picked, order channel unverified). What would raise it: a lead list for all of Flanders (one live session on Salah's PC) and a first positive reply. Earlier estimate (1 Dec): roughly a 1 in 10 chance of €500 by 22 Jan, at best 1 in 5 (the chain is in `businesses/order-intake/plan.md`, test 1). It rests on one signed pilot deposit (€600). See the journal (#1) for what would raise it. 3 Dec: unchanged; too early to tell (sent 2 days ago, 13 of 15 did not bounce, 0 replies). Of 66 firms screened or contacted so far, few are in the size range with a published address; about 90 wholesale and production firms with an info@/sales@-type KBO address are still unscreened (`businesses/order-intake/plan.md`, lead screening).
+Honest outlook (CEO estimate, 10 Dec): **about 1 in 20**, down from "below 1 in 10" on 6 Dec: batch 03 was never sent (no "send" in the 6 Dec chat), so no email went out from 4 to 10 Dec, the first follow-ups are 3 to 5 days late (day 7 and day 9 instead of about day 4), and 29 first emails have 0 positive replies after 7 to 9 days. A pilot must be signed by about 2 Jan (30-day rule), so every day without a send costs about a day of that window (estimate). What would raise it: "send" for batch 04 today, and the live session for a Flanders lead list.
+
+Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 10 on 1 Dec: 29 emails sent, 0 positive so far, and the Vlaams-Brabant lead pool is nearly used up (93 firms screened on 6 Dec, 7 picked, order channel unverified). What would raise it: a lead list for all of Flanders (one live session on Salah's PC) and a first positive reply. Earlier estimate (1 Dec): roughly a 1 in 10 chance of €500 by 22 Jan, at best 1 in 5 (the chain is in `businesses/order-intake/plan.md`, test 1). It rests on one signed pilot deposit (€600). See the journal (#1) for what would raise it. 3 Dec: unchanged; too early to tell (sent 2 days ago, 13 of 15 did not bounce, 0 replies). Of 66 firms screened or contacted so far, few are in the size range with a published address; about 90 wholesale and production firms with an info@/sales@-type KBO address are still unscreened (`businesses/order-intake/plan.md`, lead screening).
 
 ## Slots (max 4 live)
 | # | Business | Status | Since | Needs Salah's meetings? |
 |---|---|---|---|---|
-| 1 | AI order intake for B2B wholesalers and producers, plus a transport-firm test (`businesses/order-intake/`) | Live. Sent: 15 on 1 Dec, 14 on 3 Dec (2 bounced, 1 "stop", 0 positive by 6 Dec). Batch 03 (7 new + 26 follow-ups) drafted 6 Dec, waits for "send" | 1 Dec 2026 | Yes (the one meetings slot) |
+| 1 | AI order intake for B2B wholesalers and producers, plus a transport-firm test (`businesses/order-intake/`) | Live. Sent: 15 on 1 Dec, 14 on 3 Dec (2 bounced, 1 "stop", 0 positive by 10 Dec). Batch 03 never sent; batch 04 (8 new + 26 follow-ups) drafted 10 Dec, waits for "send" | 1 Dec 2026 | Yes (the one meetings slot) |
 | 2 | (free) | | | |
 | 3 | (free) | | | |
 | 4 | (free) | | | |
@@ -46,7 +48,7 @@ Honest outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 10
 - Apify account `mr.atlas` (free plan; its budget belongs to Atlas Data, see `apify-tools/CLAUDE.md`).
 - Claude connectors on Salah's own accounts: Google Drive/Docs/Sheets/Calendar, Apify, Canva. These are Salah's personal accounts: read them only when a task needs it, never send from them. (The Gmail connector is the company mailbox, see above; check the From address before every send.)
 - n8n Cloud trial (ends early December 2026): do not subscribe.
-- Scheduled inbox check ("Atlas Holding inbox check", weekdays 12:47 Belgian time, Sonnet): its only run so far (Fri 4 Dec) failed on the Claude usage limit; next run Mon 7 Dec. That is why the emails promise the free-test result "normaal binnen twee werkdagen".
+- Scheduled inbox check ("Atlas Holding inbox check", weekdays 12:47 Belgian time, Sonnet): failed on Fri 4 Dec (Claude usage limit); ran on 7 and 9 Dec (comments on #1); no comment for 8 Dec. That is why the emails promise the free-test result "normaal binnen twee werkdagen".
 - Lead list of 2,973 Vlaams-Brabant companies from KBO open data (see the research file), now in `data/` (`leads-all.csv`, `leads-top100.csv`, the Excel). Email batches, contacts and opt-outs: `businesses/order-intake/outbox/` (`batch-NN.md`, `log.csv`).
 - CEO schedule: scheduled task "Atlas Holding CEO", Thursday and Sunday 01:38 Belgian time (the Wednesday-night and Saturday-night runs).
 
@@ -68,11 +70,13 @@ Honest outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 10
 |---|---|---|---|---|---|
 | 01 | 1 Dec 2026, about 06:45 Belgian time, after Salah's "send" in the 1 Dec run's chat | 15 | 0 | 2 (Hospidex: domain takes no mail; Metaleuven Tools: user unknown) | 0 by 3 Dec 01:40 |
 | 02 | 3 Dec 2026, about 05:15, after Salah's "send" (text v2) | 14 | 0 (the 13 follow-ups moved to batch 03) | 0 by 6 Dec | 1 ("stop", IP Security Distribution) |
-| 03 | drafted 6 Dec (`outbox/batch-03.md`), waits for "send" in the 6 Dec run's chat | 7 (3 producers v3, 4 transport v3t) | 26 (fu1: 13 to batch 01, 13 to batch 02) | | |
+| 03 | not sent: no "send" came in the 6 Dec run's chat; withdrawn 10 Dec, contents moved to batch 04 | (7) | (26) | | |
+| 04 | drafted 10 Dec (`outbox/batch-04.md`), waits for "send" in the 10 Dec run's chat | 8 (batch 03's 7 + Seru Resto Service) | 26 (fu1: 13 to batch 01, 13 to batch 02) | | |
 
 ## Open items for Salah
 - Approval item 1 on #2 (get set up to invoice within a week of a customer's yes): open until a customer says yes. Item 2 (Gmail sender name) is done.
-- Email batch 03: listed in the Sun 6 Dec run's final message; reply "send" there.
+- Email batch 04 (replaces batch 03, which was never sent): listed in the Thu 10 Dec run's final message; reply "send" there. A "send" in the 6 Dec chat no longer counts.
+- If a firm replies with an order: say "send" in that day's inbox-check chat the same day. The emails promise the result normally within 2 working days, and batch 03 already waited 4 days for a "send".
 - 14 LinkedIn notes (week of 6 Dec), in the Claude Project "Online Business", `claude/linkedin-week-2026-12-06.md`.
 - A live session (about 20 minutes, desktop app open on his PC) to extend the lead list to all of Flanders from the KBO data on his PC. Without it, new contacts stay at a few a week.
 - (Closed: the Thursday-batch question. The rulebook and `agents/ceo.md` now set two batches a week, Sunday and Thursday.)
@@ -92,4 +96,11 @@ Honest outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 10
 - **Lead supply is the bottleneck.** The Vlaams-Brabant list with published impersonal addresses is nearly used up (13 spares left in `screened.csv`, most weak or under 10 FTE). Asked Salah for a live session to extend the list to all of Flanders.
 - **LinkedIn lists stay out of this repo.** The repo is public and the lists name people, so each week's list goes to the Claude Project ("Online Business", `claude/linkedin-week-<date>.md`); `log.csv` logs only the company (channel `linkedin`). `log.csv` now has `version` and `channel` columns.
 - **No new business.** Sunday exploration (4 scans: obligations, seasonal and language demand, what buyers pay for, our own assets) gave 15 ideas in `businesses/ideas.md` (14 scored, EAA excluded by Salah); none passes on evidence. Top 3: order intake, its transport segment, Ramadan pre-order intake for halal food businesses (untested: almost none publish an impersonal address).
+
+## Decisions, 10 Dec 2026 (CEO Thursday run)
+- **Batch 03 never went out** (no "send" in the 6 Dec chat; the Sent folder holds only the 29 emails of 1 and 3 Dec). It is withdrawn and replaced by **batch 04**: the same 7 new contacts and 26 first follow-ups, plus Seru Resto Service (Veurne, 16.5 FTE, published order address bestellingen@). Only a "send" in the 10 Dec chat counts. The sending run checks the Sent folder right before sending; a "send" in the old 6 Dec chat would not be caught, so the final message tells Salah not to reply there.
+- **Follow-up timing:** fu1 goes with batch 04; fu2 (the last) goes at least 5 days after fu1, so at the Thu 17 Dec run at the earliest if batch 04 is sent by 12 Dec. fu1 goes at least 3 days after the first email: batch 04's new contacts get fu1 in batch 05 (Sun 13 Dec) only if batch 04 went out on 10 Dec, otherwise at the Thu 17 Dec run. Replaces the "fu2 at the Thu 10 / Sun 13 Dec runs" dates of 6 Dec.
+- **Lead screening outside Vlaams-Brabant** (food wholesale, technical wholesale, B2B producers; 3 sub-agents): 12 firms checked, 1 picked (Seru). Unattended runs cannot open most company sites (fetches of pages a search did not return wait for a permission no one answers), so at least 5 firms that fit on size stay unchecked (Lingier, Cnudde, Vandeweghe Flexo Printing in `screened.csv`; G. Coveliers, Theunissen and possibly others not yet listed). Not retried: no way around that limit. Lead supply stays the bottleneck; the live session for a Flanders list is still the fix.
+- **Doctrine 8 check:** 29 contacts, 0 positive, below the 40-contact trigger; after batch 04 it is 37. The Sun 13 Dec run decides on a course change if batch 04 has gone out and still nothing positive has come in by then.
+- No new business, no new approval items.
 

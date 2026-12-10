@@ -107,7 +107,9 @@ out = [f"# Email batch {n}\n",
        f"{len(new)} new contacts and {len(fups)} follow-ups. New contacts: impersonal addresses of legal persons only (source per row). "
        "Sent from atlasholding.hq@gmail.com only after Salah replies \"send\" in the CEO run's chat. Never more than 15 new contacts per calendar day: check `sent_on` in log.csv first. "
        "Follow-ups are replies in the thread of the first email (Gmail reply tool, `messageId` = `first_message_id`, `to` set explicitly) and are not new contacts. "
-       "Before sending, the sending run re-reads each thread and drops every follow-up whose company has replied, bounced or said stop since the batch was written.\n"]
+       "Before sending, the sending run re-reads each thread and drops every follow-up whose company has replied, bounced or said stop since the batch was written, and checks the Sent folder so that no email goes out twice.\n"]
+if raw.get("note"):
+    out.append(raw["note"] + "\n")
 if new:
     out += ["## New contacts\n", "| # | Company (KBO) | Town | To | Address source | Text | Subject |", "|---|---|---|---|---|---|---|"]
     for i, e in enumerate(new, 1):
