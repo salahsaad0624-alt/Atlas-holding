@@ -65,7 +65,7 @@ Emails sent, replies, free tests done, calls held, pilots signed, euros received
 |---|---|---|---|---|---|---|---|
 | Thu 3 Dec | 15 (batch 1, 1 Dec) | 2 | 0 | 0 | 0 | 0 | 0 |
 | Sun 6 Dec | 29 (batch 1 + batch 2 of 3 Dec, 14) | 2 | 1 ("stop") | 0 | 0 | 0 | 0 |
-| Thu 10 Dec | 29 (batch 03 never sent; batch 04 drafted) | 2 | 1 ("stop") | 0 | 0 | 0 | 0 |
+| Thu 10 Dec | 63 (29 first emails + batch 04 of 10 Dec: 8 new, 26 fu1; batch 03 never sent) | 2 | 1 ("stop") | 0 | 0 | 0 | 0 |
 
 ## Transport segment test (from 6 Dec 2026)
 Same product and offer for road hauliers of 10 to 50 FTE: transport orders that customers send by mail or pdf (loading and unloading address, date, pallets, weight) become lines for their planning: in Excel, or in an import file where their planning software allows it. Text v3t in `outbox/make_batch.py`; free-test columns in `free-test.md`. Batch 04 (which replaced the unsent batch 03) mails 4 firms (B.B. Trans, Transport De Smedt, Transport T.D.M, Benelux Logistiek). Evidence is thin: no firm's own site could be read in the unattended run, so the order channel is unverified; the replies will tell. Kept if it gives a positive reply at a better rate than wholesale; dropped quietly otherwise.

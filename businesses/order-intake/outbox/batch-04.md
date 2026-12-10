@@ -2,7 +2,7 @@
 
 8 new contacts and 26 follow-ups. New contacts: impersonal addresses of legal persons only (source per row). Sent from atlasholding.hq@gmail.com only after Salah replies "send" in the CEO run's chat. Never more than 15 new contacts per calendar day: check `sent_on` in log.csv first. Follow-ups are replies in the thread of the first email (Gmail reply tool, `messageId` = `first_message_id`, `to` set explicitly) and are not new contacts. Before sending, the sending run re-reads each thread and drops every follow-up whose company has replied, bounced or said stop since the batch was written, and checks the Sent folder so that no email goes out twice.
 
-**Replaces batch 03** (drafted 6 Dec, never sent: no "send" came in the 6 Dec run's chat). Same 7 new contacts and 26 first follow-ups, plus 1 new contact (Seru Resto Service, a published order address). A "send" counts only in the chat of the 10 Dec CEO run.
+**Replaces batch 03** (drafted 6 Dec, never sent: no "send" came in the 6 Dec run's chat). Same 7 new contacts and 26 first follow-ups, plus 1 new contact (Seru Resto Service, a published order address). A "send" counts only in the chat of the 10 Dec CEO run. **Sent on 10 Dec 2026 at about 11:57 Belgian time after Salah's go-ahead in the 10 Dec run's chat: all 34 accepted by Gmail (message ids in batch-04.json).**
 
 ## New contacts
 
