@@ -6,7 +6,8 @@ From batch-03 on, the JSON is an object {"new": [...], "followups": [...]} and e
 its template in "tpl":
   new contacts:  v3 (wholesale/production), v3t (transport firms)
   follow-ups:    fu1 (first follow-up, about day 4), fu2 (second and last, about day 10);
-                 fu1t / fu2t are the same for transport firms (text v3t)
+                 fu1t / fu2t are the same for transport firms (text v3t);
+                 fu2p = last follow-up that asks for a supplier price list instead (from 13 Dec)
 A follow-up is a reply in the thread of the first email (Gmail reply tool,
 messageId = first_message_id, `to` set explicitly).
 Fields: new = kbo, name, legal, town, to, source, tpl; follow-up = kbo, name, to, first_message_id,
@@ -85,6 +86,17 @@ Is het niets voor jullie, dan hoort u niets meer van mij, tenzij u zelf antwoord
     "fu2": """Goedendag,
 
 Dit is mijn laatste mail hierover. Typt iemand bij {name} bestellingen over uit mail of pdf, dan zet ik er gratis één om in ingevulde orderregels in Excel, normaal binnen twee werkdagen. Stuur er gewoon één als antwoord door (namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar).
+
+Is het niets voor jullie, dan hoort u niets meer van mij, tenzij u zelf antwoordt.
+
+""" + SIGN,
+    # fu2p = last follow-up with a different ask (CEO decision 13 Dec, doctrine 8 course change):
+    # a supplier's new price list instead of an order. For contacts who did not answer the first email and fu1.
+    "fu2p": """Goedendag,
+
+Dit is mijn laatste mail, deze keer met een andere vraag. Krijgt {name} rond 1 januari nieuwe prijslijsten van leveranciers, als pdf of Excel? En moet iemand die prijzen dan overtypen in uw systeem?
+
+Stuur me dan als antwoord één prijslijst van een leverancier door (tot 20 pagina's), een lijst die u mag delen, bijvoorbeeld een brutoprijslijst. Normaal krijgt u die binnen twee werkdagen gratis terug als Excel-bestand met één regel per artikel: code, omschrijving, eenheid en prijs. Wat niet zeker is, staat gemarkeerd als "te controleren". Daarna verwijder ik de prijslijst, en u zit nergens aan vast.
 
 Is het niets voor jullie, dan hoort u niets meer van mij, tenzij u zelf antwoordt.
 

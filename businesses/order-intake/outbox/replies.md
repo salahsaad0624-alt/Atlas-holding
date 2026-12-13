@@ -54,4 +54,18 @@ Met vriendelijke groet,
 Salah Saad
 
 ## E. "Stop"
-No reply. Set `do_not_contact` to `yes` in `log.csv` the same run. After template D, do the same.
+No reply. Set `do_not_contact` to `yes` in `log.csv` the same run. After template D, do the same. A plain "no" (no question in it) also gets no reply (CEO decision 13 Dec); template D only when the no asks for an answer.
+
+## F. Interested in the price-list test (text fu2p), no list sent yet
+Onderwerp: Re: [onderwerp]
+
+Goedendag,
+
+Fijn. Stuur gerust één prijslijst van een leverancier door als antwoord op deze mail (pdf of Excel, tot 20 pagina's), een lijst die u mag delen, bijvoorbeeld een brutoprijslijst. Normaal krijgt u binnen twee werkdagen een Excel-bestand terug met één regel per artikel: code, omschrijving, eenheid en prijs. Wat niet zeker is, staat gemarkeerd als "te controleren". Na de test verwijder ik de prijslijst.
+
+Met vriendelijke groet,
+Salah Saad
+
+(The result email uses template B with "prijslijst" and "artikelen" instead of "bestellingen" and "orderregels". Output format: `free-test.md`, supplier price lists.)
+
+If a price-list lead asks the price, do not use template C (that is the order pilot). Draft instead: "Een vaste prijs voor het omzetten van uw prijslijsten stel ik voor na de test; die hangt af van hoeveel lijsten u krijgt en hoe vaak. De test zelf is gratis en vrijblijvend." Flag it for the next CEO run, which sets the price.

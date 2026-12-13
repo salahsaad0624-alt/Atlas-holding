@@ -4,7 +4,13 @@ The CEO keeps this list current: new ideas from each Sunday's exploration, with 
 
 Score (1 to 5 each, total out of 25): money before 22 Jan · reachable without Salah's time · uses our edge · starts at €0 · clean and legal.
 
-## Top 3 (Sun 6 Dec 2026)
+## Top 3 (Sun 13 Dec 2026)
+1. **AI order intake (#1), now only for firms that publish an order address** (bestellingen@, bestel@, orders@). Course change of 13 Dec (`order-intake/plan.md`). Total 20.
+2. **Supplier price-list ask (#16)**, a test inside #1: the last follow-up to 24 firms on Thu 17 Dec asks for one supplier price list instead of an order. Total 18, but it costs nothing to test this week and the 1 January timing is real.
+3. **Transport order intake (#2)**, testing: 4 firms mailed 10 Dec, 0 replies so far, fu1t in batch 05. Total 20.
+Next in line: #25 (order intake for small medical and parapharmacy wholesalers, 19 on paper, untested): screen it at the next run if the order-address pool runs dry.
+
+## Top 3 (Sun 6 Dec 2026, kept for history)
 1. **AI order intake for wholesalers and producers** (slot 1, live). Total 20.
 2. **Transport order intake** (same product, transport firms that get orders by mail or pdf). Total 20. **Tested this week**: 4 transport firms in batch 03 (text v3t). Counts as a segment of slot 1, not a new business.
 3. **Ramadan pre-order and catering order intake for halal butchers, bakeries and caterers** (an order form, a WhatsApp reply text and an order sheet; Dutch, French, Arabic). Total 18. Not tested yet: the scan found almost no published impersonal addresses (most of these shops show only WhatsApp, Instagram or a phone number), so cold email cannot reach 15 a day. Test only if a source of published info@ addresses turns up; buying window is January (Ramadan expected from about 8 Feb 2027).
@@ -27,6 +33,21 @@ Score (1 to 5 each, total out of 25): money before 22 Jan · reachable without S
 | 13 | EUDR data prep for small coffee, cocoa and chocolate firms | Small firms from 30 Jun 2027 ([Unizo](https://www.unizo.be/nieuw-2026), stored copy) | 1·3·2·5·3 = 14 | parked until spring 2027 |
 | 14 | Accessibility (EAA) quick scan for webshops | Applies since 28 Jun 2025, enforcement on complaints ([craftzing](https://www.craftzing.com/our-insights/articles/european-accessibility-act-in-belgium-compliance-complaints-penalties)) | n/a | excluded: Salah parked EAA audits in Nov 2026 |
 | 15 | Self-serve "order PDF to Excel" tool | PDF-to-Excel at $0.06 to $0.12 a page ([invoicedataextraction.com](https://invoicedataextraction.com/nl/pricing)) | 1·5·2·5·5 = 18 on paper | killed: a commodity with no price room; keep #1 as a done-for-you service |
+| 16 | Supplier price-list conversion around 1 January (inside #1) | Van Marcke's list of price changes (generated 7 Dec 2026) has 86 entries dated 1 Jan 2027 ([PDF](https://information.vanmarcke.com/PriceModifications.pdf)); wholesaler pain not proven, ERPs import clean Excel themselves (Odoo forum, Exact blog, undated) | 2·4·3·5·4 = 18 | **testing**: text fu2p, Thu 17 Dec, 24 firms |
+| 17 | Supplier catalog to webshop CSV (Shopify, WooCommerce, Lightspeed) for NL/FR webshops | Fiverr: $25 for up to 2,500 SKUs ([nl.fiverr.com/sufu_bhai](https://nl.fiverr.com/sufu_bhai/convert-any-vendor-file-into-shopify-csv-or-matrixify-format), seen 13 Dec) | 1·4·2·5·5 = 17 | killed: $25 price floor, needs a marketplace account (key 2) or a new cold list |
+| 18 | Invoice/order PDF to accounting import with n8n for Belgian SMEs | Fiverr n8n invoice gig from $120 ([nl.fiverr.com/raphael_damblin](https://nl.fiverr.com/raphael_damblin/automate-your-invoice-processing-with-n8n-and-ai), seen 13 Dec); Belgian agency workflows €500 to €2,000 ([lunidev.com](https://lunidev.com/nl/blog/ai-workflow-automation-kmo-gids-2026), seen 13 Dec) | 2·3·3·5·4 = 17 | killed: overlaps #1 and #6 (Peppol software, accountants) |
+| 19 | Solden promo texts and price labels for clothing and shoe shops (3 to 31 Jan) | VLAIO solden page (no date; [vlaio.be](https://www.vlaio.be/nl/begeleiding-advies/vergunningen-getuigschriften/sector-overschrijdende-vergunningen/solden-en-uitverkopen)) | 1·3·2·5·3 = 14 | killed: 3 weeks away, shops rarely publish info@, close to legal advice (sperperiode) |
+| 20 | Staff notices and HR documents for 2027 social changes | Partena "Wat verandert er in 2027", updated 10 Dec 2026 ([partena-professional.be](https://www.partena-professional.be/nl/node/22746)) | 1·3·1·5·4 = 14 | killed: social secretariats give this free to their clients |
+| 21 | NIS2 help for small suppliers (questionnaires, policies) | CCB, 16 Apr 2026 ([ccb.belgium.be](https://ccb.belgium.be/news/nis2-18-april-2026-deadline-what-essential-entities-must-have-place)) | 1·2·1·5·3 = 12 | killed: needs an expert and calls |
+| 22 | VAT exemption threshold questions for micro firms (2027 change) | search-result titles only (vatcalc.com, bdo.nl), page not read | n/a | killed: tax advice (rule 4.6) and unverified |
+| 23 | Public fixed-price "no call needed" automation package | Dutch agency prices only after an intake call ([vanbeaumond.nl](https://vanbeaumond.nl/blog/wat-kost-een-ai-workflow-automatisering), seen 13 Dec) | 1·3·3·4·5 = 16 | parked: needs a public page (posting, key 3) and a reply asking for price first |
+| 24 | Order intake for Arabic-speaking food importers (Antwerp, Brussels, Ghent) | no evidence yet; edge = Arabic | 2·2·5·5·4 = 18 | untested: published order addresses unknown; Brussels firms are French-speaking |
+| 25 | Order intake for small medical and parapharmacy wholesalers | edge: Salah studies pharmacy; Hospidex (29 FTE) bounced on 1 Dec, so the segment is untested | 2·4·4·5·4 = 19 | next segment to screen; orders may show patient data: the free-test rule (never process health data) applies |
+| 26 | Dutch business templates on Etsy (AI, Notion) | a BE shop has 6 sales in 7 months ([etsy.com/be/shop/CreatifyStoreStudio](https://www.etsy.com/be/shop/CreatifyStoreStudio), seen 13 Dec) | 1·4·1·5·5 = 16 | killed: weak demand, account needed |
+| 27 | "Runs on your own hardware" option for order intake (Salah's PC with local models for tests) | own asset (`CLAUDE.md` section 7) | n/a | not a business: a selling point for #1 pilots only |
 
 ## Own numbers (lens 5)
 29 cold emails sent (1 and 3 Dec), 2 bounced, 1 "stop", 0 positive. Too early to read (no follow-up sent yet). The real constraint this week was lead supply: of 93 firms screened on 6 Dec, 7 were picked (size and published address checked, order channel unverified for all; 2 picked despite doubts), and a second screen of 25 firms without a KBO address found no usable address (`order-intake/outbox/screened.csv`).
+
+## Own numbers (Sun 13 Dec)
+37 first emails (35 delivered), 26 first follow-ups, 0 positive, 3 negative: 2 "stop" and 1 "AI is already in our system" (Claessens Koffie, 11 Dec). Lead supply is still the limit: the 13 Dec screening found 5 firms with a published or labelled order address among about 30 checked, and 3 passed (Agora Culinair Vandael is part of a group; Tertholen's KBO number and size were not found); the search tool in unattended runs returns titles and links only, no snippets, so addresses cannot be read from results.

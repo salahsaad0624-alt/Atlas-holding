@@ -188,3 +188,23 @@ kbo,company,checked_on,result,reason
 0400.667.111,Algemeen Baanvervoer Fr. en G. De Smedt,2026-12-10,picked batch 04,moved from batch 03 (never sent)
 0883.235.577,Transport T.D.M,2026-12-10,picked batch 04,moved from batch 03 (never sent)
 0455.423.512,Benelux Logistiek,2026-12-10,picked batch 04,moved from batch 03 (never sent)
+0421.252.588,Good Meat,2026-12-13,picked batch 05,"28.9 FTE (busibee, year n/a); orders@goodmeat.be in own-site footer next to info@; horeca meat supplier, also private buyers; family business"
+0470.585.404,Dranken Van Eetvelde,2026-12-13,picked batch 05,"24.2 FTE (busibee, year n/a); bestel@ under heading BESTELLEN on own site; horeca, firms, events, also parties; sister firm Drankgigant Lokeren (0884.278.526), no outside parent seen"
+0439.282.217,Massafrit (Good'n Food),2026-12-13,picked batch 05,"18.4 FTE (busibee, year n/a); own site: orders by phone or by email via info@goodnfood.be; horeca and fastfood wholesale only"
+0415.667.566,Agora Culinair Vandael,2026-12-13,excluded,"23.8 FTE; bestellingen@vandael.com, but director ROMAPE (rep. Vleugels) and the name point to the Vleugels family group Agora Culinair (owns wholesalers, retaildetail.be 7 Apr 2016): not independent"
+0449.535.018,Bakkerijgrondstoffen Soenens,2026-12-13,spare,"14.1 FTE; info@ only, 'Bestellen' menu leads to a login portal: weak sign of email orders"
+0877.877.912,Vernaet,2026-12-13,excluded,"4 FTE (busibee, year n/a)"
+,Tertholen (Dilbeek),2026-12-13,spare,"info@; site says orders by phone, fax or email; KBO and FTE not found by search"
+0460.742.971,Alfa Fish,2026-12-13,excluded,"58.4 FTE, above 50"
+0816.584.503,Biervliet Freez Center,2026-12-13,excluded,4 FTE
+0861.594.877,Horeca Foods,2026-12-13,excluded,36.4 FTE but no address found
+,Delobelle Food Service,2026-12-13,excluded,"4.6 FTE, no address"
+,Spuntini,2026-12-13,excluded,104.3 FTE
+,Verbiest Vis / Daniels Azuur / Mosselman Seafood,2026-12-13,excluded,group of three firms
+,Precon,2026-12-13,excluded,part of a group
+,Butcher's Craft / De Laet & Van Haver,2026-12-13,excluded,"multi-brand group, sales@ only"
+,"Kaashandel Goossens, Vleeshandel Vens, Bosco-Fruit, Dranken Vandenameele, Noyan Food, Culivier, Gulcan Horeca, 't Vleeshuis",2026-12-13,excluded,"no order address: info@ without order label, forms or portals, or a person's address only"
+0428.218.772,Van de Velde-Willems,2026-12-13,excluded,"9.5 FTE, no address found"
+0471.352.890,Total Industrial Supplies & Outsourcing,2026-12-13,excluded,"5.9 FTE, no address found"
+,Belgian Paper Convertors,2026-12-13,excluded,"sales@ only, sells through wholesalers"
+,"Zelektro, Profipack",2026-12-13,excluded,address or legal name not readable (email hidden or not shown)
