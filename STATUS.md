@@ -1,6 +1,6 @@
 # Atlas Holding: status
 
-Last update: 13 Dec 2026 (CEO Sunday run).
+Last update: 14 Dec 2026 (CEO Sunday run of 13 Dec, after the batch 05 send).
 
 ## Score
 | Goal | Received so far | Days left |
@@ -18,7 +18,7 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 ## Slots (max 4 live)
 | # | Business | Status | Since | Needs Salah's meetings? |
 |---|---|---|---|---|
-| 1 | AI order intake for B2B wholesalers and producers, plus a transport-firm test (`businesses/order-intake/`) | Live. Sent: 15 on 1 Dec, 14 on 3 Dec (2 bounced, 1 "stop", 0 positive by 10 Dec). Batch 03 never sent; batch 04 (8 new + 26 first follow-ups) sent 10 Dec after Salah's go-ahead (replies since: Driesen "STOP", Claessens Koffie no). Batch 05 (3 new + 8 fu1) drafted 13 Dec, waits for "send". Course change 13 Dec: see Decisions | 1 Dec 2026 | Yes (the one meetings slot) |
+| 1 | AI order intake for B2B wholesalers and producers, plus a transport-firm test (`businesses/order-intake/`) | Live. Sent: 15 on 1 Dec, 14 on 3 Dec (2 bounced, 1 "stop", 0 positive by 10 Dec). Batch 03 never sent; batch 04 (8 new + 26 first follow-ups) sent 10 Dec after Salah's go-ahead (replies since: Driesen "STOP", Claessens Koffie no). Batch 05 (3 new + 8 fu1) sent 14 Dec after Salah's "send". Course change 13 Dec: see Decisions | 1 Dec 2026 | Yes (the one meetings slot) |
 | 2 | (free) | | | |
 | 3 | (free) | | | |
 | 4 | (free) | | | |
@@ -74,14 +74,14 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 | 02 | 3 Dec 2026, about 05:15, after Salah's "send" (text v2) | 14 | 0 (the 13 follow-ups moved to batch 03) | 0 by 6 Dec | 1 ("stop", IP Security Distribution) |
 | 03 | not sent: no "send" came in the 6 Dec run's chat; withdrawn 10 Dec, contents moved to batch 04 | (7) | (26) | | |
 | 04 | 10 Dec 2026, about 11:57 Belgian time, after Salah's go-ahead in the 10 Dec run's chat; 34 of 34 accepted by Gmail | 8 (batch 03's 7 + Seru Resto Service) | 26 (fu1: 13 to batch 01, 13 to batch 02) | 0 by 13 Dec 01:45 | 2 by 13 Dec 01:45, both negative: Driesen "STOP" (10 Dec), Claessens Koffie no (11 Dec) |
-| 05 | drafted 13 Dec, waits for "send" in the 13 Dec run's chat | 3 (Good Meat, Dranken Van Eetvelde, Good'n Food: all publish an order address) | 8 (fu1 to batch 04's new contacts) | | |
+| 05 | 14 Dec 2026, about 13:41 Belgian time, after Salah's "send" in the 13 Dec run's chat; 11 of 11 accepted by Gmail | 3 (Good Meat, Dranken Van Eetvelde, Good'n Food: all publish an order address) | 8 (fu1 to batch 04's new contacts) | 0 at send | 0 at send |
 
 ## Open items for Salah
 - Approval item 1 on #2 (get set up to invoice within a week of a customer's yes): open until a customer says yes. Item 2 (Gmail sender name) is done.
 - (Done 10 Dec: batch 04 sent. A "send" in the 6 Dec chat no longer counts: batch 03 is withdrawn and its emails are already out.)
 - If a firm replies with an order: say "send" in that day's inbox-check chat the same day. The emails promise the result normally within 2 working days, and batch 03 already waited 4 days for a "send".
 - LinkedIn notes in the Claude Project "Online Business": 13 from 6 Dec (`claude/linkedin-week-2026-12-06.md`, Driesen withdrawn) and 3 from 13 Dec (`claude/linkedin-week-2026-12-13.md`, for the batch 05 firms, only after batch 05 is sent). None logged as sent yet.
-- "send" for batch 05 in the 13 Dec run's chat (3 new contacts, 8 follow-ups; no prices, no call times).
+- (Done 14 Dec: batch 05 sent.)
 - A live session (about 20 minutes, desktop app open on his PC) to extend the lead list to all of Flanders from the KBO data on his PC. Without it, new contacts stay at a few a week.
 - (Closed: the Thursday-batch question. The rulebook and `agents/ceo.md` now set two batches a week, Sunday and Thursday.)
 
@@ -119,3 +119,4 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - **LinkedIn:** only 3 new notes this week (Project, `claude/linkedin-week-2026-12-13.md`), because the 13 notes of 6 Dec are still unused.
 - **Atlas Data:** the Apify Store mail Salah forwarded on 10 Dec (Store clean-up, 5 new Actors a month from 14 Dec) is for the Atlas Data agents; nothing changed here. Atlas Data had 0 and 1 monthly users on 9 Dec (its `STATUS.md`); still not a slot.
 - No new approval items.
+- **14 Dec:** batch 05 sent after Salah's "send" (11 of 11 accepted). Next: Thu 17 Dec run = batch 06: fu2p to the 24 firms of batches 01 and 02, fu1 to batch 05's 3 new contacts, new contacts from screening. fu2 to batch 04's contacts from the Sun 20 Dec run (at least 5 days after their fu1 of 14 Dec).

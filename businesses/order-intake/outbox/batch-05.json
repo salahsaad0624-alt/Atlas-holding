@@ -1,5 +1,5 @@
 {
- "note": "**Course change (doctrine 8, 13 Dec):** new contacts come only from firms that publish an order address or label an address for orders on their own site (segment test; text v3 unchanged). Only 3 of about 25 food firms and 0 of 5 non-food firms checked on 13 Dec passed; the batch is short rather than padded. Follow-ups: fu1 to the 8 new contacts of batch 04 (first email Thu 10 Dec, so day 3 or later). fu2 to batches 01 and 02 is not in this batch: it goes at least 5 days after their fu1 of 10 Dec, so in the Thu 17 Dec run (text fu2p, the price-list ask).",
+ "note": "**Course change (doctrine 8, 13 Dec):** new contacts come only from firms that publish an order address or label an address for orders on their own site (segment test; text v3 unchanged). Only 3 of about 25 food firms and 0 of 5 non-food firms checked on 13 Dec passed; the batch is short rather than padded. Follow-ups: fu1 to the 8 new contacts of batch 04 (first email Thu 10 Dec, so day 3 or later). fu2 to batches 01 and 02 is not in this batch: it goes at least 5 days after their fu1 of 10 Dec, so in the Thu 17 Dec run (text fu2p, the price-list ask). **Sent on Mon 14 Dec 2026 at about 13:41 Belgian time after Salah's \"send\" in the 13 Dec run's chat: all 11 accepted by Gmail (message ids in batch-05.json).**",
  "new": [
   {
    "kbo": "0421.252.588",
@@ -10,7 +10,9 @@
    "source": "own website goodmeat.be/nl, footer contact block, orders@ next to info@ (read 13 Dec 2026); meat supplier to horeca, also sells to private buyers; 28.9 FTE (busibee.be, year not shown); family business, no parent seen",
    "tpl": "v3",
    "subject": "T.a.v. de zaakvoerder: hoeveel bestellingen typt Good Meat nog over?",
-   "body": "Goedendag,\n\nHoeveel bestellingen typt iemand bij Good Meat elke dag over uit een mail of pdf? Vijf? Vijftig? Telkens opnieuw productcodes, aantallen en leverdata intikken, en hopen dat er geen tikfout tussen zit.\n\nDat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke bestellingen leest en klaarzet als orderregels voor uw eigen systeem: Exact, Odoo, Business Central of gewoon Excel. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.\n\nEerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon \"ja\".\n\nBent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de bestellingen verwerkt.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n"
+   "body": "Goedendag,\n\nHoeveel bestellingen typt iemand bij Good Meat elke dag over uit een mail of pdf? Vijf? Vijftig? Telkens opnieuw productcodes, aantallen en leverdata intikken, en hopen dat er geen tikfout tussen zit.\n\nDat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke bestellingen leest en klaarzet als orderregels voor uw eigen systeem: Exact, Odoo, Business Central of gewoon Excel. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.\n\nEerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon \"ja\".\n\nBent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de bestellingen verwerkt.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n",
+   "sent_message_id": "1a2749220f3cb3c4",
+   "sent_on": "2026-12-14"
   },
   {
    "kbo": "0470.585.404",
@@ -21,7 +23,9 @@
    "source": "own website drankenvaneetvelde.be/bestellen, under the heading BESTELLEN (pickups and deliveries) (read 13 Dec 2026); \"voor jouw horecazaak, bedrijf of evenement\", also party deliveries; 24.2 FTE (busibee.be, year not shown); family directors, sister company Drankgigant Lokeren (0884.278.526), no outside parent seen",
    "tpl": "v3",
    "subject": "T.a.v. de zaakvoerder: hoeveel bestellingen typt Dranken Van Eetvelde nog over?",
-   "body": "Goedendag,\n\nHoeveel bestellingen typt iemand bij Dranken Van Eetvelde elke dag over uit een mail of pdf? Vijf? Vijftig? Telkens opnieuw productcodes, aantallen en leverdata intikken, en hopen dat er geen tikfout tussen zit.\n\nDat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke bestellingen leest en klaarzet als orderregels voor uw eigen systeem: Exact, Odoo, Business Central of gewoon Excel. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.\n\nEerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon \"ja\".\n\nBent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de bestellingen verwerkt.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n"
+   "body": "Goedendag,\n\nHoeveel bestellingen typt iemand bij Dranken Van Eetvelde elke dag over uit een mail of pdf? Vijf? Vijftig? Telkens opnieuw productcodes, aantallen en leverdata intikken, en hopen dat er geen tikfout tussen zit.\n\nDat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke bestellingen leest en klaarzet als orderregels voor uw eigen systeem: Exact, Odoo, Business Central of gewoon Excel. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.\n\nEerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon \"ja\".\n\nBent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de bestellingen verwerkt.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n",
+   "sent_message_id": "1a27492224919bb9",
+   "sent_on": "2026-12-14"
   },
   {
    "kbo": "0439.282.217",
@@ -32,7 +36,9 @@
    "source": "own website goodnfood.be/nl/over-ons: \"Bestellen kan ook telefonisch ... of per e-mail via info@goodnfood.be\" (read 13 Dec 2026); wholesale for horeca and fastfood only; 18.4 FTE (busibee.be, year not shown); family directors, no group seen",
    "tpl": "v3",
    "subject": "T.a.v. de zaakvoerder: hoeveel bestellingen typt Good'n Food nog over?",
-   "body": "Goedendag,\n\nHoeveel bestellingen typt iemand bij Good'n Food elke dag over uit een mail of pdf? Vijf? Vijftig? Telkens opnieuw productcodes, aantallen en leverdata intikken, en hopen dat er geen tikfout tussen zit.\n\nDat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke bestellingen leest en klaarzet als orderregels voor uw eigen systeem: Exact, Odoo, Business Central of gewoon Excel. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.\n\nEerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon \"ja\".\n\nBent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de bestellingen verwerkt.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n"
+   "body": "Goedendag,\n\nHoeveel bestellingen typt iemand bij Good'n Food elke dag over uit een mail of pdf? Vijf? Vijftig? Telkens opnieuw productcodes, aantallen en leverdata intikken, en hopen dat er geen tikfout tussen zit.\n\nDat wil ik sneller maken. Ik ben Salah uit Leuven en ik bouw een AI-toepassing die zulke bestellingen leest en klaarzet als orderregels voor uw eigen systeem: Exact, Odoo, Business Central of gewoon Excel. Iemand van uw team keurt elk voorstel nog goed, dus er gaat niets ongezien door.\n\nEerst zien, dan geloven? Stuur me als antwoord één gewone bestelling door. Maak vooraf namen, e-mailadressen en telefoonnummers van personen onleesbaar. Normaal krijgt u die binnen twee werkdagen gratis terug als ingevulde orderregels in Excel. Daarna verwijder ik de bestelling, en u zit nergens aan vast. Liever eerst meer uitleg? Antwoord dan gewoon \"ja\".\n\nBent u niet de zaakvoerder? Stuur deze mail dan gerust door naar hem of haar, of naar wie bij jullie de bestellingen verwerkt.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n",
+   "sent_message_id": "1a2749225c8d9edb",
+   "sent_on": "2026-12-14"
   }
  ],
  "followups": [
@@ -46,7 +52,9 @@
    "batch": "04",
    "tpl": "fu1",
    "subject": "Re: T.a.v. de zaakvoerder: hoeveel bestellingen typt United Contractors Team nog over?",
-   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij United Contractors Team bestellingen binnen per mail of pdf die iemand daarna overtypt?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nVerwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n"
+   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij United Contractors Team bestellingen binnen per mail of pdf die iemand daarna overtypt?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nVerwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n",
+   "sent_message_id": "1a274928d71854a6",
+   "sent_on": "2026-12-14"
   },
   {
    "kbo": "0413.916.717",
@@ -58,7 +66,9 @@
    "batch": "04",
    "tpl": "fu1",
    "subject": "Re: T.a.v. de zaakvoerder: hoeveel bestellingen typt Drukkerij Atlanta nog over?",
-   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Drukkerij Atlanta bestellingen binnen per mail of pdf die iemand daarna overtypt?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nVerwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n"
+   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Drukkerij Atlanta bestellingen binnen per mail of pdf die iemand daarna overtypt?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nVerwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n",
+   "sent_message_id": "1a2749290eb8c7e6",
+   "sent_on": "2026-12-14"
   },
   {
    "kbo": "0457.067.364",
@@ -70,7 +80,9 @@
    "batch": "04",
    "tpl": "fu1",
    "subject": "Re: T.a.v. de zaakvoerder: hoeveel bestellingen typt Casteels nv nog over?",
-   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Casteels nv bestellingen binnen per mail of pdf die iemand daarna overtypt?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nVerwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n"
+   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Casteels nv bestellingen binnen per mail of pdf die iemand daarna overtypt?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nVerwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n",
+   "sent_message_id": "1a2749295be48677",
+   "sent_on": "2026-12-14"
   },
   {
    "kbo": "0422.065.212",
@@ -82,7 +94,9 @@
    "batch": "04",
    "tpl": "fu1",
    "subject": "Re: T.a.v. de zaakvoerder: hoeveel bestellingen typt Seru Resto Service nog over?",
-   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Seru Resto Service bestellingen binnen per mail of pdf die iemand daarna overtypt?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nVerwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n"
+   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Seru Resto Service bestellingen binnen per mail of pdf die iemand daarna overtypt?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nVerwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n",
+   "sent_message_id": "1a2749297e8d897f",
+   "sent_on": "2026-12-14"
   },
   {
    "kbo": "0447.057.855",
@@ -94,7 +108,9 @@
    "batch": "04",
    "tpl": "fu1t",
    "subject": "Re: T.a.v. de zaakvoerder: hoeveel transportopdrachten typt B.B. Trans nog over?",
-   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij B.B. Trans transportopdrachten binnen per mail of pdf die iemand daarna overtypt in de planning?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone transportopdracht door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde regels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nDoet een collega de planning? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n"
+   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij B.B. Trans transportopdrachten binnen per mail of pdf die iemand daarna overtypt in de planning?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone transportopdracht door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde regels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nDoet een collega de planning? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n",
+   "sent_message_id": "1a274929ac23b658",
+   "sent_on": "2026-12-14"
   },
   {
    "kbo": "0400.667.111",
@@ -106,7 +122,9 @@
    "batch": "04",
    "tpl": "fu1t",
    "subject": "Re: T.a.v. de zaakvoerder: hoeveel transportopdrachten typt Transport De Smedt nog over?",
-   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Transport De Smedt transportopdrachten binnen per mail of pdf die iemand daarna overtypt in de planning?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone transportopdracht door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde regels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nDoet een collega de planning? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n"
+   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Transport De Smedt transportopdrachten binnen per mail of pdf die iemand daarna overtypt in de planning?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone transportopdracht door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde regels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nDoet een collega de planning? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n",
+   "sent_message_id": "1a274929efadec4b",
+   "sent_on": "2026-12-14"
   },
   {
    "kbo": "0883.235.577",
@@ -118,7 +136,9 @@
    "batch": "04",
    "tpl": "fu1t",
    "subject": "Re: T.a.v. de zaakvoerder: hoeveel transportopdrachten typt Transport T.D.M nog over?",
-   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Transport T.D.M transportopdrachten binnen per mail of pdf die iemand daarna overtypt in de planning?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone transportopdracht door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde regels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nDoet een collega de planning? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n"
+   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Transport T.D.M transportopdrachten binnen per mail of pdf die iemand daarna overtypt in de planning?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone transportopdracht door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde regels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nDoet een collega de planning? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n",
+   "sent_message_id": "1a27492a3fed6905",
+   "sent_on": "2026-12-14"
   },
   {
    "kbo": "0455.423.512",
@@ -130,7 +150,9 @@
    "batch": "04",
    "tpl": "fu1t",
    "subject": "Re: T.a.v. de zaakvoerder: hoeveel transportopdrachten typt Benelux Logistiek nog over?",
-   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Benelux Logistiek transportopdrachten binnen per mail of pdf die iemand daarna overtypt in de planning?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone transportopdracht door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde regels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nDoet een collega de planning? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n"
+   "body": "Goedendag,\n\nEen korte opvolging van mijn mail van donderdag 10 december: komen er bij Benelux Logistiek transportopdrachten binnen per mail of pdf die iemand daarna overtypt in de planning?\n\nDan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone transportopdracht door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde regels in Excel. Liever eerst meer uitleg? Een kort \"ja\" volstaat.\n\nDoet een collega de planning? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een \"nee\" ook prima.\n\nVriendelijke groeten,\nSalah Saad\nLeuven\natlasholding.hq@gmail.com\n\nLiever geen mails meer van mij? Antwoord \"stop\" en ik mail u niet meer.\n",
+   "sent_message_id": "1a27492a7dde2eb4",
+   "sent_on": "2026-12-14"
   }
  ]
 }
