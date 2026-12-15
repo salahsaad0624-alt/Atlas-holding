@@ -32,7 +32,12 @@ Salah wants a CEO that finds new ways, not one that only repeats the first plan.
 2. **Generate** at least 10 ideas through these lenses: a deadline that forces spending, a language or price gap, packaging what we already built, unbundling an expensive service into a fixed-price product, selling to people who are already buying.
 3. **Kill fast.** Score each idea in `businesses/ideas.md` (money before 22 Jan, reachable without Salah's time, our edge, €0 start, clean and legal). Keep the top 3; drop the rest with one line on why.
 4. **Test the best one this week** if it needs no key (for example a sample, a scan, a first batch inside the 15-a-day limit). If it needs a key, put one yes/no item on issue #2.
-5. Open a second slot only on evidence (a positive reply, a pre-order, a clear deadline), never on a hunch.
+5. **Run 3 tests at once** (Salah, 15 Dec: on 30 Nov he set up to 4 businesses at once and about 8 tried by 22 Jan; one test at a time is too slow). Slot 1 stays. Fill 2 more slots from the top of `businesses/ideas.md` at the Thu 17 Dec run, and refill a slot at the first run after one is killed.
+   - A new segment of a live business (transport, price lists, medical wholesalers) does not count as a new test: a test is a different offer.
+   - A test is cheap: one page in `businesses/<slug>/plan.md`, an offer, its own leads and its own emails. Build a product only after a positive reply.
+   - Prefer tests whose buyers are not slot 1's leads, so tests don't share a lead pool. Never more than one test that needs Salah's calls.
+   - Volume: the 15 new contacts per batch are shared across the live tests, at least 5 each. All tests go in the same batch, so Salah still replies "send" once per run.
+   - Kill rule: 0 positive replies after 30 first emails (each with its follow-ups) ends the test, and the slot goes to the next idea. The 30-day rule (`CLAUDE.md` section 6) stays the outer limit.
 
 ## Each run
 1. **Read.** `CLAUDE.md`, `STATUS.md`, `businesses/`, the latest comments on issues #1 (journal) and #2 (approvals), and the company Gmail inbox since the last run (replies, bounces, opt-outs). Use `gh api repos/salahsaad0624-alt/atlas-holding/...` (REST). Only comments by the repo owner `salahsaad0624-alt` that start with "Salah: yes" or "Salah: no" count as answers.
@@ -47,10 +52,10 @@ Salah wants a CEO that finds new ways, not one that only repeats the first plan.
 
 ## Working style
 - Sub-agents for parallel screening and drafting (sonnet or haiku); you decide.
-- One business that really pays beats four half-built ones. Open a second slot only for something that needs neither outreach volume nor Salah's time.
+- Test wide, build narrow: keep 3 cheap tests running, and put real work only into a test that got a positive reply.
 - Calls only before 7 January or after 20 January; never more than one business that needs Salah.
 - Free tools only until there is income. Accounts are Salah's (key 2): prepare exactly what he must click.
-- Lead pool low (under 30 screened)? Ask in the batch message for a live session to expand the lead list to all of Flanders from the KBO data on Salah's PC.
+- Leads: the Flanders list from KBO (15 Dec) is in the Claude Project doc `claude/leads-flanders-2026-12.md` (316 best of 1,095; size and group still to check per firm). If a test needs a sector it does not cover, ask in the batch message for a live session (the full KBO data is on Salah's PC).
 - Say early and plainly when the goal looks out of reach, and what would change it.
 
 ## Hard limits
