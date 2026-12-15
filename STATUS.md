@@ -82,7 +82,7 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - If a firm replies with an order: say "send" in that day's inbox-check chat the same day. The emails promise the result normally within 2 working days, and batch 03 already waited 4 days for a "send".
 - LinkedIn notes in the Claude Project "Online Business": 13 from 6 Dec (`claude/linkedin-week-2026-12-06.md`, Driesen withdrawn) and 3 from 13 Dec (`claude/linkedin-week-2026-12-13.md`, for the batch 05 firms, only after batch 05 is sent). None logged as sent yet.
 - (Done 14 Dec: batch 05 sent.)
-- A live session (about 20 minutes, desktop app open on his PC) to extend the lead list to all of Flanders from the KBO data on his PC. Without it, new contacts stay at a few a week.
+- (Done 15 Dec: the live session for a Flanders lead list. See "Update, 15 Dec 2026" below.)
 - (Closed: the Thursday-batch question. The rulebook and `agents/ceo.md` now set two batches a week, Sunday and Thursday.)
 
 ## Update, 3 Dec 2026 (chat session at Salah's request)
@@ -120,3 +120,11 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - **Atlas Data:** the Apify Store mail Salah forwarded on 10 Dec (Store clean-up, 5 new Actors a month from 14 Dec) is for the Atlas Data agents; nothing changed here. Atlas Data had 0 and 1 monthly users on 9 Dec (its `STATUS.md`); still not a slot.
 - No new approval items.
 - **14 Dec:** batch 05 sent after Salah's "send" (11 of 11 accepted). Next: Thu 17 Dec run = batch 06: fu2p to the 24 firms of batches 01 and 02, fu1 to batch 05's 3 new contacts, new contacts from screening. fu2 to batch 04's contacts from the Sun 20 Dec run (at least 5 days after their fu1 of 14 Dec).
+
+## Update, 15 Dec 2026 (chat session at Salah's request, his PC on)
+- **Flanders lead list built** from the KBO Open Data zip on Salah's PC (snapshot 27 Oct 2026). 1,095 firms pass the filters in `tools/kbo-leads/README.md` (employer, own-domain role address, Flanders, 1 to 4 establishments, started by 2021, not yet used or screened, not in the October Vlaams-Brabant list). By sector: 95 food wholesale, 109 food/drink producers, 386 other wholesale, 28 printing, 410 other manufacturing, 67 road freight. By address type: 3 order, 15 sales/verkoop/klantendienst, 1,077 info-type.
+- **Where:** the 316 best rows (order and sales addresses first, then food wholesale, food/drink producers, 100 other wholesalers) are in the Claude Project doc `claude/leads-flanders-2026-12.md`. The full 1,095 are only on Salah's PC (`C:\Users\Gamer\Atlas-holding\leads\leads-flanders-2026-12.csv`), which unattended runs cannot reach. No lead data in this repo, because it is public.
+- **Not in KBO:** size and group membership. Each pick still needs an FTE check (10 to 50) and an independence check. Some rows are clearly groups or franchises (the doc marks names that suggest a subsidiary; others, such as franchise supermarkets, are not marked).
+- **Finding for the 13 Dec course change (input for the Thu 17 Dec run, not a decision):** order addresses are rare. KBO: 3 of 1,095. Site check on 15 Dec (18 sites, mostly food, opened in the Claude app browser on Salah's PC, 17 loaded): 0 order addresses, 3 sales@ or verkoop@, 3 redirects to a group site. With the 13 Dec screening (3 of about 30), an order-address-only segment gives a few new contacts a week at most (estimate). The CEO decides whether to widen it to sales@/verkoop@ and to info@ of food wholesalers and producers.
+- **Not done:** n8n does not start with Windows, so the PC worker was off; the site check ran in the browser instead (slow, about 18 sites in 10 minutes) and was stopped after 18.
+- **Repo is public:** `data/leads-all.csv` and `data/leads-top100.csv` (added 30 Nov) hold up to 266 and 18 addresses that are not role addresses, many with a person's name. Asked Salah on 15 Dec whether to make the repo private.
