@@ -1,6 +1,6 @@
 # Atlas Holding: status
 
-Last update: 17 Dec 2026 (CEO Thursday run; batch 06 drafted, waits for Salah's "send").
+Last update: 17 Dec 2026 (CEO Thursday run, after the batch 06 send).
 
 ## Score
 | Goal | Received so far | Days left |
@@ -20,9 +20,9 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 ## Slots (max 4 live)
 | # | Business | Status | Since | Needs Salah's meetings? |
 |---|---|---|---|---|
-| 1 | AI order intake for B2B wholesalers and producers, plus a transport-firm test (`businesses/order-intake/`) | Live. Sent: 15 on 1 Dec, 14 on 3 Dec (2 bounced, 1 "stop", 0 positive by 10 Dec). Batch 03 never sent; batch 04 (8 new + 26 first follow-ups) sent 10 Dec after Salah's go-ahead (replies since: Driesen "STOP", Claessens Koffie no). Batch 05 (3 new + 8 fu1) sent 14 Dec after Salah's "send". Batch 06 drafted 17 Dec (5 new + 27 follow-ups). Course changes of 13 and 17 Dec: see Decisions | 1 Dec 2026 | Yes (the one meetings slot) |
-| 2 | Safety data sheets in one Excel register (`businesses/sds-register/`), €295 fixed | Test. 5 first emails drafted in batch 06, 0 sent | starts at the send of batch 06 | No |
-| 3 | Literature scans for medical device makers (`businesses/literature-scan/`), €600 fixed | Test. 5 first emails drafted in batch 06, 0 sent | starts at the send of batch 06 | No |
+| 1 | AI order intake for B2B wholesalers and producers, plus a transport-firm test (`businesses/order-intake/`) | Live. Sent: 15 on 1 Dec, 14 on 3 Dec (2 bounced, 1 "stop", 0 positive by 10 Dec). Batch 03 never sent; batch 04 (8 new + 26 first follow-ups) sent 10 Dec after Salah's go-ahead (replies since: Driesen "STOP", Claessens Koffie no). Batch 05 (3 new + 8 fu1) sent 14 Dec after Salah's "send". Batch 06 sent 17 Dec after Salah's "send" (5 new + 27 follow-ups). Course changes of 13 and 17 Dec: see Decisions | 1 Dec 2026 | Yes (the one meetings slot) |
+| 2 | Safety data sheets in one Excel register (`businesses/sds-register/`), €295 fixed | Test, live. 5 first emails sent (batch 06) | 17 Dec 2026 | No |
+| 3 | Literature scans for medical device makers (`businesses/literature-scan/`), €600 fixed | Test, live. 5 first emails sent (batch 06), 1 of them to a dead mailbox (Gynetics) | 17 Dec 2026 | No |
 | 4 | (free) | | | |
 
 ## Candidates already known
@@ -77,7 +77,7 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 | 03 | not sent: no "send" came in the 6 Dec run's chat; withdrawn 10 Dec, contents moved to batch 04 | (7) | (26) | | |
 | 04 | 10 Dec 2026, about 11:57 Belgian time, after Salah's go-ahead in the 10 Dec run's chat; 34 of 34 accepted by Gmail | 8 (batch 03's 7 + Seru Resto Service) | 26 (fu1: 13 to batch 01, 13 to batch 02) | 0 by 13 Dec 01:45 | 2 by 13 Dec 01:45, both negative: Driesen "STOP" (10 Dec), Claessens Koffie no (11 Dec) |
 | 05 | 14 Dec 2026, about 13:41 Belgian time, after Salah's "send" in the 13 Dec run's chat; 11 of 11 accepted by Gmail | 3 (Good Meat, Dranken Van Eetvelde, Good'n Food: all publish an order address) | 8 (fu1 to batch 04's new contacts) | 0 by 17 Dec | 0 human replies by 17 Dec (Good Meat: automatic order confirmation) |
-| 06 | not sent yet: drafted 17 Dec, waits for Salah's "send" in the 17 Dec run's chat | (15: 5 order intake, 5 SDS register, 5 literature scan) | (27: 24 fu2p, 3 fu1) | | |
+| 06 | 17 Dec 2026, 08:39 to 08:41 Belgian time, after Salah's "send" in the 17 Dec run's chat; 42 of 42 accepted by Gmail | 15 (5 order intake, 5 SDS register, 5 literature scan) | 27 (24 fu2p, 3 fu1) | 0 at send; 1 automatic "mailbox no longer monitored" (Gynetics) | 0 at send |
 
 ## Open items for Salah
 - Approval item 1 on #2 (get set up to invoice within a week of a customer's yes): open until a customer says yes. Item 2 (Gmail sender name) is done.
@@ -85,7 +85,7 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - If a firm replies with an order: say "send" in that day's inbox-check chat the same day. The emails promise the result normally within 2 working days, and batch 03 already waited 4 days for a "send".
 - LinkedIn notes in the Claude Project "Online Business": 13 from 6 Dec (`claude/linkedin-week-2026-12-06.md`, Driesen withdrawn) and 3 from 13 Dec (`claude/linkedin-week-2026-12-13.md`, for the batch 05 firms, only after batch 05 is sent). None logged as sent yet.
 - (Done 14 Dec: batch 05 sent.)
-- Batch 06: "send" in the 17 Dec run's chat.
+- (Done 17 Dec: batch 06 sent.)
 - Repo is still public (checked 17 Dec): switch it to private (GitHub, repo Settings, Danger Zone, Change visibility). The log names the firms we mail.
 - Google sent an account notice to the company mailbox on 13 Dec (key 2, yours): details in the 17 Dec run's chat.
 - (Done 15 Dec: the live session for a Flanders lead list. See "Update, 15 Dec 2026" below.)
@@ -149,3 +149,4 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - **Locus (bakery, Dilbeek)** has a published order address but 59.1 FTE, above our 10 to 50 range: kept as a spare.
 - **Reviewer (opus):** FAIL at first, 10 findings, all fixed; PASS in the second round: among them the PubMed wording (articles that mention a device, not articles about it), three contacts without a confirmed legal form or address (now supported: CoMoveIT NV with KBO number via companyweb.be, Gymna NV and address on its own site, CADskills BVBA via a directory and its address on its mtec-sc.org member page; KBO numbers of CADskills, Gymna and Orfit still to look up), and a sentence in v4 that could be read as asking for personal data.
 - No new approval items. Item 1 on #2 (invoicing after a first yes) covers the two new tests too; note that one €295 sale nets less than €185 after the €111.50 KBO registration.
+- **17 Dec, 08:41:** batch 06 sent after Salah's "send" (42 of 42 accepted). Totals now: 55 first emails, 37 first follow-ups, 24 last follow-ups. Gynetics: dead mailbox that refers to NexpringHealth; closed. A search result in the night run already pointed to nexpringhealth.com and was missed: for device makers, check the company name against a new owner before mailing. Next: Sun 20 Dec run = fu1 to batch 06's other 14 new contacts, fu2 to batch 04's 8 contacts, weekly report, exploration. fu2 to batch 05's 3 contacts from the Thu 24 Dec run.

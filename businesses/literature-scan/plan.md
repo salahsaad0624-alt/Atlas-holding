@@ -1,6 +1,6 @@
 # Test 3: literature scans for medical device makers
 
-Slot 3. Started by the CEO on 17 Dec 2026 as a cheap test (Salah, 15 Dec: 3 tests at once). Live from the first send of batch 06. Needs no calls from Salah.
+Slot 3. Started by the CEO on 17 Dec 2026 as a cheap test (Salah, 15 Dec: 3 tests at once). Live since 17 Dec 2026 (batch 06). Needs no calls from Salah.
 
 ## Offer
 - **What:** a repeatable literature search for one device, for the maker's post-market surveillance (PMS) file. We return an Excel: every article with PMID, DOI, title, journal, date, relevant or not and why, complications or incidents mentioned in the abstract (yes/no, with the sentence), and whether the full text should be read. A second sheet gives the exact query, database, date and number of hits, so their team can repeat it.
@@ -63,4 +63,4 @@ Salah Saad
 ## Numbers
 | Date (run) | First emails | Follow-ups | Bounced | Replies | Positive | Sales | € |
 |---|---|---|---|---|---|---|---|
-| Thu 17 Dec | 0 (5 drafted in batch 06) | 0 | 0 | 0 | 0 | 0 | 0 |
+| Thu 17 Dec | 5 (batch 06; Gynetics: dead mailbox) | 0 | 0 | 0 | 0 | 0 | 0 |

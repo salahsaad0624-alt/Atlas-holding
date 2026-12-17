@@ -10,6 +10,8 @@
 
 **At the send:** F25 (Good Meat) goes to info@goodmeat.be only; orders@goodmeat.be must be in neither To nor Cc. If the send falls on another day than 17 Dec, the PubMed sentence stays true (it names the date).
 
+**Sent on Thu 17 Dec 2026, 08:39 to 08:41 Belgian time, after Salah's "send" in this run's chat: all 42 accepted by Gmail, recipients and subjects checked against this file (message ids in batch-06.json).** Gynetics answered automatically that info@gynetics.be is no longer monitored and points to NexpringHealth: closed, no follow-up.
+
 ## New contacts
 
 | # | Test | Company (KBO) | Town | To | Address source and checks | Text | Subject |

@@ -67,7 +67,7 @@ Emails sent, replies, free tests done, calls held, pilots signed, euros received
 | Sun 6 Dec | 29 (batch 1 + batch 2 of 3 Dec, 14) | 2 | 1 ("stop") | 0 | 0 | 0 | 0 |
 | Thu 10 Dec | 63 (29 first emails + batch 04 of 10 Dec: 8 new, 26 fu1; batch 03 never sent) | 2 | 1 ("stop") | 0 | 0 | 0 | 0 |
 | Sun 13 Dec | 63 (37 first emails, 26 fu1; batch 05 drafted: 3 new, 8 fu1) | 2 | 3 (2 "stop", 1 no: "AI is already in our system") | 0 | 0 | 0 | 0 |
-| Thu 17 Dec | 74 (40 first emails, 34 fu1; batch 06 drafted: 5 new, 27 follow-ups) | 2 | 3 (the same; plus 1 automatic order confirmation from Good Meat) | 0 | 0 | 0 | 0 |
+| Thu 17 Dec | 106 (45 first emails, 37 fu1, 24 fu2p; batch 06 sent: 5 new, 27 follow-ups) | 2 | 3 (the same; plus 1 automatic order confirmation from Good Meat) | 0 | 0 | 0 | 0 |
 
 ## Transport segment test (from 6 Dec 2026)
 Same product and offer for road hauliers of 10 to 50 FTE: transport orders that customers send by mail or pdf (loading and unloading address, date, pallets, weight) become lines for their planning: in Excel, or in an import file where their planning software allows it. Text v3t in `outbox/make_batch.py`; free-test columns in `free-test.md`. Batch 04 (which replaced the unsent batch 03) mails 4 firms (B.B. Trans, Transport De Smedt, Transport T.D.M, Benelux Logistiek). Evidence is thin: no firm's own site could be read in the unattended run, so the order channel is unverified; the replies will tell. Kept if it gives a positive reply at a better rate than wholesale; dropped quietly otherwise.

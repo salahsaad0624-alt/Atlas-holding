@@ -1,6 +1,6 @@
 # Test 2: safety data sheets in one Excel register (SDS register)
 
-Slot 2. Started by the CEO on 17 Dec 2026 as a cheap test (Salah, 15 Dec: 3 tests at once). Live from the first send of batch 06. Needs no calls from Salah.
+Slot 2. Started by the CEO on 17 Dec 2026 as a cheap test (Salah, 15 Dec: 3 tests at once). Live since 17 Dec 2026 (batch 06). Needs no calls from Salah.
 
 ## Offer
 - **What:** the customer sends its safety data sheets (veiligheidsinformatiebladen, VIB/SDS, pdf). We return one Excel register: product, supplier, date and version of the sheet, signal word, H-statements, pictograms, hazardous components with CAS number, protection, storage, UN number, file name, and a "te controleren" column. Text is copied from the sheet, never guessed.
@@ -64,4 +64,4 @@ Salah Saad
 ## Numbers
 | Date (run) | First emails | Follow-ups | Bounced | Replies | Positive | Sales | € |
 |---|---|---|---|---|---|---|---|
-| Thu 17 Dec | 0 (5 drafted in batch 06) | 0 | 0 | 0 | 0 | 0 | 0 |
+| Thu 17 Dec | 5 (batch 06) | 0 | 0 | 0 | 0 | 0 | 0 |
