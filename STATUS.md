@@ -1,15 +1,17 @@
 # Atlas Holding: status
 
-Last update: 14 Dec 2026 (CEO Sunday run of 13 Dec, after the batch 05 send).
+Last update: 17 Dec 2026 (CEO Thursday run; batch 06 drafted, waits for Salah's "send").
 
 ## Score
 | Goal | Received so far | Days left |
 |---|---|---|
-| €500 by 22 Jan 2027 | **€0** | 40 (from 13 Dec 2026) |
+| €500 by 22 Jan 2027 | **€0** | 36 (from 17 Dec 2026) |
 
 Only money that Salah confirms, or that a payment platform the company uses shows as paid out, counts.
 
-Honest outlook (CEO estimate, 13 Dec): **about 1 in 30**, down from about 1 in 20 on 10 Dec. Since then 26 first follow-ups went out and brought 2 negatives (Driesen "STOP", Claessens Koffie "AI is already in our system") and 0 positive; 37 first emails in total, 0 positive. A pilot must still be signed by about 2 Jan, and from about 24 Dec many firms are closed for the holidays (estimate). Unattended screening finds about 3 good new leads per run. What would raise it: a positive reply to batch 05 or to the price-list follow-up of 17 Dec, and the live session for a Flanders lead list.
+Honest outlook (CEO estimate, 17 Dec): **about 1 in 30**, unchanged. Two more tests start, and one of them (literature scans, €600 fixed) could bring €600 (€488.50 after the €111.50 KBO registration) with a single sale and no call. Against that: 40 first emails have 0 positive replies, Christmas closings start around 24 Dec (estimate), and any order must come by about 6 Jan to be delivered and paid by 22 Jan (estimate). What would raise it: a "ja" on batch 06 before Christmas.
+
+Earlier outlook (CEO estimate, 13 Dec): **about 1 in 30**, down from about 1 in 20 on 10 Dec. Since then 26 first follow-ups went out and brought 2 negatives (Driesen "STOP", Claessens Koffie "AI is already in our system") and 0 positive; 37 first emails in total, 0 positive. A pilot must still be signed by about 2 Jan, and from about 24 Dec many firms are closed for the holidays (estimate). Unattended screening finds about 3 good new leads per run. What would raise it: a positive reply to batch 05 or to the price-list follow-up of 17 Dec, and the live session for a Flanders lead list.
 
 Earlier outlook (CEO estimate, 10 Dec): **about 1 in 20**, down from "below 1 in 10" on 6 Dec: batch 03 was never sent (no "send" in the 6 Dec chat), so no email went out from 4 to 10 Dec, the first follow-ups are 3 to 5 days late (day 7 and day 9 instead of about day 4), and 29 first emails have 0 positive replies after 7 to 9 days. A pilot must be signed by about 2 Jan (30-day rule), so every day without a send costs about a day of that window (estimate). What would raise it: "send" for batch 04 today, and the live session for a Flanders lead list.
 
@@ -18,9 +20,9 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 ## Slots (max 4 live)
 | # | Business | Status | Since | Needs Salah's meetings? |
 |---|---|---|---|---|
-| 1 | AI order intake for B2B wholesalers and producers, plus a transport-firm test (`businesses/order-intake/`) | Live. Sent: 15 on 1 Dec, 14 on 3 Dec (2 bounced, 1 "stop", 0 positive by 10 Dec). Batch 03 never sent; batch 04 (8 new + 26 first follow-ups) sent 10 Dec after Salah's go-ahead (replies since: Driesen "STOP", Claessens Koffie no). Batch 05 (3 new + 8 fu1) sent 14 Dec after Salah's "send". Course change 13 Dec: see Decisions | 1 Dec 2026 | Yes (the one meetings slot) |
-| 2 | (free) | | | |
-| 3 | (free) | | | |
+| 1 | AI order intake for B2B wholesalers and producers, plus a transport-firm test (`businesses/order-intake/`) | Live. Sent: 15 on 1 Dec, 14 on 3 Dec (2 bounced, 1 "stop", 0 positive by 10 Dec). Batch 03 never sent; batch 04 (8 new + 26 first follow-ups) sent 10 Dec after Salah's go-ahead (replies since: Driesen "STOP", Claessens Koffie no). Batch 05 (3 new + 8 fu1) sent 14 Dec after Salah's "send". Batch 06 drafted 17 Dec (5 new + 27 follow-ups). Course changes of 13 and 17 Dec: see Decisions | 1 Dec 2026 | Yes (the one meetings slot) |
+| 2 | Safety data sheets in one Excel register (`businesses/sds-register/`), €295 fixed | Test. 5 first emails drafted in batch 06, 0 sent | starts at the send of batch 06 | No |
+| 3 | Literature scans for medical device makers (`businesses/literature-scan/`), €600 fixed | Test. 5 first emails drafted in batch 06, 0 sent | starts at the send of batch 06 | No |
 | 4 | (free) | | | |
 
 ## Candidates already known
@@ -74,7 +76,8 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 | 02 | 3 Dec 2026, about 05:15, after Salah's "send" (text v2) | 14 | 0 (the 13 follow-ups moved to batch 03) | 0 by 6 Dec | 1 ("stop", IP Security Distribution) |
 | 03 | not sent: no "send" came in the 6 Dec run's chat; withdrawn 10 Dec, contents moved to batch 04 | (7) | (26) | | |
 | 04 | 10 Dec 2026, about 11:57 Belgian time, after Salah's go-ahead in the 10 Dec run's chat; 34 of 34 accepted by Gmail | 8 (batch 03's 7 + Seru Resto Service) | 26 (fu1: 13 to batch 01, 13 to batch 02) | 0 by 13 Dec 01:45 | 2 by 13 Dec 01:45, both negative: Driesen "STOP" (10 Dec), Claessens Koffie no (11 Dec) |
-| 05 | 14 Dec 2026, about 13:41 Belgian time, after Salah's "send" in the 13 Dec run's chat; 11 of 11 accepted by Gmail | 3 (Good Meat, Dranken Van Eetvelde, Good'n Food: all publish an order address) | 8 (fu1 to batch 04's new contacts) | 0 at send | 0 at send |
+| 05 | 14 Dec 2026, about 13:41 Belgian time, after Salah's "send" in the 13 Dec run's chat; 11 of 11 accepted by Gmail | 3 (Good Meat, Dranken Van Eetvelde, Good'n Food: all publish an order address) | 8 (fu1 to batch 04's new contacts) | 0 by 17 Dec | 0 human replies by 17 Dec (Good Meat: automatic order confirmation) |
+| 06 | not sent yet: drafted 17 Dec, waits for Salah's "send" in the 17 Dec run's chat | (15: 5 order intake, 5 SDS register, 5 literature scan) | (27: 24 fu2p, 3 fu1) | | |
 
 ## Open items for Salah
 - Approval item 1 on #2 (get set up to invoice within a week of a customer's yes): open until a customer says yes. Item 2 (Gmail sender name) is done.
@@ -82,6 +85,9 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - If a firm replies with an order: say "send" in that day's inbox-check chat the same day. The emails promise the result normally within 2 working days, and batch 03 already waited 4 days for a "send".
 - LinkedIn notes in the Claude Project "Online Business": 13 from 6 Dec (`claude/linkedin-week-2026-12-06.md`, Driesen withdrawn) and 3 from 13 Dec (`claude/linkedin-week-2026-12-13.md`, for the batch 05 firms, only after batch 05 is sent). None logged as sent yet.
 - (Done 14 Dec: batch 05 sent.)
+- Batch 06: "send" in the 17 Dec run's chat.
+- Repo is still public (checked 17 Dec): switch it to private (GitHub, repo Settings, Danger Zone, Change visibility). The log names the firms we mail.
+- Google sent an account notice to the company mailbox on 13 Dec (key 2, yours): details in the 17 Dec run's chat.
 - (Done 15 Dec: the live session for a Flanders lead list. See "Update, 15 Dec 2026" below.)
 - (Closed: the Thursday-batch question. The rulebook and `agents/ceo.md` now set two batches a week, Sunday and Thursday.)
 
@@ -129,3 +135,17 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - **Not done:** n8n does not start with Windows, so the PC worker was off; the site check ran in the browser instead (slow, about 18 sites in 10 minutes) and was stopped after 18.
 - **Repo is public:** the October Vlaams-Brabant list in `data/` (csv and xlsx, added 30 Nov) held 263 addresses that were not role or company-name addresses, many with a person's name. On 15 Dec they were blanked in all three files (Salah's go-ahead: "do whatever is right"); the role addresses stay, and the original list is on Salah's PC. Rule 4.4 never allowed using those addresses anyway. They are still in the git history, so the repo should be private: this session may not change repository settings, so Salah was asked to switch it himself (GitHub, repo Settings, Danger Zone, Change visibility, Private). Nothing found that needs it public: no forks, no Pages, no Actions.
 - **Portfolio pace changed (15 Dec, Salah's question in chat).** Salah asked why only one business is being tested. On 30 Nov he set up to 4 businesses at once and about 8 tried by 22 Jan. The rule "open a second slot only on evidence" (added in the chat session of 3 Dec, not by Salah) kept slots 2 to 4 empty for 15 days. Replaced in `agents/ceo.md` (Explore step 5): 3 tests at once from the Thu 17 Dec run (slot 1 plus 2 from the top of `businesses/ideas.md`, each a different offer). The 15 new contacts per batch are shared across tests, at least 5 each. A test ends after 30 first emails with 0 positive replies, and its slot is refilled at the next run. Trade-off (estimate): each test gets about 10 new contacts a week, so signals are thinner and take about 3 weeks; with the holidays and exams, about 5 or 6 tests fit before 22 Jan, not 8.
+
+## Decisions, 17 Dec 2026 (CEO Thursday run)
+- **Inbox since 14 Dec:** 0 human replies, 0 bounces on batch 05. Totals: 40 first emails (38 delivered), 34 first follow-ups, 3 negative, 0 positive.
+- **Two new tests started (Salah's 15 Dec instruction: 3 tests at once).** Both are new ideas of this run, because nothing open in `businesses/ideas.md` could start: #3 (Ramadan order form, 18) still has no published addresses to mail, #24 and #25 are segments of slot 1.
+  - Slot 2, **SDS register** (#29): safety data sheets of small production firms in one Excel list. €295 fixed. Leads: production firms that did not fit order intake.
+  - Slot 3, **literature scan** (#28): repeatable PubMed search and screening for the PMS file of small Belgian medical device makers. €600 fixed. Uses Salah's biomedical background and the PubMed connector. Each email names the number of 2026 articles that mention that type of device (not all are about it) and one real article.
+  - Neither needs calls. Prices are CEO decisions and reach a lead only inside a batch Salah sends. Honesty limits (no safety, regulatory or medical advice; "a register is mandatory" is never said) are in each plan.
+- **Slot 1:** order addresses are nearly absent (3 of 1,095 in KBO, 0 of 17 sites on 15 Dec), so new contacts widen to sales addresses and to info@ of food wholesalers and producers of 10 to 50 FTE. One change in the text at the same time: v4 is shorter (about 115 words instead of 159) and asks for a plain "ja" to see an example. The two changes cannot be told apart at 5 emails a batch; speed matters more here.
+- **Good Meat:** nothing more to orders@ (a machine inbox). One fu1 (text fu1g) to info@goodmeat.be, shown on its own site.
+- **Batch 06:** 15 new (5 per test) and 27 follow-ups (24 fu2p, fu1g, 2 fu1). The largest batch so far. fu1 to its new contacts and fu2 to batch 04's 8 contacts: Sun 20 Dec run.
+- **Web limit:** this run used all 100 of its web calls. 18 of them were company home pages that need a permission nobody answers at night, so they were not read and not retried. Size came from companyweb.be, addresses from KBO, directories or pages a search returned.
+- **Locus (bakery, Dilbeek)** has a published order address but 59.1 FTE, above our 10 to 50 range: kept as a spare.
+- **Reviewer (opus):** FAIL at first, 10 findings, all fixed; PASS in the second round: among them the PubMed wording (articles that mention a device, not articles about it), three contacts without a confirmed legal form or address (now supported: CoMoveIT NV with KBO number via companyweb.be, Gymna NV and address on its own site, CADskills BVBA via a directory and its address on its mtec-sc.org member page; KBO numbers of CADskills, Gymna and Orfit still to look up), and a sentence in v4 that could be read as asking for personal data.
+- No new approval items. Item 1 on #2 (invoicing after a first yes) covers the two new tests too; note that one €295 sale nets less than €185 after the €111.50 KBO registration.

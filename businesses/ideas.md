@@ -4,6 +4,12 @@ The CEO keeps this list current: new ideas from each Sunday's exploration, with 
 
 Score (1 to 5 each, total out of 25): money before 22 Jan · reachable without Salah's time · uses our edge · starts at €0 · clean and legal.
 
+## Live tests (Thu 17 Dec 2026)
+1. **AI order intake (#1)**, slot 1. Total 20.
+2. **Literature scans for medical device makers (#28)**, slot 3, new. Total 20.
+3. **Safety data sheets in one register (#29)**, slot 2, new. Total 19.
+A test ends after 30 first emails with 0 positive replies. Next in line when a slot frees up: nothing scored 19 or more that is a different offer; the Sun 20 Dec exploration must find it.
+
 ## Top 3 (Sun 13 Dec 2026)
 1. **AI order intake (#1), now only for firms that publish an order address** (bestellingen@, bestel@, orders@). Course change of 13 Dec (`order-intake/plan.md`). Total 20.
 2. **Supplier price-list ask (#16)**, a test inside #1: the last follow-up to 24 firms on Thu 17 Dec asks for one supplier price list instead of an order. Total 18, but it costs nothing to test this week and the 1 January timing is real.
@@ -45,6 +51,8 @@ Next in line: #25 (order intake for small medical and parapharmacy wholesalers, 
 | 25 | Order intake for small medical and parapharmacy wholesalers | edge: Salah studies pharmacy; Hospidex (29 FTE) bounced on 1 Dec, so the segment is untested | 2·4·4·5·4 = 19 | next segment to screen; orders may show patient data: the free-test rule (never process health data) applies |
 | 26 | Dutch business templates on Etsy (AI, Notion) | a BE shop has 6 sales in 7 months ([etsy.com/be/shop/CreatifyStoreStudio](https://www.etsy.com/be/shop/CreatifyStoreStudio), seen 13 Dec) | 1·4·1·5·5 = 16 | killed: weak demand, account needed |
 | 27 | "Runs on your own hardware" option for order intake (Salah's PC with local models for tests) | own asset (`CLAUDE.md` section 7) | n/a | not a business: a selling point for #1 pilots only |
+| 28 | Repeatable literature scan (PubMed, ClinicalTrials.gov) for the PMS file of small medical device makers, €600 fixed | MDR Annex III 1.1(a) names "relevant specialist or technical literature" in the PMS plan ([text](https://legislation.gov.uk/eur/2017/745/annex/III/2020-01-31?view=plain)); CiteMed sells it at a fixed price on request ([citemedical.com](https://citemedical.com/?p=5759)); no price found (17 Dec) | 2·4·5·5·4 = 20 | **testing**: slot 3, 5 firms in batch 06 (`literature-scan/plan.md`) |
+| 29 | Safety data sheets of small production firms in one Excel register, €295 fixed | Codex VI.1-6 and VI.1-27 ([FOD Werk](https://employment.belgium.be/sites/default/files/content/documents/Welzijn%20op%20het%20werk/Regelgeving/Codex%20boek%20VI%20titel%201%20Chemische%20agentia.pdf)); new CLP hazard classes since 1 Nov 2026 for substances ([msds-europe.com](https://www.msds-europe.com/clp-2026-may-1-new-hazard-classes-mixtures-sds-labelling/)); no buyer evidence (17 Dec) | 2·4·3·5·5 = 19 | **testing**: slot 2, 5 firms in batch 06 (`sds-register/plan.md`) |
 
 ## Own numbers (lens 5)
 29 cold emails sent (1 and 3 Dec), 2 bounced, 1 "stop", 0 positive. Too early to read (no follow-up sent yet). The real constraint this week was lead supply: of 93 firms screened on 6 Dec, 7 were picked (size and published address checked, order channel unverified for all; 2 picked despite doubts), and a second screen of 25 firms without a KBO address found no usable address (`order-intake/outbox/screened.csv`).

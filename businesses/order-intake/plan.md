@@ -67,6 +67,7 @@ Emails sent, replies, free tests done, calls held, pilots signed, euros received
 | Sun 6 Dec | 29 (batch 1 + batch 2 of 3 Dec, 14) | 2 | 1 ("stop") | 0 | 0 | 0 | 0 |
 | Thu 10 Dec | 63 (29 first emails + batch 04 of 10 Dec: 8 new, 26 fu1; batch 03 never sent) | 2 | 1 ("stop") | 0 | 0 | 0 | 0 |
 | Sun 13 Dec | 63 (37 first emails, 26 fu1; batch 05 drafted: 3 new, 8 fu1) | 2 | 3 (2 "stop", 1 no: "AI is already in our system") | 0 | 0 | 0 | 0 |
+| Thu 17 Dec | 74 (40 first emails, 34 fu1; batch 06 drafted: 5 new, 27 follow-ups) | 2 | 3 (the same; plus 1 automatic order confirmation from Good Meat) | 0 | 0 | 0 | 0 |
 
 ## Transport segment test (from 6 Dec 2026)
 Same product and offer for road hauliers of 10 to 50 FTE: transport orders that customers send by mail or pdf (loading and unloading address, date, pallets, weight) become lines for their planning: in Excel, or in an import file where their planning software allows it. Text v3t in `outbox/make_batch.py`; free-test columns in `free-test.md`. Batch 04 (which replaced the unsent batch 03) mails 4 firms (B.B. Trans, Transport De Smedt, Transport T.D.M, Benelux Logistiek). Evidence is thin: no firm's own site could be read in the unattended run, so the order channel is unverified; the replies will tell. Kept if it gives a positive reply at a better rate than wholesale; dropped quietly otherwise.
@@ -78,3 +79,8 @@ Numbers: 37 first emails (35 delivered), 26 first follow-ups, 0 positive replies
 2. **Ask (last follow-up to batches 01 and 02, 24 firms, Thu 17 Dec):** text fu2p asks for one supplier price list (PDF or Excel, up to 20 pages, one they may share) instead of an order, returned free as an Excel file with one line per article. Reason: suppliers announce new price lists for 1 January (Van Marcke's list of price changes, generated 7 Dec 2026, has 86 entries dated 1 Jan 2027: https://information.vanmarcke.com/PriceModifications.pdf), so the work lands in the next 3 weeks; the data is business data, not people's. Wholesaler pain is not proven (sources found only describe clumsy imports in general). Same offer ladder; a price for a price-list service is set only if someone replies.
 - Kept: the free test, the pilot terms, the 15-a-day limit, the transport test (4 firms, fu1t in batch 05).
 - Read at the Sun 20 Dec run: replies to batch 05's new contacts and to fu2p. If both still give 0 positive, the Sun 20 Dec run says so plainly and the Sun 27 Dec run prepares the shutdown of slot 1 under the 30-day rule.
+
+## Change, Thu 17 Dec 2026
+- **Segment:** firms with a published order address are too rare (3 of 1,095 in KBO, 0 of 17 sites on 15 Dec). New contacts now also come from sales addresses and from info@ of food wholesalers and producers of 10 to 50 FTE.
+- **Text v4:** shorter than v3 (about 115 words instead of 159); the first ask is a plain "ja" for an example (template A2, fictional demo files), with "send one own order" as the second option.
+- **Read:** 40 first emails with v1 to v3 gave 0 positive. If v4 plus the price-list ask (fu2p) also give 0 by the Sun 27 Dec run, that run prepares the shutdown of slot 1 as planned above.

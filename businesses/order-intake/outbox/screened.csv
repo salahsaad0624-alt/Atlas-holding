@@ -208,3 +208,34 @@ kbo,company,checked_on,result,reason
 0471.352.890,Total Industrial Supplies & Outsourcing,2026-12-13,excluded,"5.9 FTE, no address found"
 ,Belgian Paper Convertors,2026-12-13,excluded,"sales@ only, sells through wholesalers"
 ,"Zelektro, Profipack",2026-12-13,excluded,address or legal name not readable (email hidden or not shown)
+0417.501.361,Vleeswaren L. Michielssen Produkten L.M.J.,2026-12-17,picked batch 06,"49.2 FTE in 2025 (companyweb.be, read 17 Dec 2026); sales@lmj.be on own site (15 Dec)"
+0440.798.484,D.V. Foods,2026-12-17,picked batch 06,"29.8 FTE in 2025 (companyweb.be, read 17 Dec 2026); KBO info@; order channel unverified"
+0435.893.452,Noyen,2026-12-17,picked batch 06,"23.6 FTE in 2025 (companyweb.be, read 17 Dec 2026); KBO info@; order channel unverified"
+0628.962.648,Vlaemynck,2026-12-17,picked batch 06,"49.1 FTE in 2025 (companyweb.be, read 17 Dec 2026); KBO info@; order channel unverified"
+0434.095.586,E.M. Discount (Horeca Messiaen),2026-12-17,picked batch 06,"17.5 FTE in 2025 (companyweb.be, read 17 Dec 2026); KBO info@; Messiaen NV also in Gent, link not checked"
+0425.262.549,Locus (bakery Josse Locus),2026-12-17,spare,"59.1 FTE in 2025 (companyweb.be, read 17 Dec 2026), above 50; has a published order address (bestellingen@josselocus.be, KBO)"
+0436.474.957,Trappeniers Foodservice,2026-12-17,spare,"21.5 FTE in 2025, but negative equity of 1.39M euro (companyweb.be, read 17 Dec 2026)"
+0460.094.358,Verolub,2026-12-17,spare,"9.4 FTE in 2025, fuel wholesale (companyweb.be, read 17 Dec 2026)"
+0878.146.641,Devisch Foodservice,2026-12-17,spare,"8.3 FTE in 2025 (companyweb.be, read 17 Dec 2026); a Devisch - Esca Foodservice also exists"
+0437.987.266,Van Helden Relatiegeschenken,2026-12-17,excluded,"4.3 FTE in 2025 (companyweb.be, read 17 Dec 2026)"
+0546.781.872,M1 Distribution (Tomoor),2026-12-17,excluded,"no staff shown for 2025 (companyweb.be, read 17 Dec 2026)"
+0875.186.557,Tylco Lube,2026-12-17,excluded,"1.5 FTE in 2025 (companyweb.be, read 17 Dec 2026)"
+0744.759.268,Antwerp Safety Equipment,2026-12-17,excluded,"0.8 FTE in 2025 (companyweb.be, read 17 Dec 2026)"
+0413.568.903,Poly Packaging Solutions,2026-12-17,excluded,"1 FTE in 2025 (companyweb.be, read 17 Dec 2026)"
+0433.710.259,Distri-Carne,2026-12-17,excluded,"4.7 FTE in 2025 (companyweb.be, read 17 Dec 2026)"
+0869.692.595,De Roy Vlees,2026-12-17,excluded,"5.3 FTE in 2025 (companyweb.be, read 17 Dec 2026)"
+0433.928.213,Brouwers (slagroom),2026-12-17,excluded,"2.5 FTE in 2025, negative equity (companyweb.be, read 17 Dec 2026)"
+0898.193.868,Martens Aardappelbedrijf,2026-12-17,excluded,"1.1 FTE in 2022 (companyweb.be, read 17 Dec 2026)"
+0413.830.605,Moeyersons,2026-12-17,picked batch 06 (sds-register),25.7 FTE; not an order-intake lead
+0885.745.206,M.I.B.A,2026-12-17,picked batch 06 (sds-register),50.8 FTE; not an order-intake lead
+0428.587.768,MA Precision,2026-12-17,picked batch 06 (sds-register),7.1 FTE; not an order-intake lead
+0446.273.937,Metaplex,2026-12-17,picked batch 06 (sds-register),"6.1 FTE in 2025 (companyweb.be, read 17 Dec 2026)"
+0420.100.169,A.M.T. Gebroeders Soenen,2026-12-17,picked batch 06 (sds-register),"6.8 FTE in 2025 (companyweb.be, read 17 Dec 2026)"
+,CADskills (Gent),2026-12-17,picked batch 06 (literature-scan),makes patient-specific jaw implants; address in two directories
+0412.701.841,Gynetics Medical Products,2026-12-17,picked batch 06 (literature-scan),embryo transfer catheters; KBO info@
+,Orfit Industries (Wijnegem),2026-12-17,picked batch 06 (literature-scan),thermoplastic masks; welcome@ on own contact page; size not checked
+0771.706.264,CoMoveIT (Brugge),2026-12-17,picked batch 06 (literature-scan),NV (companyweb.be); head and head-foot controls for power wheelchairs; address in two directories
+,Gymna (Bilzen),2026-12-17,picked batch 06 (literature-scan),physiotherapy devices; info@ on own contact page (read 17 Dec 2026); size and ownership not checked
+0727.935.906,Medec International (Aalst),2026-12-17,excluded (literature-scan),"losses 2021 to 2025 (busibee.be, read 17 Dec 2026)"
+,Spentys (Vorst),2026-12-17,excluded (literature-scan),"sells design software for orthoses, not devices (ot-world.com)"
+,"Fysiomed, Surgi-Tec, Hephaestus Surgical, fluidda, Haromed, BeWell Innovations, Cefaly, iSTAR Medical, Beldico, Ninix",2026-12-17,spare (literature-scan),"impersonal address in the pharmchoices.com list (pages 2 to 7, read 17 Dec 2026); own device, size and ownership still to check"

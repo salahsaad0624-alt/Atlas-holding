@@ -14,6 +14,20 @@ Normaal krijgt u binnen twee werkdagen een Excel-bestand terug met elke orderreg
 Met vriendelijke groet,
 Salah Saad
 
+## A2. "Ja" on text v4 or fu1g (wants to see an example)
+Onderwerp: Re: [onderwerp]
+
+Goedendag,
+
+Fijn. In bijlage vindt u een voorbeeld met verzonnen gegevens: een bestelbon (pdf) en de orderlijst in Excel die daaruit komt. Geel gemarkeerd staat wat iemand nog moet nakijken.
+
+Wilt u het met een eigen bestelling zien? Stuur er één door als antwoord op deze mail (pdf, Excel of een doorgestuurde mail). Maak eerst namen, telefoonnummers en e-mailadressen van personen onleesbaar. Normaal krijgt u binnen twee werkdagen een Excel-bestand terug met elke orderregel ingevuld, en daarna verwijder ik de bestelling.
+
+Met vriendelijke groet,
+Salah Saad
+
+(Attach `../demo/voorbeeld-bestelbon.pdf` and `../demo/voorbeeld-orderlijst.xlsx`. Both are fictional; never call them a customer's or a measured result.)
+
 ## B. Result of the free test
 Onderwerp: Re: [onderwerp] – resultaat test
 
@@ -69,3 +83,6 @@ Salah Saad
 (The result email uses template B with "prijslijst" and "artikelen" instead of "bestellingen" and "orderregels". Output format: `free-test.md`, supplier price lists.)
 
 If a price-list lead asks the price, do not use template C (that is the order pilot). Draft instead: "Een vaste prijs voor het omzetten van uw prijslijsten stel ik voor na de test; die hangt af van hoeveel lijsten u krijgt en hoe vaak. De test zelf is gratis en vrijblijvend." Flag it for the next CEO run, which sets the price.
+
+## Other tests
+Safety data sheets (text s1): templates G1 and G2 in `../../sds-register/plan.md`. Literature scans (text l1): templates H1 and H2 in `../../literature-scan/plan.md`. "Stop" and a plain "no" work the same for every test (E).
