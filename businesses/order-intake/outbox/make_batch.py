@@ -11,10 +11,12 @@ its template in "tpl":
                  fu1t / fu2t are the same for transport firms (text v3t);
                  fu2p = last follow-up that asks for a supplier price list instead (from 13 Dec);
                  fu1g = fu1 for Good Meat, sent to info@ because orders@ is a machine inbox
+                 fu1v / fu1s / fu1l = fu1 after text v4 / s1 / l1 (from batch 07, 20 Dec 2026)
 A follow-up is a reply in the thread of the first email (Gmail reply tool,
 messageId = first_message_id, `to` set explicitly).
 Fields: new = kbo, name, legal, town, to, source, tpl; follow-up = kbo, name, to, first_message_id,
-first_subject, first_date (e.g. "1 december"), tpl. Extra fields: s1 = products; l1 = n, topic, title, journal, doi.
+first_subject, first_date (e.g. "1 december"), tpl. Extra fields: s1 = products; l1 = n, topic, title, journal, doi,
+search_date (default "17 december"); fu1l = n, topic, search_date (the count and date of the first email).
 From batch 06 one batch holds the new contacts of all live tests; "test" names the business.
 """
 import json, sys
@@ -92,7 +94,7 @@ Volgt een collega of een externe preventieadviseur dit op? Stuur deze mail dan g
     # l1 = literature scan for medical device makers (test 3, businesses/literature-scan)
     "l1": """Goedendag,
 
-Op 17 december vond ik in PubMed met één eenvoudige zoekopdracht {n} artikels uit 2026 die {topic} vermelden in de titel of de samenvatting. Een deel gaat er maar zijdelings over. Eén van de artikels: "{title}" ({journal}, https://doi.org/{doi}).
+Op {search_date} vond ik in PubMed met één eenvoudige zoekopdracht {n} artikels uit 2026 die {topic} vermelden in de titel of de samenvatting. Een deel gaat er maar zijdelings over. Eén van de artikels: "{title}" ({journal}, https://doi.org/{doi}).
 
 De MDR (bijlage III) vraagt dat uw plan voor post-market surveillance ook relevante vakliteratuur gebruikt. Wie haalt bij {name} de relevante artikels eruit?
 
@@ -107,7 +109,7 @@ Niet de juiste persoon? Stuur deze mail gerust door naar wie regulatory of kwali
 
 Ik ben Salah, student in Leuven, en ik bouw een AI-toepassing die bestellingen uit mails en pdf's omzet in orderregels. Maandag 14 december mailde ik naar uw besteladres orders@goodmeat.be en ik kreeg automatisch "Bedankt voor uw bestelling" terug. Het was geen bestelling, dus daar hoeft u niets mee te doen. Er komen bij u dus bestellingen per mail binnen. Typt iemand die daarna nog over in uw systeem?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Antwoord "ja" en ik stuur u een voorbeeld: een bestelbon en de orderlijst die eruit komt. Of stuur meteen één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel.
+Dan toon ik u graag gratis wat AI daarmee doet. Antwoord "ja" en ik stuur u een voorbeeld: een bestelbon en de orderlijst die eruit komt. Of stuur meteen één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar gemaakt). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -116,7 +118,7 @@ Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het ni
 
 Een korte opvolging van mijn mail van {first_date}: komen er bij {name} bestellingen binnen per mail of pdf die iemand daarna overtypt?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone bestelling door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar gemaakt). Normaal krijgt u die binnen twee werkdagen terug als ingevulde orderregels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
@@ -125,21 +127,21 @@ Verwerkt een collega de bestellingen? Stuur deze mail dan gerust door. Is het ni
 
 Een korte opvolging van mijn mail van {first_date}: komen er bij {name} transportopdrachten binnen per mail of pdf die iemand daarna overtypt in de planning?
 
-Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone transportopdracht door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar). Normaal krijgt u die binnen twee werkdagen terug als ingevulde regels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
+Dan toon ik u graag gratis wat AI daarmee doet. Stuur me als antwoord één gewone transportopdracht door (maak namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar gemaakt). Normaal krijgt u die binnen twee werkdagen terug als ingevulde regels in Excel. Liever eerst meer uitleg? Een kort "ja" volstaat.
 
 Doet een collega de planning? Stuur deze mail dan gerust door. Is het niets voor jullie, dan is een "nee" ook prima.
 
 """ + SIGN,
     "fu2t": """Goedendag,
 
-Dit is mijn laatste mail hierover. Typt iemand bij {name} transportopdrachten over uit mail of pdf, dan zet ik er gratis één om in ingevulde regels in Excel, normaal binnen twee werkdagen. Stuur er gewoon één als antwoord door (namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar).
+Dit is mijn laatste mail hierover. Typt iemand bij {name} transportopdrachten over uit mail of pdf, dan zet ik er gratis één om in ingevulde regels in Excel, normaal binnen twee werkdagen. Stuur er gewoon één als antwoord door (namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar gemaakt).
 
 Is het niets voor jullie, dan mail ik u niet meer, tenzij u zelf antwoordt.
 
 """ + SIGN,
     "fu2": """Goedendag,
 
-Dit is mijn laatste mail hierover. Typt iemand bij {name} bestellingen over uit mail of pdf, dan zet ik er gratis één om in ingevulde orderregels in Excel, normaal binnen twee werkdagen. Stuur er gewoon één als antwoord door (namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar).
+Dit is mijn laatste mail hierover. Typt iemand bij {name} bestellingen over uit mail of pdf, dan zet ik er gratis één om in ingevulde orderregels in Excel, normaal binnen twee werkdagen. Stuur er gewoon één als antwoord door (namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar gemaakt).
 
 Is het niets voor jullie, dan mail ik u niet meer, tenzij u zelf antwoordt.
 
@@ -155,6 +157,34 @@ Stuur me dan als antwoord één prijslijst van een leverancier door (tot 20 pagi
 Is het niets voor jullie, dan mail ik u niet meer, tenzij u zelf antwoordt.
 
 """ + SIGN,
+    # fu1v / fu1s / fu1l = first follow-ups after v4, s1 and l1 (from batch 07, 20 Dec 2026)
+    "fu1v": """Goedendag,
+
+Een korte opvolging van mijn mail van {first_date}. Typt iemand bij {name} bestellingen over die per mail of pdf binnenkomen?
+
+Antwoord "ja" en ik stuur u een voorbeeld: een bestelbon en de orderlijst die eruit komt. Of stuur meteen één eigen bestelling door (namen, e-mailadressen en telefoonnummers van personen eerst onleesbaar gemaakt). Normaal krijgt u ze binnen twee werkdagen gratis terug als orderregels in Excel.
+
+Is het niets voor jullie, dan is een "nee" ook prima.
+
+""" + SIGN,
+    "fu1s": """Goedendag,
+
+Een korte opvolging van mijn mail van {first_date} over de veiligheidsinformatiebladen van {name}.
+
+Stuur me als antwoord één blad door als pdf. Normaal krijgt u binnen twee werkdagen gratis de ingevulde lijn terug in Excel: product, leverancier, datum van het blad, H-zinnen, pictogrammen, bescherming en opslag, letterlijk overgenomen uit het blad. Liever eerst een voorbeeld? Antwoord dan gewoon "ja".
+
+Volgt een collega of een externe preventieadviseur dit op? Stuur deze mail dan gerust door. Druk voor de feestdagen? Een antwoord in januari is ook goed. Is het niets voor jullie, dan is een "nee" ook prima.
+
+""" + SIGN,
+    "fu1l": """Goedendag,
+
+Een korte opvolging van mijn mail van {first_date}. Ik bood aan om de {n} PubMed-artikels uit 2026 die {topic} vermelden (telling van {search_date}) gratis te screenen voor {name}: per artikel relevant of niet, waarom, en of de samenvatting complicaties vermeldt, met de DOI en de zoekopdracht erbij. Uw eigen team beoordeelt en beslist.
+
+Antwoord "ja" en u krijgt het Excel-bestand normaal binnen twee werkdagen. U zit nergens aan vast.
+
+Niet de juiste persoon? Stuur deze mail gerust door naar wie regulatory of kwaliteit opvolgt. Druk voor de feestdagen? Een antwoord in januari is ook goed. Is het niets voor jullie, dan is een "nee" ook prima.
+
+""" + SIGN,
 }
 
 
@@ -162,11 +192,11 @@ def subject(e):
     if e["tpl"].startswith("fu"):
         s = e["first_subject"]
         return s if s.lower().startswith("re:") else "Re: " + s
-    return SUBJECTS[e["tpl"]].format(**e)
+    return SUBJECTS[e["tpl"]].format(**{"search_date": "17 december", **e})
 
 
 def body(e):
-    return BODIES[e["tpl"]].format(**e)
+    return BODIES[e["tpl"]].format(**{"search_date": "17 december", **e})
 
 
 out = [f"# Email batch {n}\n",

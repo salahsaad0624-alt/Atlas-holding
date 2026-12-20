@@ -65,3 +65,9 @@ Salah Saad
 | Date (run) | First emails | Follow-ups | Bounced | Replies | Positive | Sales | € |
 |---|---|---|---|---|---|---|---|
 | Thu 17 Dec | 5 (batch 06) | 0 | 0 | 0 | 0 | 0 | 0 |
+| Sun 20 Dec | 5 sent; 3 more drafted in batch 07 (Brouwerij The Musketeers, Wobam, Henka) | 5 fu1 drafted (batch 07) | 0 | 0 | 0 | 0 | 0 |
+
+## Leads, 20 Dec 2026
+- Breweries and meat processors join the target group: they use caustic and acid cleaners, disinfectants and CO2 every day (assumed from the trade). The first three are in batch 07.
+- Lead supply is the limit. The Vlaams-Brabant list has no unscreened production firm left with a role address, and the Flanders list in the Claude Project holds few manufacturers (the 410 manufacturing rows are only on Salah's PC). Of 14 firms checked on 20 Dec (13 on companyweb.be, 1 on busibee.be), 5 are 5 to 60 FTE: 3 picked, 2 spares (D.S. Plastics: group not checked; Flowstore: use of hazardous products unknown); 9 too small or too big.
+- Brouwerij The Musketeers: the name says brewery, but its KBO main activity is beverage wholesale (NACE 46349); own brewing not checked.

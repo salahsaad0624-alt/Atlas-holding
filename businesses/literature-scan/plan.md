@@ -31,7 +31,7 @@ Device makers often have a regulatory consultant or do this in-house, and "a stu
 0 positive replies after 30 first emails with their follow-ups, or 30 days live without a customer (`CLAUDE.md` section 6), whichever comes first.
 
 ## Free test, step by step (daily inbox check)
-1. "Ja": run the query saved for that firm in `batch-06.json` (`pubmed_query`) with the PubMed connector, all hits, and note the date and the count. If they name another device: write a query, at most 100 hits (the newest), and say which query was used.
+1. "Ja": run the query saved for that firm in `batch-06.json` or `batch-07.json` (Trimedy) (`pubmed_query`) with the PubMed connector, all hits, and note the date and the count. If they name another device: write a query, at most 100 hits (the newest), and say which query was used.
 2. Get the metadata of every hit. Judge title and abstract only. Columns: PMID, DOI (as link), Titel, Tijdschrift, Datum, Relevant (ja/nee/twijfel), Waarom (our own words, one line), Complicaties of incidenten vermeld in de samenvatting (ja/nee/geen samenvatting), Vindplaats (the sentence), Volledige tekst lezen (ja/nee).
 3. Check in code: number of rows = number of hits, no double PMIDs, every DOI copied from the metadata.
 4. Second sheet "Zoekopdracht": query, database, date, hits, how it was screened (AI, title and abstract), limits. Name PubMed as the source.
@@ -64,3 +64,8 @@ Salah Saad
 | Date (run) | First emails | Follow-ups | Bounced | Replies | Positive | Sales | € |
 |---|---|---|---|---|---|---|---|
 | Thu 17 Dec | 5 (batch 06; Gynetics: dead mailbox) | 0 | 0 | 0 | 0 | 0 | 0 |
+| Sun 20 Dec | 5 sent (1 dead mailbox); 1 more drafted in batch 07 (Trimedy) | 4 fu1 drafted (batch 07) | 0 | 1 automatic (Gymna: forwarded internally) | 0 | 0 | 0 |
+
+## Leads, 20 Dec 2026
+- Of the 10 spares from the pharmchoices.com list, none passed: 2 are distributors (Fysiomed, Haromed), 3 are in Wallonia or larger (Cefaly, Beldico, iSTAR Medical), Ninix was bought by the Dutch group ACE in 2023, fluidda and BeWell sell imaging or software, Surgi-Tec has no published impersonal address, Hephaestus Surgical could not be checked (own site did not open). One new pick: Trimedy (custom subperiosteal frames, 3 FTE).
+- The pool of small Flemish makers we can verify without opening their own sites is close to empty. The 30-email kill rule will not be reached before the 30-day rule (16 Jan 2027); the test is judged on the replies of its 6 contacts and their follow-ups.

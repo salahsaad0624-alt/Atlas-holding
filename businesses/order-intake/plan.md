@@ -68,6 +68,7 @@ Emails sent, replies, free tests done, calls held, pilots signed, euros received
 | Thu 10 Dec | 63 (29 first emails + batch 04 of 10 Dec: 8 new, 26 fu1; batch 03 never sent) | 2 | 1 ("stop") | 0 | 0 | 0 | 0 |
 | Sun 13 Dec | 63 (37 first emails, 26 fu1; batch 05 drafted: 3 new, 8 fu1) | 2 | 3 (2 "stop", 1 no: "AI is already in our system") | 0 | 0 | 0 | 0 |
 | Thu 17 Dec | 106 (45 first emails, 37 fu1, 24 fu2p; batch 06 sent: 5 new, 27 follow-ups) | 2 | 3 (the same; plus 1 automatic order confirmation from Good Meat) | 0 | 0 | 0 | 0 |
+| Sun 20 Dec | 106 (no send since 17 Dec; batch 07 drafted: 0 new, 13 follow-ups for slot 1) | 2 | 5 (+2 on 17 Dec, both to fu2p: Industrial Packaging Materials "no more mails", Bausch Datacom "no interest") | 0 | 0 | 0 | 0 |
 
 ## Transport segment test (from 6 Dec 2026)
 Same product and offer for road hauliers of 10 to 50 FTE: transport orders that customers send by mail or pdf (loading and unloading address, date, pallets, weight) become lines for their planning: in Excel, or in an import file where their planning software allows it. Text v3t in `outbox/make_batch.py`; free-test columns in `free-test.md`. Batch 04 (which replaced the unsent batch 03) mails 4 firms (B.B. Trans, Transport De Smedt, Transport T.D.M, Benelux Logistiek). Evidence is thin: no firm's own site could be read in the unattended run, so the order channel is unverified; the replies will tell. Kept if it gives a positive reply at a better rate than wholesale; dropped quietly otherwise.
@@ -84,3 +85,9 @@ Numbers: 37 first emails (35 delivered), 26 first follow-ups, 0 positive replies
 - **Segment:** firms with a published order address are too rare (3 of 1,095 in KBO, 0 of 17 sites on 15 Dec). New contacts now also come from sales addresses and from info@ of food wholesalers and producers of 10 to 50 FTE.
 - **Text v4:** shorter than v3 (about 115 words instead of 159); the first ask is a plain "ja" for an example (template A2, fictional demo files), with "send one own order" as the second option.
 - **Read:** 40 first emails with v1 to v3 gave 0 positive. If v4 plus the price-list ask (fu2p) also give 0 by the Sun 27 Dec run, that run prepares the shutdown of slot 1 as planned above.
+
+## Change, Sun 20 Dec 2026
+- **Read as planned on 13 Dec:** the price-list ask (fu2p, 24 firms, 17 Dec) gave 2 negative replies and 0 positive in 3 days; batch 05's 3 new contacts gave 0 human replies in 6 days; the 5 v4 emails gave 0 replies in 3 days (Thu afternoon, Fri and a weekend). Totals: 45 first emails, 61 follow-ups, 0 positive.
+- **No new contacts from now on.** A firm mailed for the first time now would need a free test, a call and a signature before the 30-day limit (31 Dec to 3 Jan), across Christmas. Its 5 new contacts per batch go to the other tests.
+- **Due follow-ups still go out:** fu1 to the 5 v4 contacts and the last follow-up to batch 04's 8 (batch 07), the last follow-up to batch 05's 3 (Thu 24 Dec run); the last follow-up to the 5 v4 contacts in the Sun 27 Dec run, before the slot closes.
+- The Sun 27 Dec run prepares the shutdown; the slot closes at the Thu 31 Dec run unless a lead is mid-way (then the 27 Dec question to Salah, as above).

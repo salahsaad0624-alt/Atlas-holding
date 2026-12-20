@@ -4,7 +4,18 @@ The CEO keeps this list current: new ideas from each Sunday's exploration, with 
 
 Score (1 to 5 each, total out of 25): money before 22 Jan · reachable without Salah's time · uses our edge · starts at €0 · clean and legal.
 
-## Live tests (Thu 17 Dec 2026)
+## Live tests (Sun 20 Dec 2026)
+1. **AI order intake (#1)**, slot 1: no new contacts from 20 Dec (a firm mailed now cannot sign before the 30-day limit of 31 Dec to 3 Jan); only due follow-ups. Shutdown prepared at the Sun 27 Dec run.
+2. **Literature scans for medical device makers (#28)**, slot 3. 6 first emails after batch 07 (1 dead mailbox).
+3. **Safety data sheets in one register (#29)**, slot 2. 8 first emails after batch 07.
+Slot 4 stays empty: the best new idea (#30) needs leads that unattended runs cannot check this week (company sites do not open without a permission nobody answers at night).
+
+## Top 3 (Sun 20 Dec 2026)
+1. **Trial landscape from ClinicalTrials.gov for small biotechs (#30).** Total 20. Clean, uses PubMed/ClinicalTrials.gov tools the agents already have; demand unproven and the data itself is free. Next in line for a slot, once leads can be verified.
+2. **Literature list for one botanical ingredient, for food-supplement makers (#31).** Total 19. Strong edge (pharmacy), but a customer could use it as claim evidence: every file would say "literature list, no claim assessment".
+3. **Competitor label benchmark for supplement makers (#32).** Total 18. Low risk, weak demand evidence.
+
+## Live tests (Thu 17 Dec 2026, kept for history)
 1. **AI order intake (#1)**, slot 1. Total 20.
 2. **Literature scans for medical device makers (#28)**, slot 3, new. Total 20.
 3. **Safety data sheets in one register (#29)**, slot 2, new. Total 19.
@@ -53,9 +64,25 @@ Next in line: #25 (order intake for small medical and parapharmacy wholesalers, 
 | 27 | "Runs on your own hardware" option for order intake (Salah's PC with local models for tests) | own asset (`CLAUDE.md` section 7) | n/a | not a business: a selling point for #1 pilots only |
 | 28 | Repeatable literature scan (PubMed, ClinicalTrials.gov) for the PMS file of small medical device makers, €600 fixed | MDR Annex III 1.1(a) names "relevant specialist or technical literature" in the PMS plan ([text](https://legislation.gov.uk/eur/2017/745/annex/III/2020-01-31?view=plain)); CiteMed sells it at a fixed price on request ([citemedical.com](https://citemedical.com/?p=5759)); no price found (17 Dec) | 2·4·5·5·4 = 20 | **testing**: slot 3, 5 firms in batch 06 (`literature-scan/plan.md`) |
 | 29 | Safety data sheets of small production firms in one Excel register, €295 fixed | Codex VI.1-6 and VI.1-27 ([FOD Werk](https://employment.belgium.be/sites/default/files/content/documents/Welzijn%20op%20het%20werk/Regelgeving/Codex%20boek%20VI%20titel%201%20Chemische%20agentia.pdf)); new CLP hazard classes since 1 Nov 2026 for substances ([msds-europe.com](https://www.msds-europe.com/clp-2026-may-1-new-hazard-classes-mixtures-sds-labelling/)); no buyer evidence (17 Dec) | 2·4·3·5·5 = 19 | **testing**: slot 2, 5 firms in batch 06 (`sds-register/plan.md`) |
+| 30 | Trial landscape for one indication from ClinicalTrials.gov (sponsors, phases, status, endpoints, Belgian sites), Excel plus a monthly "what changed" tab, €300 to €500, for small Flemish biotechs and CROs | Scout, 20 Dec: big vendors (Citeline, Evaluate, GlobalData) sell subscriptions without public prices; two Apify Store tools already pull the same data; no buyer evidence | 2·4·4·5·5 = 20 | top 3; not started: leads (flanders.bio members with a published address) cannot be checked in unattended runs |
+| 31 | Literature list for one botanical ingredient (PubMed and EFSA opinions; study type, dose, population, outcome from abstracts), €250 to €400, for supplement makers | About 2,087 botanical health claims still on hold in the EU, usable at the operator's own risk ([NutraIngredients, 7 Jan 2026](https://www.nutraingredients.com/Article/2026/01/07/european-supplement-regulations-to-watch-in-2026/)); no price found | 2·4·5·5·3 = 19 | top 3; risk: used as claim evidence; lead source (public list of notifying firms) not checked |
+| 32 | Competitor label benchmark for supplement makers (ingredients, amounts, claim wording, warnings from public product pages), €250 for 30 products | same page as #31; no price found | 2·4·3·5·4 = 18 | top 3; weak demand evidence |
+| 33 | List of Belgian trial sites and investigators per indication for CROs | no "why now", no price found (scout, 20 Dec) | 2·3·4·5·2 = 16 | killed: investigator names are personal data |
+| 34 | Gulf (GCC) food-import requirements register for Belgian food exporters (labels, Arabic label elements, halal certificate) | official pages exist (trade.gov, SFDA pdf of Apr 2025); no price found | 2·3·5·5·2 = 17 | killed: reads as compliance advice (rule 4.8 would need Salah) |
+| 35 | Arabic product-data glossary (EN-AR fields from official sources) for exporters | no price found | 2·3·5·5·3 = 18 on paper | killed: too close to translation (Salah's exclusion) |
+| 36 | Monthly change log of EU rules for botanicals, €150 a month | NutraIngredients and FoodNavigator publish this free | 1·4·3·5·3 = 16 | killed: free substitutes |
+| 37 | Allergen matrix and A4 allergen sheet for bakeries, butchers and horeca, from their recipes | FAVV Food Hygiene Rating public since 4 Nov 2025 ([legalnews.be, 26 Nov 2025](https://legalnews.be/handel-consument/de-nieuwe-food-hygiene-rating-fhr-van-het-favv-onder-de-juridische-loep-bannister/)); allergen info for loose food already required (FAVV Q&A); free brochures exist | 2·4·3·5·2 = 16 | killed: a wrong allergen line is a consumer safety risk |
+| 38 | Autocontrole logbook pack per shop type (temperature, cleaning, receiving sheets) | FAVV guide G-044 is free | 1·4·2·5·4 = 16 | killed: free sector guides cover it |
+| 39 | Check In/Out at Work starter pack for construction firms | real-time registration from 1 Apr 2027, moved from 1 Jan ([Partena, 23 Sep 2026](https://www.partena-professional.be/nl/node/22660)) | 1·4·1·5·4 = 15 | killed: buying comes after 22 Jan, vendors and sector bodies supply it, close to HR notices (#20) |
+| 40 | Battery label and QR content sheet for importers | QR code on batteries from 18 Feb 2027 ([Bebat](https://www.bebat.be/en/academy/labelling), undated) | 1·3·1·4·2 = 11 | killed: legal-adjacent, suppliers provide it |
+| 41 | GPSR product-safety texts for webshops | GPSR applies since Dec 2024 (not re-checked); many Fiverr gigs | 1·3·1·5·2 = 12 | killed: crowded and legal-adjacent |
+| 42 | Work instructions (SOP) written from voice memos or photos, 5 pages | no deadline, no price found | 1·2·2·5·5 = 15 | killed: vague offer, no demand evidence |
 
 ## Own numbers (lens 5)
 29 cold emails sent (1 and 3 Dec), 2 bounced, 1 "stop", 0 positive. Too early to read (no follow-up sent yet). The real constraint this week was lead supply: of 93 firms screened on 6 Dec, 7 were picked (size and published address checked, order channel unverified for all; 2 picked despite doubts), and a second screen of 25 firms without a KBO address found no usable address (`order-intake/outbox/screened.csv`).
 
 ## Own numbers (Sun 13 Dec)
 37 first emails (35 delivered), 26 first follow-ups, 0 positive, 3 negative: 2 "stop" and 1 "AI is already in our system" (Claessens Koffie, 11 Dec). Lead supply is still the limit: the 13 Dec screening found 5 firms with a published or labelled order address among about 30 checked, and 3 passed (Agora Culinair Vandael is part of a group; Tertholen's KBO number and size were not found); the search tool in unattended runs returns titles and links only, no snippets, so addresses cannot be read from results.
+
+## Own numbers (Sun 20 Dec)
+55 first emails over 3 offers (45 order intake, 5 of them with text v4; 5 safety sheets; 5 literature scan), 61 follow-ups (37 first, 24 last), 2 bounced, 1 dead mailbox, 5 negative, **0 positive** (Gmail, read 20 Dec 2026). Not one "ja" for any free sample since 1 Dec. The pattern across three different offers points at the channel or the sender as much as the offers: a cold Gmail from "a student in Leuven" to info@ boxes, in the weeks before Christmas. Not yet tested: a different sender framing, a warm channel (Salah's own network, LinkedIn notes: 16 prepared, 0 sent; all 16 pitch order intake, which closes 31 Dec, so a LinkedIn test would need new notes for the two live tests), or buyers who are already looking (marketplaces, which need an account: key 2).

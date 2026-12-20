@@ -240,3 +240,26 @@ kbo,company,checked_on,result,reason
 ,Spentys (Vorst),2026-12-17,excluded (literature-scan),"sells design software for orthoses, not devices (ot-world.com)"
 ,"Fysiomed, Surgi-Tec, Hephaestus Surgical, fluidda, Haromed, BeWell Innovations, Cefaly, iSTAR Medical, Beldico, Ninix",2026-12-17,spare (literature-scan),"impersonal address in the pharmchoices.com list (pages 2 to 7, read 17 Dec 2026); own device, size and ownership still to check"
 0412.701.841,Gynetics Medical Products,2026-12-17,excluded (literature-scan),"automatic reply to batch 06: info@gynetics.be no longer monitored, refers to NexpringHealth, so not independent as far as we can see"
+0862.949.612,Brouwerij The Musketeers,2026-12-20,picked batch 07 (sds-register),"name says brewery, KBO main NACE 46349 (beverage wholesale), own brewing not checked; 17.5 FTE in 2025 (companyweb.be); KBO info@; group not shown"
+0838.168.684,Wobam (Brouwerij Eutropius),2026-12-20,picked batch 07 (sds-register),brewery; 6 FTE in 2025 (companyweb.be stored copy 19 Oct 2026); KBO info@brouwerij-eutropius.be
+0461.350.905,Henka,2026-12-20,picked batch 07 (sds-register),"meat processing; 5 FTE in 2025, 6.3 in 2024 (companyweb.be); KBO info@"
+1003.419.468,Trimedy,2026-12-20,picked batch 07 (literature-scan),"custom subperiosteal frames and facial implants; 3 FTE (busibee); info@ on own contact page; same Gent street address as Surgi-Tec, link not checked"
+0413.568.903,Poly Packaging Solutions,2026-12-20,excluded,1 FTE in 2025 (companyweb.be): too small
+0804.858.290,Ronny Cars,2026-12-20,excluded,0.5 FTE in 2025 (companyweb.be): too small
+0445.771.715,D.S. Plastics Belgium,2026-12-20,spare (sds-register),"51.1 FTE in 2025 (companyweb.be); site domain dsplasticsgroup.com suggests a group, not checked"
+0765.382.557,Flowstore,2026-12-20,spare (sds-register),"5.7 FTE in 2025 (companyweb.be); installation of industrial machinery, use of hazardous products unknown"
+0442.443.823,Brouwerij De Brabandere,2026-12-20,excluded,73.9 FTE in 2025 (companyweb.be): too big
+0874.251.892,Brouwerij Contreras,2026-12-20,excluded,1.5 FTE in 2024 (companyweb.be): too small
+0400.793.706,Het Anker,2026-12-20,excluded,94.8 FTE in 2025 (companyweb.be): too big
+0848.096.833,Het Dischhof,2026-12-20,excluded,3.6 FTE in 2025 (companyweb.be): too small
+0480.146.139,Jademo,2026-12-20,excluded,70.4 FTE in 2025 (companyweb.be): too big
+0727.595.911,Fytobell,2026-12-20,excluded,2 FTE in 2025 (companyweb.be): too small
+0759.710.532,Stroom Brouwers,2026-12-20,excluded,about 1 FTE (busibee.be): too small
+0461.617.654,Surgi-Tec,2026-12-20,no (literature-scan),"real maker (maxillofacial distractors, beudamed.com), about 4.8 FTE, but no impersonal address found on any page a search returned"
+,Ninix Technologies,2026-12-20,excluded (literature-scan),acquired in April 2023 by the Dutch engineering group ACE (made-in.be)
+,Hephaestus Surgical (Aarschot),2026-12-20,spare (literature-scan),"info@hephasurgical.com in the pharmchoices.com list; device (laparoscopic instrument holders?), size and ownership not verified: own site did not open"
+0418.186.004,Fysiomed,2026-12-20,excluded (literature-scan),"wholesale of medical goods, 1.3 FTE (companyweb.be): distributor"
+0479.328.765,Haromed,2026-12-20,excluded (literature-scan),"wholesale, 1.6 FTE (companyweb.be): distributor"
+,"Cefaly Technology, Beldico, iSTAR Medical",2026-12-20,excluded (literature-scan),Wallonia (French-speaking) and/or larger firms
+,"fluidda, BeWell Innovations",2026-12-20,excluded (literature-scan),imaging services or software; PubMed count too small for fluidda (2 hits)
+,"Novosanis, ArFiCo Surgical",2026-12-20,no (literature-scan),Novosanis: no impersonal address shown on flanders.bio; ArFiCo: main activity education
