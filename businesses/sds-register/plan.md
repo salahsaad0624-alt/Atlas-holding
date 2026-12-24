@@ -66,8 +66,14 @@ Salah Saad
 |---|---|---|---|---|---|---|---|
 | Thu 17 Dec | 5 (batch 06) | 0 | 0 | 0 | 0 | 0 | 0 |
 | Sun 20 Dec | 5 sent; 3 more drafted in batch 07 (Brouwerij The Musketeers, Wobam, Henka) | 5 fu1 drafted (batch 07) | 0 | 0 | 0 | 0 | 0 |
+| Thu 24 Dec | 5 sent; batch 07 never sent; 12 drafted in batch 08 (batch 07's 3 + Calibra, Ernell, BENS Deli, Food for Freedom, Didess, Vermeiren Princeps, Safa Company, Kook, Borlix) | 5 fu1 drafted (batch 08) | 0 | 0 | 0 | 0 | 0 |
 
 ## Leads, 20 Dec 2026
 - Breweries and meat processors join the target group: they use caustic and acid cleaners, disinfectants and CO2 every day (assumed from the trade). The first three are in batch 07.
 - Lead supply is the limit. The Vlaams-Brabant list has no unscreened production firm left with a role address, and the Flanders list in the Claude Project holds few manufacturers (the 410 manufacturing rows are only on Salah's PC). Of 14 firms checked on 20 Dec (13 on companyweb.be, 1 on busibee.be), 5 are 5 to 60 FTE: 3 picked, 2 spares (D.S. Plastics: group not checked; Flowstore: use of hazardous products unknown); 9 too small or too big.
 - Brouwerij The Musketeers: the name says brewery, but its KBO main activity is beverage wholesale (NACE 46349); own brewing not checked.
+
+## Leads, 24 Dec 2026
+- 46 food and drink producers from the Flanders list in the Claude Project were checked on companyweb.be or busibee.be (2 sub-agents, pages returned by searches only): 13 in the 5 to 60 FTE range with own production likely, 9 of them in batch 08 (the batch was full at 15 new contacts), 4 kept as ready spares (Deschout Potatoes, Zuivelhoeve Keymeulen, City Roast, Donko's Koffie); details in `../order-intake/outbox/screened.csv`.
+- Meat, poultry, vegetable and prepared-meal plants come first: they clean with foam cleaners, descalers and disinfectants every day (assumed from the trade). Coffee roasters and wineries are weaker (few hazardous products, often under 5 FTE).
+- First emails in batch 08 carry one extra line: "Druk rond de feestdagen? Een antwoord begin januari is ook goed."

@@ -57,6 +57,7 @@ Follow-ups (doctrine of 3 Dec, applied from 6 Dec): every contact who has not an
 
 ## Shutdown rule
 This business went live on 1 Dec 2026, the day batch 1 was sent. If 30 days later (31 Dec 2026 to 2 Jan 2027; checked at the first run on or after that day, at the latest Sun 3 Jan 2027) there is no paying customer and no signed pilot, the CEO shuts it down and frees the slot (`CLAUDE.md` 6). If a lead then has a call booked or a proposal open, the CEO asks Salah, as the one question in the final message of the Sun 27 Dec run, whether it may stay live until 22 Jan. Only his answer in that chat counts; no answer by the Sun 3 Jan run means it shuts down.
+- **After shutdown (24 Dec decision):** a free test asked for in reply to one of our emails up to 15 Jan 2027 is still delivered, as the emails promise. No new outreach.
 
 ## Measures (checked every run)
 Emails sent, replies, free tests done, calls held, pilots signed, euros received.
@@ -89,5 +90,5 @@ Numbers: 37 first emails (35 delivered), 26 first follow-ups, 0 positive replies
 ## Change, Sun 20 Dec 2026
 - **Read as planned on 13 Dec:** the price-list ask (fu2p, 24 firms, 17 Dec) gave 2 negative replies and 0 positive in 3 days; batch 05's 3 new contacts gave 0 human replies in 6 days; the 5 v4 emails gave 0 replies in 3 days (Thu afternoon, Fri and a weekend). Totals: 45 first emails, 61 follow-ups, 0 positive.
 - **No new contacts from now on.** A firm mailed for the first time now would need a free test, a call and a signature before the 30-day limit (31 Dec to 3 Jan), across Christmas. Its 5 new contacts per batch go to the other tests.
-- **Due follow-ups still go out:** fu1 to the 5 v4 contacts and the last follow-up to batch 04's 8 (batch 07), the last follow-up to batch 05's 3 (Thu 24 Dec run); the last follow-up to the 5 v4 contacts in the Sun 27 Dec run, before the slot closes.
+- **Due follow-ups still go out:** fu1 to the 5 v4 contacts, the last follow-up to batch 04's 8 and to batch 05's 3, all in batch 08 (Thu 24 Dec run; batch 07 was never sent). The 5 v4 contacts get fu1 only: a last follow-up in the Sun 27 Dec run would come less than 5 days after it (24 Dec decision).
 - The Sun 27 Dec run prepares the shutdown; the slot closes at the Thu 31 Dec run unless a lead is mid-way (then the 27 Dec question to Salah, as above).

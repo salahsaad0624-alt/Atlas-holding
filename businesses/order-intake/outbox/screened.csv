@@ -263,3 +263,47 @@ kbo,company,checked_on,result,reason
 ,"Cefaly Technology, Beldico, iSTAR Medical",2026-12-20,excluded (literature-scan),Wallonia (French-speaking) and/or larger firms
 ,"fluidda, BeWell Innovations",2026-12-20,excluded (literature-scan),imaging services or software; PubMed count too small for fluidda (2 hits)
 ,"Novosanis, ArFiCo Surgical",2026-12-20,no (literature-scan),Novosanis: no impersonal address shown on flanders.bio; ArFiCo: main activity education
+0414.807.038,Calibra,2026-12-24,picked batch 08 (sds-register),poultry processing; 27.2 FTE in 2025 (companyweb.be); KBO info@; group not shown
+0419.704.944,Ernell,2026-12-24,picked batch 08 (sds-register),meat products; 44.5 FTE in 2025 (companyweb.be); KBO onthaal@; group not shown
+0456.684.809,BENS Deli,2026-12-24,picked batch 08 (sds-register),meat products; 21.7 FTE in 2025 (companyweb.be); KBO info@; group not shown
+0429.499.568,Food for Freedom (Hobbit),2026-12-24,picked batch 08 (sds-register),food production; 46.2 FTE in 2025 (companyweb.be); KBO info@hobbit.be; group not shown
+0457.914.234,Didess,2026-12-24,picked batch 08 (sds-register),biscuits and pastry; 34.1 FTE in 2025 (companyweb.be); KBO info@; group not shown
+0400.787.667,Vermeiren Princeps,2026-12-24,picked batch 08 (sds-register),"speculoos; 26.7 FTE in 2025 (companyweb.be); KBO info@; a Vermeiren Group (0887.199.216) seen in a search, link not checked"
+0773.716.639,Safa Company,2026-12-24,picked batch 08 (sds-register),"vegetable processing; 39.3 FTE (busibee.be, accounts to Dec 2025); KBO info@; building cleaning also registered"
+0477.843.279,Kook (Lunchtime),2026-12-24,picked batch 08 (sds-register),prepared meals; 15.3 FTE in 2025 (companyweb.be); KBO info@lunchtime.be
+0462.704.252,Borlix,2026-12-24,picked batch 08 (sds-register),animal feed; 11.2 FTE in 2024 (companyweb.be); KBO info@
+0764.914.680,Deschout Potatoes,2026-12-24,spare (sds-register),"potato processing (also road freight); 8.4 FTE in 2025 (busibee.be); KBO info@; a Deschout Agro Services exists, link not checked; left out only because batch 08 was full"
+0777.938.416,Zuivelhoeve Keymeulen,2026-12-24,spare (sds-register),"farm dairy; 9.7 FTE in 2024 (busibee.be); KBO email on another domain (kaasboerderij.be), same business not confirmed"
+0847.288.565,City Roast (MOK Coffee),2026-12-24,spare (sds-register),coffee roasting and cafes; 18.6 FTE in 2025 (companyweb.be); KBO office@; probably few hazardous products
+0418.455.228,Donko's Koffie,2026-12-24,spare (sds-register),coffee roasting; 5.8 FTE in 2025 (companyweb.be); probably few hazardous products
+0809.051.759,Food Blending,2026-12-24,spare (sds-register),"9.6 FTE in 2025 (companyweb.be); main activity shown as packaging, blending not confirmed"
+0450.769.292,Molens Descamps,2026-12-24,spare (sds-register),"flour mill; 4.6 FTE, year not shown (busibee.be): just under 5"
+0672.479.521,l'Heritage,2026-12-24,spare (sds-register),"ice cream; 5.5 FTE in 2025, 10.1 in 2022 (companyweb.be); also retail"
+0459.040.325,Belgian Bottling Company,2026-12-24,spare (sds-register),"3.8 FTE in 2025 (companyweb.be): under 5, growing"
+0405.119.807,Javana,2026-12-24,spare (sds-register),coffee; 4.1 FTE in 2025 (companyweb.be): under 5
+0751.854.126,La Finesse,2026-12-24,spare (sds-register),4.5 FTE in 2025 (companyweb.be): under 5; shown as eatery
+0400.191.910,Aldia,2026-12-24,excluded,"61.1 FTE in 2025 (companyweb.be) and trade name Zeelandia - Aldia: too big, possible group"
+0403.722.116,Paniflower,2026-12-24,excluded,108.4 FTE (busibee.be): too big
+0413.000.264,Inex,2026-12-24,excluded,430.3 FTE in 2025 (companyweb.be): too big
+0864.247.531,Star Meal,2026-12-24,excluded,152.8 FTE in 2025 (companyweb.be): too big
+0543.388.753,Medix Laboratoires,2026-12-24,excluded,65.1 FTE in 2025 (companyweb.be): too big
+0876.571.182,B.M.C. (Ucar),2026-12-24,excluded,3.3 FTE in 2025 (companyweb.be): too small
+0820.918.027,Manuservice,2026-12-24,excluded,1 FTE in 2025 (companyweb.be): too small
+0672.377.769,Deschildre K,2026-12-24,excluded,3.7 FTE in 2025 (companyweb.be): too small
+0768.825.958,Blue Seafood,2026-12-24,excluded,3 FTE in 2024 (busibee.be): too small; corporate director FP Food Partners CO
+0479.741.511,VDB Desserts,2026-12-24,excluded,"4.2 FTE in 2025, shown as wholesale (companyweb.be)"
+0749.711.713,Root4You,2026-12-24,excluded,"2.8 FTE in 2025, beverage wholesale (companyweb.be)"
+0762.954.290,Foodprepper,2026-12-24,excluded,1.1 FTE (companyweb.be): too small
+0404.840.584,Firma R. en J. Leysen,2026-12-24,excluded,3.2 FTE in 2024 (companyweb.be): too small
+,"Vigna, Belgian Spirits Company, Opius, Het Boerenerf, Koffie Kan, Cordon Coffee, nICE! Cream Consulting, Amy & Mary, Callas Confiture, Wijndomein 't Neerhof",2026-12-24,excluded,"0.3 to 3.3 FTE or no staff figure (companyweb.be, busibee.be): too small"
+,"D&V Solutions (Brouwerij De Sater), Craftails, Roonen Bergh, Sako Brewery",2026-12-24,excluded,no staff figure found (busibee.be): size unproven
+0458.952.035,Andocor,2026-12-24,picked batch 08 (literature-scan),"heart-surgery cannulas, own development and production (andocor.com/about); 38.1 FTE (busibee.be); info@ on own page"
+0633.612.215,Minze Health (Minze NV),2026-12-24,picked batch 08 (literature-scan),"home uroflowmetry and bladder diary, CE Im/I/IIa (support.minzehealth.com); 13.4 FTE in 2025 (companyweb.be); info@ on own home page"
+0506.642.480,Ergotrics,2026-12-24,spare (literature-scan),inflatable patient-positioning cushions; 1.8 FTE in 2024 (companyweb.be); info@ on own contact page; CE statement not read
+0449.866.303,Mondomed,2026-12-24,spare (literature-scan),"medical foam products; 20.3 FTE in 2024 (companyweb.be); family business (made-in.be, 9 Jun 2026); no impersonal address found"
+0401.005.027,Laboratoria Bota,2026-12-24,spare (literature-scan),orthopaedic braces; 37 FTE (busibee.be); contact page has only a form
+,Beltraum (Kortrijk),2026-12-24,spare (literature-scan),"proximal humerus implant; founded Dec 2022; size, KBO and address not found"
+0473.295.959,Flen Health Pharma,2026-12-24,excluded (literature-scan),"part of a group (Flen Health SA, Luxembourg)"
+0477.901.182,Rembrandt Medical,2026-12-24,excluded (literature-scan),"registered as wholesaler, 3.5 FTE"
+,"Medanex Clinic, Amynas",2026-12-24,excluded (literature-scan),Medanex: service firm; Amynas: no CE mark or address shown
+,"Byteflies, Luxilon Medical, Arthro ID",2026-12-24,to check (literature-scan),"seen in search results on 24 Dec, not checked"

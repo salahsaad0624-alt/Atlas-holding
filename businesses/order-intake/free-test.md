@@ -13,7 +13,7 @@ A lead replies with 1 to 5 orders (since batch 03 the ask is one order; transpor
    - Extract the orders into the output format below (`demo/make_demo.py` shows the format and the checks).
    - Draft the reply (`outbox/replies.md`, template B) with the Excel file attached. It goes into the next email batch; it is sent only after Salah's "send".
 4. In the run that sends the result: delete the scratchpad files and trash every message that carries the orders or the result file (trash_message). Gmail deletes Trash for good after 30 days. Log the date in `log.csv`.
-5. Orders whose result has not gone out within 30 days of arrival, and all order messages left at shutdown, are trashed in that run too (trash_message); log the date.
+5. Orders whose result has not gone out within 30 days of arrival, and all order messages left at shutdown except orders whose free test is still due (see below), are trashed in that run too (trash_message); log the date. After shutdown, a free test asked for in reply to one of our emails up to 15 Jan 2027 is still delivered (no new outreach); its order is trashed in the run that sends the result.
 
 ## Output format (one Excel file per lead, sheet "Orderregels")
 | Column | Rule |

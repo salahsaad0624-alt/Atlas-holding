@@ -16,7 +16,9 @@ A follow-up is a reply in the thread of the first email (Gmail reply tool,
 messageId = first_message_id, `to` set explicitly).
 Fields: new = kbo, name, legal, town, to, source, tpl; follow-up = kbo, name, to, first_message_id,
 first_subject, first_date (e.g. "1 december"), tpl. Extra fields: s1 = products; l1 = n, topic, title, journal, doi,
-search_date (default "17 december"); fu1l = n, topic, search_date (the count and date of the first email).
+search_date (required from batch 08); fu1l = n, topic, search_date (the count and date of the first email).
+s1, l1, fu1s and fu1l take an optional "holiday": true (from batch 08, 24 Dec 2026): one extra line that an answer early in January is fine.
+From batch 08 there is no default search_date: l1 and fu1l entries must name it (batch 06 used "17 december").
 From batch 06 one batch holds the new contacts of all live tests; "test" names the business.
 """
 import json, sys
@@ -88,7 +90,7 @@ Ik ben Salah, student farmacie in Leuven. Ik zet zulke bladen met AI om in één
 
 Probeer het gratis: stuur me als antwoord één veiligheidsinformatieblad door als pdf. Normaal krijgt u binnen twee werkdagen de ingevulde lijn terug in Excel, en u zit nergens aan vast. Liever eerst een voorbeeld zien? Antwoord dan gewoon "ja".
 
-Volgt een collega of een externe preventieadviseur dit op? Stuur deze mail dan gerust door.
+Volgt een collega of een externe preventieadviseur dit op? Stuur deze mail dan gerust door.{holiday_line}
 
 """ + SIGN,
     # l1 = literature scan for medical device makers (test 3, businesses/literature-scan)
@@ -102,7 +104,7 @@ Ik ben Salah, student farmacie in Leuven, met eerdere studies biomedische wetens
 
 Zal ik die {n} artikels gratis voor u screenen? Antwoord "ja", of noem een ander hulpmiddel. Normaal hebt u het bestand binnen twee werkdagen, en u zit nergens aan vast.
 
-Niet de juiste persoon? Stuur deze mail gerust door naar wie regulatory of kwaliteit opvolgt.
+Niet de juiste persoon? Stuur deze mail gerust door naar wie regulatory of kwaliteit opvolgt.{holiday_line}
 
 """ + SIGN,
     "fu1g": """Goedendag,
@@ -173,7 +175,7 @@ Een korte opvolging van mijn mail van {first_date} over de veiligheidsinformatie
 
 Stuur me als antwoord één blad door als pdf. Normaal krijgt u binnen twee werkdagen gratis de ingevulde lijn terug in Excel: product, leverancier, datum van het blad, H-zinnen, pictogrammen, bescherming en opslag, letterlijk overgenomen uit het blad. Liever eerst een voorbeeld? Antwoord dan gewoon "ja".
 
-Volgt een collega of een externe preventieadviseur dit op? Stuur deze mail dan gerust door. Druk voor de feestdagen? Een antwoord in januari is ook goed. Is het niets voor jullie, dan is een "nee" ook prima.
+Volgt een collega of een externe preventieadviseur dit op? Stuur deze mail dan gerust door.{holiday_line} Is het niets voor jullie, dan is een "nee" ook prima.
 
 """ + SIGN,
     "fu1l": """Goedendag,
@@ -182,7 +184,7 @@ Een korte opvolging van mijn mail van {first_date}. Ik bood aan om de {n} PubMed
 
 Antwoord "ja" en u krijgt het Excel-bestand normaal binnen twee werkdagen. U zit nergens aan vast.
 
-Niet de juiste persoon? Stuur deze mail gerust door naar wie regulatory of kwaliteit opvolgt. Druk voor de feestdagen? Een antwoord in januari is ook goed. Is het niets voor jullie, dan is een "nee" ook prima.
+Niet de juiste persoon? Stuur deze mail gerust door naar wie regulatory of kwaliteit opvolgt.{holiday_line} Is het niets voor jullie, dan is een "nee" ook prima.
 
 """ + SIGN,
 }
@@ -192,11 +194,16 @@ def subject(e):
     if e["tpl"].startswith("fu"):
         s = e["first_subject"]
         return s if s.lower().startswith("re:") else "Re: " + s
-    return SUBJECTS[e["tpl"]].format(**{"search_date": "17 december", **e})
+    return SUBJECTS[e["tpl"]].format(**e)
+
+
+def holiday(e):
+    # from batch 08 (24 Dec 2026): first emails sent in the holiday weeks carry one extra line
+    return " Druk rond de feestdagen? Een antwoord begin januari is ook goed." if e.get("holiday") else ""
 
 
 def body(e):
-    return BODIES[e["tpl"]].format(**{"search_date": "17 december", **e})
+    return BODIES[e["tpl"]].format(**{**e, "holiday_line": holiday(e)})
 
 
 out = [f"# Email batch {n}\n",
