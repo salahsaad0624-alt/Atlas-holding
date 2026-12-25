@@ -187,3 +187,9 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - **More leads for the live tests:** the Claude Project has a new doc, `claude/leads-flanders-manufacturers-2026-12.md`: 416 manufacturers and printers from the 15 Dec KBO list that were not in the first doc's 316. Left out: firms in `log.csv` or `screened.csv`, and names that suggest a subsidiary. Order: medical devices (8, NACE 325; some are opticians or dental labs), chemicals and pharma (19), plastics and printing (45), metal (87), wood, paper, stone and furniture (96), other (161). Size, group and legal form still to check per firm.
 - **Not uploaded:** the remaining wholesale and transport rows (order intake closes 31 Dec). They are still in the full csv on Salah's PC.
 - **State:** all scheduled tasks of Atlas Holding and Atlas Data that are switched on had a SUCCEEDED last run (scheduled-task list, 25 Dec). No email has left since 17 Dec 08:41 because batches 07 and 08 got no "send"; batch 08 still waits in the 24 Dec CEO chat.
+
+## Live chat with Salah, 25 Dec 2026, evening
+- Salah finds the CEO stiff, outdated and too bound by rules. A shorter job file was proposed to him in that chat; it is not in force until he approves it.
+- **New test prepared, nothing sent:** websites (`businesses/websites/plan.md`, preview maker in `tools/site-preview/`). Six firms with previews are shown to Salah in that chat: Geldhof, Callebaut maatwerk in metaal, Metaalwerken Claessen, Fraiponts, Jeroen Doens, Interieurbouw Deneef. Do not mail these six from a CEO run.
+- **Arithmetic to weigh:** published interested-reply rates for cold email are about 0.6% (Sales.co via apollo.io) to 1 to 3% (SmartReach, 2026). At 0.64%, 55 first emails give 0.35 interested replies. So 0 positive so far is what the numbers predict, and 30 emails per test is too few to judge an offer.
+- Apify Lead runs on Mondays only until 15 Feb (Salah's yes in chat, #35 in `apify-tools`).
