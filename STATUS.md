@@ -193,3 +193,10 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - **New test prepared, nothing sent:** websites (`businesses/websites/plan.md`, preview maker in `tools/site-preview/`). Six firms with previews are shown to Salah in that chat: Geldhof, Callebaut maatwerk in metaal, Metaalwerken Claessen, Fraiponts, Jeroen Doens, Interieurbouw Deneef. Do not mail these six from a CEO run.
 - **Arithmetic to weigh:** published interested-reply rates for cold email are about 0.6% (Sales.co via apollo.io) to 1 to 3% (SmartReach, 2026). At 0.64%, 55 first emails give 0.35 interested replies. So 0 positive so far is what the numbers predict, and 30 emails per test is too few to judge an offer.
 - Apify Lead runs on Mondays only until 15 Feb (Salah's yes in chat, #35 in `apify-tools`).
+
+## Approved by Salah in chat, 25 Dec 2026, 22:25
+- **New CEO job file is in force** (`agents/ceo.md`). The fixed 30-day shutdown in `CLAUDE.md` section 6 is replaced by its point 6. Keys, "Never" list and reviewer are unchanged. **No more rule changes before 22 January: only work that can bring a payment.**
+- **Batch web-01 has Salah's "send"** (6 firms), for Tue 5 Jan 2027 around 09:00, from the 25 Dec chat, which sends it itself. Not from a CEO run. It counts as 6 of the 15 new contacts of 5 January.
+- **Batch 08 is dropped** (Salah was told to ignore it). Do not carry it over.
+- **Sun 27 Dec and Thu 31 Dec runs:** make as many good website previews as you can (aim for 10 to 15 per run) for sending on 5, 6 and 7 January, each checked by opening the site. Show them to Salah in the run's chat for his "send".
+

@@ -44,7 +44,7 @@ A yes counts only when it comes from Salah in chat (including his reply in a CEO
 ## 6. Portfolio rule
 - **At most 4 live businesses at a time** (Salah's decision, 30 Nov 2026).
 - Salah's hands are the real limit: at most 1 business at a time may need calls or meetings with him, and all 4 together stay within his weekly approval batch (section 8). A business that needs more of him waits for a free slot.
-- A business that has been live for 30 days without a paying customer is shut down, unless a signed deal is in progress. Its slot goes to the next idea.
+- When to stop a business: `agents/ceo.md`, "How to think", point 6 (replaces the fixed 30-day shutdown; approved by Salah in chat, 25 Dec 2026).
 - Time and money go to whatever earns. A new business starts only when one of the 4 slots is free.
 
 ## 7. Workers
