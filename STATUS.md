@@ -203,4 +203,6 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 
 ## Work list for the 27 and 31 Dec runs (25 Dec 2026, late evening)
 - **93 more firms with a dead, parked or non-mobile website** are in the Claude Project doc `claude/website-prospects-2026-12.md` (861 sites scanned, cost about $0.11 of the free Apify credit). About 3 in 4 should be usable (6 of 8 checked by eye). Finding firms is no longer the limit: start at the top, open each site, make the previews.
-- Asked Salah whether the limit of 15 new contacts a day may go to 30 from 12 January if the first week has under 2% bounces and no complaints. Until he answers: 15.
+- **Daily limit, approved by Salah in chat (25 Dec, 23:16, "Okay" to the exact question):** 30 new contacts a day from 12 January, only if the week of 5 to 11 January brought at least 2 interested replies, under 2% bounces and no complaints. All three, counted from Gmail and written here with the numbers before anyone sends more than 15. Otherwise it stays 15. Every batch still needs his "send".
+- **Bounces are the hard one:** so far 3 of 55 first emails hit a dead mailbox (5.5%). With 50 to 75 emails, at most 1 may bounce. Mail firms with a working site or a live mail domain first.
+- **Previews needed:** 15 a day on 5, 6, 7, 8 and 11 January is 75; 6 are ready. Aim for 15 to 20 good ones per run (27 Dec, 31 Dec, 3 Jan, 7 Jan). Fewer good ones beat more weak ones.

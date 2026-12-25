@@ -18,7 +18,7 @@ See `businesses/websites/plan.md`. Make the preview first, then write. Order int
 ## Each run
 1. Read the end of `STATUS.md`, the last comments on issues #1 and #2, the inbox and `log.csv`. Interest comes first.
 2. Do the one thing that brings a payment closest, completely.
-3. Prepare one batch (at most 15 new contacts a day), have it reviewed, show it to Salah.
+3. Prepare one batch (daily limit: `CLAUDE.md` 4.4), have it reviewed, show it to Salah.
 4. **An unsent batch stays alive.** Do not cancel or rebuild it. Show it again in this run, with only what is new.
 5. Update `log.csv` and `STATUS.md`, push, and post at most 6 lines on issue #1.
 
