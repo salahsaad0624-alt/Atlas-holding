@@ -13,10 +13,11 @@ def dim(x1,y1,x2,y2,t):
     m=(y1+y2)/2; return f'<path d="M{x1-8} {y1}h16M{x1-8} {y2}h16M{x1} {y1}V{y2}"/><text transform="translate({x1-9} {m}) rotate(-90)" text-anchor="middle">{t}</text>'
 def draw(k):
     if k=='beam':
-        return f'<g class="k"><path d="M350 90H590V112H350zM350 368H590V390H350zM350 112V368M362 112V368"/><rect x="290" y="72" width="60" height="336"/><path d="M130 40V440M152 40V440M268 40V440M290 40V440"/><path d="M362 112L420 112L362 170zM362 368L420 368L362 310z"/></g><g class="k">{"".join(f"<circle cx=320 cy={y} r=9 /><path class=t d=M300,{y}h40M320,{y-20}v40 />" for y in (130,200,280,350))}</g><g class="d">{dim(130,466,290,466,"160")}{dim(350,430,590,430,"kolom / ligger")}{dim(620,90,620,390,"300")}</g><path class="a" d="M350 100L350 380"/>'
+        bolts=''.join(f'<path d="M262 {y-5}H326V{y+5}H262zM252 {y-11}h10v22h-10zM326 {y-11}h9v22h-9z"/>' for y in (128,196,284,352))
+        return f'<g class="k"><path d="M130 40V440M150 40V440M270 40V440M290 40V440"/><rect x="290" y="72" width="22" height="336"/><path d="M312 90H580V110H312M312 370H580V390H312M312 110H372L312 170M312 370H372L312 310"/>{bolts}</g><path class="a" d="M312 90V390"/><g class="t"><path d="M580 80q12 80 0 160t0 160"/></g><g class="d">{dim(130,466,290,466,"kolom")}{dim(312,430,580,430,"ligger")}</g>'
     if k=='window':
         g=''.join(f'<rect x="{x}" y="{y}" width="92" height="92"/>' for x in (160,264,368,472) for y in (60,164,268))
-        return f'<g class="k"><rect x="148" y="48" width="428" height="390"/>{g}<path d="M160 372H564V426H160z"/><path d="M362 48V438" /></g><g class="t"><path d="M264 60L160 217L264 372M472 60L564 217L472 372"/></g><path class="a" d="M348 232v40M376 232v40"/><g class="d">{dim(148,474,576,474,"op maat")}{dim(118,48,118,438,"op maat")}</g>'
+        return f'<g class="k"><rect x="148" y="48" width="428" height="390"/>{g}<path d="M160 372H564V426H160z"/><path d="M362 48V438" /></g><g class="t"><path d="M362 60L160 217L362 372M362 60L564 217L362 372"/></g><path class="a" d="M348 232v40M376 232v40"/><g class="d">{dim(148,474,576,474,"op maat")}{dim(118,48,118,438,"op maat")}</g>'
     if k=='hall':
         fr=''
         for i in range(5):
@@ -24,7 +25,7 @@ def draw(k):
         pur=''.join(f'<path d="M{x} {y}l208 -104"/>' for x,y in ((70,230),(110,214),(150,197),(190,181),(230,165),(270,181),(310,197),(350,214),(390,230),(390,325)))
         return f'<g class="t">{pur}</g><g class="k">{fr}<path d="M50 420H410L618 316"/></g><path class="a" d="M70 420V230L230 165L390 230V420"/><g class="d">{dim(70,452,390,452,"overspanning")}</g>'
     if k=='shaft':
-        return f'<g class="k"><path d="M60 200H150V280H60zM150 170H260V310H150zM260 130H300V350H260zM300 185H470V295H300zM470 210H560V270H470z"/><path d="M60 200l-10 10v60l10 10M560 210l10 8v44l-10 8"/><rect x="340" y="222" width="90" height="36" rx="18"/><path d="M280 130V110M280 350V370" /></g><g class="t"><path d="M20 240H610" stroke-dasharray="26 6 4 6"/><path d="M150 170l14 14v112l-14 14"/></g><path class="a" d="M260 130H300V350H260z"/><g class="d">{dim(60,410,150,410,"90")}{dim(150,410,300,410,"150")}{dim(300,410,560,410,"260 ±0,01")}<text x="312" y="122">⌀ 220 h6</text></g>'
+        return f'<g class="k"><path d="M60 200H150V280H60zM150 170H260V310H150zM260 130H300V350H260zM300 185H470V295H300zM470 210H560V270H470z"/><path d="M60 200l-10 10v60l10 10M560 210l10 8v44l-10 8"/><rect x="340" y="222" width="90" height="36" rx="18"/><path d="M280 130V110M280 350V370" /></g><g class="t"><path d="M20 240H610" stroke-dasharray="26 6 4 6"/><path d="M150 170l14 14v112l-14 14"/></g><path class="a" d="M260 130H300V350H260z"/><g class="d">{dim(60,410,150,410,"90")}{dim(150,410,300,410,"150")}{dim(300,410,560,410,"260")}<text x="312" y="122">⌀ 220</text></g>'
     sh=''.join(f'<path d="M{x} {y}h112"/>' for x in (76,204,460) for y in (110,170,230))
     bk=''.join(f'<path d="M{x0+i*9} {y}v-{34+(i*7)%16}h7v{34+(i*7)%16}"/>' for x0,y,n in ((82,110,9),(212,170,7),(466,110,8),(90,230,6),(470,230,9)) for i in range(n))
     return f'<g class="k"><path d="M56 40H592V56H56zM64 56V440H584V56M196 56V440M324 56V440M452 56V440M64 290H584M64 424H584"/>{sh}<rect x="336" y="68" width="104" height="210"/><path d="M130 290V424M258 290V424M388 290V424M518 290V424"/></g><g class="t">{bk}<path d="M336 68L440 173L336 278"/></g><path class="a" d="M120 345v24M140 345v24M248 345v24M268 345v24M378 345v24M398 345v24M508 345v24M528 345v24"/><g class="d">{dim(64,470,584,470,"exact op maat van de ruimte")}</g>'

@@ -13,7 +13,7 @@ Test prepared on 25 Dec 2026 in a live chat with Salah. Not live yet: nothing ha
 - **One sale is €550 received**, €438.50 after the €111.50 KBO registration (approval item 1).
 
 ## Case against it
-Many people sell websites by email, and a firm with a 2011 site has lived with it for years. The pool is thin: 6 good firms out of 133 checked so far, perhaps 15. Watch: interested replies per 30 previews.
+Many people sell websites by email, and a firm with a 2011 site has lived with it for years. The pool is thin: 6 good firms out of 133 checked so far, perhaps 15. Watch: interested replies per 30 previews. A "ja" after 5 January lands in Salah's exams (8 to 20 January), and going online or invoicing can need 15 to 30 minutes from him, so €550 by 22 January is possible but not likely. After the KBO fee it takes two sales to pass €500.
 
 ## How to make a batch
 1. Take firms with a role address from the Project docs `claude/leads-flanders-*.md` or `data/leads-all.csv`. Best trades: joinery, kitchens, metalwork, stone, windows, building. No haram clients.
@@ -27,6 +27,9 @@ Many people sell websites by email, and a firm with a 2011 site has lived with i
 2. Build the page from the preview and send a new picture.
 3. The customer or their web host uploads the files; agents never handle passwords. Salah may need 15 to 30 minutes if they want help (estimate).
 4. Approval item 1 on issue #2 (registration, VAT status) comes before any invoice.
+
+## Reviewer, 25 Dec 2026
+Batch web-01: FAIL with 8 findings, fixed the same evening (invented tolerances and service texts removed, bolts redrawn, Deneef's phone number added, hosting cost named). Texts: Claude Project, `claude/web-batch-01.md`.
 
 ## Next firms to look at
 Audit score 35 to 50, not looked at closely: deboekbinder.be, janssens-janssens.be, schrijnwerkgent.be, pamo-metaal.be, ramon.be, winkelinrichting.be, raesbornem.be, creato.be, vanhyfteramen.be. Did not load: laborex.be, mymp.be, precast-beton.be, grafwerken-vanuffelen.be.
