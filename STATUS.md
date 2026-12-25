@@ -200,3 +200,7 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - **Batch 08 is dropped** (Salah was told to ignore it). Do not carry it over.
 - **Sun 27 Dec and Thu 31 Dec runs:** make as many good website previews as you can (aim for 10 to 15 per run) for sending on 5, 6 and 7 January, each checked by opening the site. Show them to Salah in the run's chat for his "send".
 
+
+## Work list for the 27 and 31 Dec runs (25 Dec 2026, late evening)
+- **93 more firms with a dead, parked or non-mobile website** are in the Claude Project doc `claude/website-prospects-2026-12.md` (861 sites scanned, cost about $0.11 of the free Apify credit). About 3 in 4 should be usable (6 of 8 checked by eye). Finding firms is no longer the limit: start at the top, open each site, make the previews.
+- Asked Salah whether the limit of 15 new contacts a day may go to 30 from 12 January if the first week has under 2% bounces and no complaints. Until he answers: 15.
