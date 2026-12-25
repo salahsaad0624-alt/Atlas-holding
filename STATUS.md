@@ -94,7 +94,7 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - (Done 17 Dec: batch 06 sent.)
 - (Update 24 Dec: the inbox check ran normally on 21, 22 and 23 Dec, and this CEO run started on time. The item below stays only as history.)
 - **New, 20 Dec: scheduled tasks fail with "access denied".** These runs ended within seconds with that reason (scheduled-task list, read 20 Dec): inbox check Fri 18 Dec, this CEO run at 01:38 on 20 Dec (it ran only after a retry, from 17:47), Atlas Data Lead 17 Dec and Ops 19 Dec, and at least one non-company task on 20 Dec. Cause not shown. If the Mon 21 Dec inbox check fails too, replies wait for the CEO runs, and the emails' "normally within two working days" no longer holds: please open one failed run in the Claude app and check why.
-- **Still open (asked 20 Dec, 1 minute, your PC):** upload `C:\Users\Gamer\Atlas-holding\leads\leads-flanders-2026-12.csv` (the full 1,095-row KBO list, role addresses only) to the Claude Project "Online Business". Night runs cannot open company sites, so they run out of addresses; with that file they can check size on companyweb.be and fill batches again. Without it, the two tests get about 4 new contacts a run (estimate, from this run).
+- (Done 25 Dec: more leads are in the Claude Project, see "Check-up, 25 Dec 2026" below. Salah does not need to upload anything.)
 - Repo is still public (checked 17 Dec): switch it to private (GitHub, repo Settings, Danger Zone, Change visibility). The log names the firms we mail.
 - Google sent an account notice to the company mailbox on 13 Dec (key 2, yours): details in the 17 Dec run's chat.
 - (Done 15 Dec: the live session for a Flanders lead list. See "Update, 15 Dec 2026" below.)
@@ -182,3 +182,8 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - **Screening:** 3 sonnet sub-agents (pages returned by searches only): 46 food producers checked, 13 fit, 9 picked, 4 ready spares (Deschout Potatoes, Zuivelhoeve Keymeulen, City Roast, Donko's Koffie); device makers: 2 picked, 4 spares, 3 still to check. Details in `outbox/screened.csv`.
 - **Reviewer (opus):** FAIL in round 1 (batch 07 not marked cancelled; holiday line said "voor" and "januari"; the two-working-days promise over the holidays; free tests after the shutdown not covered; Minze topic and example; builder default date; Safa source), all fixed; PASS in round 2 (free-test.md step 5 wording and a docstring, fixed).
 - No new approval items. Item 1 on #2 stays open.
+
+## Check-up, 25 Dec 2026 (chat session, Salah asked how everyone is doing)
+- **More leads for the live tests:** the Claude Project has a new doc, `claude/leads-flanders-manufacturers-2026-12.md`: 416 manufacturers and printers from the 15 Dec KBO list that were not in the first doc's 316. Left out: firms in `log.csv` or `screened.csv`, and names that suggest a subsidiary. Order: medical devices (8, NACE 325; some are opticians or dental labs), chemicals and pharma (19), plastics and printing (45), metal (87), wood, paper, stone and furniture (96), other (161). Size, group and legal form still to check per firm.
+- **Not uploaded:** the remaining wholesale and transport rows (order intake closes 31 Dec). They are still in the full csv on Salah's PC.
+- **State:** all scheduled tasks of Atlas Holding and Atlas Data that are switched on had a SUCCEEDED last run (scheduled-task list, 25 Dec). No email has left since 17 Dec 08:41 because batches 07 and 08 got no "send"; batch 08 still waits in the 24 Dec CEO chat.
