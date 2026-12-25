@@ -4,6 +4,11 @@ The CEO keeps this list current: new ideas from each Sunday's exploration, with 
 
 Score (1 to 5 each, total out of 25): money before 22 Jan · reachable without Salah's time · uses our edge · starts at €0 · clean and legal.
 
+## Top 3 (Fri 25 Dec 2026, live chat with Salah, market study with real data)
+1. **Websites for firms whose address shows an empty page** (`businesses/websites/plan.md`): the current bet. 30 mails ready (6 approved, 24 wait for "send"); the rest of the 63 checked prospects is in the Claude Project (`claude/website-prospects-2026-12.md`).
+2. **Permit leads for building firms (#43).** 30 mails with a picture each wait for Salah's "send" (`businesses/bouwradar/plan.md`). A second test by mail, so it starts only with his yes.
+3. **New-branch leads (#44)**, only after #43 has shown that firms pay for leads.
+
 ## Live tests (Sun 20 Dec 2026)
 1. **AI order intake (#1)**, slot 1: no new contacts from 20 Dec (a firm mailed now cannot sign before the 30-day limit of 31 Dec to 3 Jan); only due follow-ups. Shutdown prepared at the Sun 27 Dec run.
 2. **Literature scans for medical device makers (#28)**, slot 3. 6 first emails after batch 07 (1 dead mailbox).
@@ -77,6 +82,15 @@ Next in line: #25 (order intake for small medical and parapharmacy wholesalers, 
 | 40 | Battery label and QR content sheet for importers | QR code on batteries from 18 Feb 2027 ([Bebat](https://www.bebat.be/en/academy/labelling), undated) | 1·3·1·4·2 = 11 | killed: legal-adjacent, suppliers provide it |
 | 41 | GPSR product-safety texts for webshops | GPSR applies since Dec 2024 (not re-checked); many Fiverr gigs | 1·3·1·5·2 = 12 | killed: crowded and legal-adjacent |
 | 42 | Work instructions (SOP) written from voice memos or photos, 5 pages | no deadline, no price found | 1·2·2·5·5 = 15 | killed: vague offer, no demand evidence |
+| 43 | Permit leads for demolition, earthworks and other building firms: which companies nearby asked for a permit, with name, address, distance and a phone number where public; €149 for three months | Own count, official open data, 25 Dec: about 1,000 requests by organisations a month in Flanders; a demolition firm has a median of 142 requests with demolition within 30 km since 1 Oct. Paid equivalents: from €800 a year ([Bouwberichten](https://bouwberichten.nl/)), €59 a month in the Netherlands ([Vergunningsradar](https://vergunningsradar.nl/)) | 3·4·4·5·4 = 20 | **prepared**, waits for "send" |
+| 44 | New-branch leads: existing firms that open a new branch (for sign makers, alarm and camera firms, cleaning, coffee) | Own count in the company register (KBO, 28 Oct 2026): 304 to 533 new branches a month in Flanders, Apr to Oct 2026 (October until the 27th), by firms older than two years; 234 to 422 of them by employers. No buyer asked yet | 2·4·4·5·4 = 19 | next, only if #43 sells |
+| 45 | One database of sales signals (permits, new branches, moves, new firms), sold per trade and region | Built from #43 and #44. Others can count the same public data; only address changes and closures are hard to rebuild afterwards | 1·4·5·5·4 = 19 | later (from February) |
+| 46 | Permit tool on the Apify Store | Apify Store search, 25 Dec: ten permit tools for the Netherlands and Flanders, each with 0 or 1 monthly users; the best US one has 18 | 1·5·2·5·5 = 18 on paper | killed: no users; both Flemish tools leave out the company name, which is what a builder pays for |
+| 47 | Finding firms without Peppol | Own test on 25 Dec, public Peppol lookup: 0 of 500 Flemish employers and 23 of 400 firms without staff were missing | n/a | killed, together with #6: nobody left to help |
+| 48 | Peppol market figures as a paid list | peppol-id.eu and peppolstatus.com show them free (seen 25 Dec) | n/a | killed |
+| 49 | Tender alerts for small firms | TenderWolf has a free plan and paid plans of €79 and €149 (search result, 25 Dec) | n/a | killed: good and partly free |
+| 50 | Websites for pharmacies | Their own association offers one and PharmaWebs exists (search results, 25 Dec); 67 of 2,629 pharmacies have a role address in KBO | n/a | killed |
+| 51 | Leads for estate agents and building managers | RealSmart already sells this (search result, 25 Dec) | n/a | killed |
 
 ## Own numbers (lens 5)
 29 cold emails sent (1 and 3 Dec), 2 bounced, 1 "stop", 0 positive. Too early to read (no follow-up sent yet). The real constraint this week was lead supply: of 93 firms screened on 6 Dec, 7 were picked (size and published address checked, order channel unverified for all; 2 picked despite doubts), and a second screen of 25 firms without a KBO address found no usable address (`order-intake/outbox/screened.csv`).
@@ -86,3 +100,6 @@ Next in line: #25 (order intake for small medical and parapharmacy wholesalers, 
 
 ## Own numbers (Sun 20 Dec)
 55 first emails over 3 offers (45 order intake, 5 of them with text v4; 5 safety sheets; 5 literature scan), 61 follow-ups (37 first, 24 last), 2 bounced, 1 dead mailbox, 5 negative, **0 positive** (Gmail, read 20 Dec 2026). Not one "ja" for any free sample since 1 Dec. The pattern across three different offers points at the channel or the sender as much as the offers: a cold Gmail from "a student in Leuven" to info@ boxes, in the weeks before Christmas. Not yet tested: a different sender framing, a warm channel (Salah's own network, LinkedIn notes: 16 prepared, 0 sent; all 16 pitch order intake, which closes 31 Dec, so a LinkedIn test would need new notes for the two live tests), or buyers who are already looking (marketplaces, which need an account: key 2).
+
+## What the register licence allows (read 25 Dec 2026)
+KBO Open Data may be reused for commercial work, but never its personal data for direct marketing ([FOD Economie](https://economiepr.belgium.be/nl/themas/ondernemingen/kruispuntbank-van/kruispuntbank-van-1)). So: legal persons and role addresses only, and no name of a director taken from the register in a first mail. This was the open question behind #9 and #10; they stay killed, because plain lists sell for cents.
