@@ -1,6 +1,6 @@
 # Websites for small firms with a broken or old site
 
-Test prepared on 25 Dec 2026 in a live chat with Salah. Not live yet: nothing has been sent. **30 mails are ready:** web-01 (6, approved for 5 January) and web-02 (24, waits for Salah's "send": 9 on 5 January, 15 on 6 January). Texts: Claude Project, `claude/web-batch-01.md` and `claude/web-batch-02.md`.
+Test prepared on 25 Dec 2026 in a live chat with Salah. Not live yet: nothing has been sent. **44 mails are ready:** web-01 (6, approved for 5 January), web-02 (24, waits for Salah's "send" in the 25 Dec chat: 9 on 5 January, 15 on 6 January) and web-03 (14, made 27 Dec, waits for his "send" in the 27 Dec CEO chat, for Tue 12 January). Texts: Claude Project, `claude/web-batch-01.md`, `claude/web-batch-02.md`, `claude/web-batch-03.md`.
 
 ## Offer
 - We make the new homepage first and send a picture of it (computer and phone) with the firm's own name and facts.
@@ -19,7 +19,7 @@ Many people sell websites by email, and a firm with a 2011 site has lived with i
 1. Take firms from the Project doc `claude/website-prospects-2026-12.md`, from the top; skip those in web-01, web-02 and `log.csv`. Each row has every fact you may use, so a night run does not need to open a site.
 2. Leave out: firms in a group, alcohol, gambling, meat that is not halal, firms far too big for a €625 page.
 3. Write one entry per firm in a json file **outside this repo** (it is public) and run `python3 tools/site-preview/make.py firms.json OUTDIR FONTDIR` (fonts: `npm i @fontsource/barlow-condensed @fontsource/barlow @fontsource/newsreader`). Fields: see `tools/site-preview/firms.json`.
-   - `draw`: truck (carries the firm's name), tipper, low, van, carrier, lift2 (garage), shaft2 (lift), bread, biscuit, timber, panel, pipes, cabinet (machines, electricity), pcb, pump, disc (car parts), anvil, beam, window, hall, shaft, cupboard (any other word).
+   - `draw`: truck (carries the firm's name), tipper, low, van, carrier, lift2 (garage), shaft2 (lift), bread, biscuit, timber, panel, pipes, cabinet (machines, electricity), pcb, pump, disc (car parts), anvil, brick (masonry), sacks (feed, grain), tray (instruments), boxes (neutral: products on shelves), beam, window, hall, shaft, cupboard (any other word). A drawing must not claim a product or service the row does not name (a pump means a filling station, dental tools mean dental products).
    - `style`: steel (light grey), road (full colour, needs `a2`), wood (dark, serif), sun (yellow, serif, needs `a2`).
 4. **Only facts.** Nothing that is not in the row or on the firm's own site: no "own workshop", no "fresh every day", no pick-up address, no years that are not there (1 January 1968 is a filler date in the register). Another trade name in the branch column can mean a second, working website: skip the firm until somebody has checked. No phone number: the page shows "Hier komt uw telefoonnummer" by itself, and the mail must say it too. Transport firms get a "Chauffeurs" line marked as a proposal.
 5. Look at every picture, computer and phone.
@@ -39,3 +39,6 @@ Batch web-01: FAIL with 8 findings, fixed the same evening (invented tolerances 
 
 ## Reviewer, 26 Dec 2026
 Batch web-02: FAIL in round 1 (a filler start year, a firm with a possible second website, missing bus numbers, missing phone numbers blamed on the old site, invented ordering by mail), all handled the same night; one firm replaced.
+
+## Reviewer, 27 Dec 2026
+Batch web-03 (14): FAIL in round 1 with 9 findings (send-day check, bounce week, "Prijsvraag", invented ordering, a dental drawing for a NACE label, conflicting data at Expedio, report and approval numbers), all fixed; PASS in round 2. Moved to Tue 12 January so a bounce does not count in the 5 to 11 January week. Texts: Claude Project, `claude/web-batch-03.md`.

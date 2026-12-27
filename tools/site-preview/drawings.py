@@ -81,3 +81,34 @@ def cabinet(f):
 def anvil(f):
     return f'<g class="k"><path d="M150 176H470Q560 176 600 206Q520 236 432 240Q396 262 400 300H440V336H210V300H250Q258 262 222 240Q160 236 150 176ZM232 336V356H418V336M206 356H444V430H206ZM60 430H610"/><path d="M196 176V146H262V176"/></g><path class="a" d="M150 176H470"/><g class="t"><path d="M206 392H444M250 356V430M400 356V430M300 176v-10h16v10"/><path d="M330 118L470 60M322 96l26 42 44 -20 -26 -42z"/></g>'
 KINDS = dict(truck=truck, tipper=tipper, low=low, van=van, lift2=lift2, carrier=carrier, bread=bread, biscuit=biscuit, shaft2=shaft2, pump=pump, disc=disc, pcb=pcb, timber=timber, panel=panel, pipes=pipes, cabinet=cabinet, anvil=anvil)
+def brick(f):
+    o = ''
+    for r in range(9):
+        y = 404 - r * 34; off = 0 if r % 2 == 0 else 37; stop = 560 - max(0, r - 4) * 74
+        if off: o += f'<rect class="h" x="58" y="{y}" width="33" height="30"/>'
+        for c in range(9):
+            x = 58 + off + c * 74
+            if x + 70 > stop: break
+            o += f'<rect class="h" x="{x}" y="{y}" width="70" height="30"/>'
+    lvl = '<rect class="h" x="96" y="78" width="300" height="24" rx="3"/><rect x="226" y="83" width="40" height="14" rx="7"/><circle cx="246" cy="90" r="4"/>'
+    trowel = '<path class="h" d="M470 150L604 112L586 196Z"/><path d="M470 150L586 196M526 166V120M526 120l-18 -46"/><rect class="h" x="496" y="52" width="22" height="46" rx="8" transform="rotate(-22 507 75)"/>'
+    return f'<g class="k">{o}<path d="M30 438H620"/>{lvl}{trowel}</g><path class="a" d="M226 90H266"/><g class="t"><path d="M96 66V116M396 66V116"/></g>'
+def sacks(f):
+    sk = lambda x, y: f'<path class="h" d="M{x} {y}Q{x-6} {y+40} {x+4} {y+62}H{x+124}Q{x+134} {y+40} {x+128} {y}Q{x+64} {y-12} {x} {y}Z"/><path d="M{x+18} {y+8}Q{x+64} {y+2} {x+110} {y+8}"/>'
+    s = ''.join(sk(x, y) for x, y in ((64, 318), (204, 318), (344, 318), (134, 250), (274, 250), (204, 182)))
+    pal = '<path d="M50 386H496V400H50ZM50 400V420H86V400M250 400V420H296V400M460 400V420H496V400"/>'
+    ear = lambda x: f'<path d="M{x} 420V180"/>' + ''.join(f'<path d="M{x} {y}q-16 -10 -18 -30q16 8 18 30zM{x} {y}q16 -10 18 -30q-16 8 -18 30z"/>' for y in (210, 238, 266, 294))
+    return f'<g class="k">{pal}{s}<path d="M20 420H630"/></g><g class="t">{ear(556)}{ear(598)}</g><path class="a" d="M50 386H496"/>'
+def tray(f):
+    t = '<rect class="h" x="70" y="88" width="510" height="316" rx="22"/><rect x="92" y="110" width="466" height="272" rx="12"/>'
+    grip = lambda y: ''.join(f'<path d="M{x} {y-5}v10"/>' for x in range(300, 420, 12))
+    mirror = '<circle class="h" cx="160" cy="164" r="30"/><circle cx="160" cy="164" r="21"/><path d="M190 160H214V168H190M214 158H510V170H214Z"/>'
+    probe = '<path d="M214 236H510V248H214ZM214 242H150Q128 242 126 226Q126 214 138 212M510 242H530Q546 242 546 258"/>'
+    tw = '<path d="M150 312L510 300V310L150 318M150 324L510 336V326L150 318"/>'
+    return f'<g class="k">{t}{mirror}{probe}{tw}</g><path class="a" d="M70 404H580"/><g class="t">{grip(164)}{grip(242)}<path d="M110 438H540"/></g>'
+def boxes(f):
+    rack = '<path d="M80 60V440M570 60V440M80 170H570M80 290H570M80 410H570M60 440H600"/>'
+    bx = lambda x, y, w, h: f'<rect class="h" x="{x}" y="{y-h}" width="{w}" height="{h}"/><path d="M{x} {y-h+18}H{x+w}M{x+w/2-14:.0f} {y-h}v18h28v-18"/>'
+    b = ''.join(bx(x, y, w, h) for x, y, w, h in ((100, 170, 120, 84), (234, 170, 96, 64), (344, 170, 136, 92), (100, 290, 150, 96), (264, 290, 110, 70), (388, 290, 160, 100), (110, 410, 100, 72), (224, 410, 170, 96), (408, 410, 140, 80)))
+    return f'<g class="k">{rack}{b}</g><path class="a" d="M80 410H570"/><g class="t"><path d="M80 60H570"/></g>'
+KINDS.update(brick=brick, sacks=sacks, tray=tray, boxes=boxes)

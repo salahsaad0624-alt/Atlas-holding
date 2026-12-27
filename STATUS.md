@@ -1,15 +1,17 @@
 # Atlas Holding: status
 
-Last update: 24 Dec 2026 (CEO Thursday run, started on time at 01:38 Belgian time).
+Last update: 27 Dec 2026 (CEO Sunday run, started on time at 01:38 Belgian time).
 
 ## Score
 | Goal | Received so far | Days left |
 |---|---|---|
-| €500 by 22 Jan 2027 | **€0** | 29 (from 24 Dec 2026) |
+| €500 by 22 Jan 2027 | **€0** | 26 (from 27 Dec 2026) |
 
 Only money that Salah confirms, or that a payment platform the company uses shows as paid out, counts.
 
-Honest outlook (CEO estimate, 24 Dec): **about 1 in 60**, down from 1 in 50. No email has gone out since 17 Dec (batch 07 got no "send"), the inbox has been empty since 17 Dec, and batch 08 lands in the holiday closures. The path is unchanged (two paying customers in early January, see below), but a positive reply now most likely comes from about 4 Jan, two days before the ~6 Jan order cutoff (estimate). What would raise it: "send" for batch 08 today, and the full KBO list on the Project (open items).
+Honest outlook (CEO estimate, 27 Dec): **about 1 in 15 if web-01, web-02, radar-01 and web-03 all go out; about 1 in 35 without web-02; below 1 in 100 with web-01 alone.** Sum: 44 website mails × 0.6% to 3% interested replies (published rates, see 25 Dec) = 0.26 to 1.3; at 1.5%, 49% for at least one, × 40% yes after interest × 40% online and paid by 22 Jan in the exams (both estimates) × 38 of 44 mails at €625 = 6.7%. One €625 sale leaves €513.50 after the €111.50 registration (with the VAT exemption for small firms); one €550 web-01 sale leaves €438.50, short. Radar is left out: one €149 sale leaves €37.50 after registration. The biggest lever is Salah's "send" for web-02 and radar-01 in the 25 Dec chat.
+
+Earlier outlook (CEO estimate, 24 Dec): **about 1 in 60**, down from 1 in 50. No email has gone out since 17 Dec (batch 07 got no "send"), the inbox has been empty since 17 Dec, and batch 08 lands in the holiday closures. The path is unchanged (two paying customers in early January, see below), but a positive reply now most likely comes from about 4 Jan, two days before the ~6 Jan order cutoff (estimate). What would raise it: "send" for batch 08 today, and the full KBO list on the Project (open items).
 
 Earlier outlook (CEO estimate, 20 Dec): **about 1 in 50**, down from about 1 in 30. 55 first emails and 61 follow-ups over three offers since 1 Dec gave 0 positive replies (5 negative). Order intake takes no new contacts any more (a pilot cannot be signed before its 30-day limit), the two tests have 8 and 6 contacts after batch 07, and firms close for Christmas from about 24 Dec (estimate). The realistic path left: at least two paying customers in early January, delivered and paid by 22 Jan: one €600 scan plus one €295 register (€783.50 after the €111.50 KBO registration) or three registers (€773.50). One scan alone (€488.50) or two registers (€478.50) fall just short. What would raise it: more verified leads for the two tests (see open items: the full KBO list on Salah's PC) and any positive reply.
 
@@ -24,10 +26,12 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 ## Slots (max 4 live)
 | # | Business | Status | Since | Needs Salah's meetings? |
 |---|---|---|---|---|
-| 1 | AI order intake for B2B wholesalers and producers, plus a transport-firm test (`businesses/order-intake/`) | Winding down: no new contacts from 20 Dec, only due follow-ups (batch 07 never sent; now in batch 08, 24 Dec); shutdown prepared Sun 27 Dec, closes at the Thu 31 Dec run unless a lead is mid-way; free tests asked for up to 15 Jan are still delivered. Sent: 15 on 1 Dec, 14 on 3 Dec (2 bounced, 1 "stop", 0 positive by 10 Dec). Batch 03 never sent; batch 04 (8 new + 26 first follow-ups) sent 10 Dec after Salah's go-ahead (replies since: Driesen "STOP", Claessens Koffie no). Batch 05 (3 new + 8 fu1) sent 14 Dec after Salah's "send". Batch 06 sent 17 Dec after Salah's "send" (5 new + 27 follow-ups). Course changes of 13 and 17 Dec: see Decisions | 1 Dec 2026 | Yes (the one meetings slot) |
-| 2 | Safety data sheets in one Excel register (`businesses/sds-register/`), €295 fixed | Test, live. 5 first emails sent (batch 06); 12 new and 5 fu1 drafted (batch 08) | 17 Dec 2026 | No |
-| 3 | Literature scans for medical device makers (`businesses/literature-scan/`), €600 fixed | Test, live. 5 first emails sent (batch 06), 1 of them to a dead mailbox (Gynetics); 3 new and 4 fu1 drafted (batch 08) | 17 Dec 2026 | No |
-| 4 | (free: best candidate #30, trial landscapes from ClinicalTrials.gov, waits for leads that can be checked) | | | |
+| 1 | Websites for small firms with a broken or empty site (`businesses/websites/`), €625 once (€550 in web-01) | Current bet (ceo.md, 25 Dec). 44 mails ready, 0 sent: web-01 (6, Salah's "send", 5 Jan ~09:00 from the 25 Dec chat), web-02 (24, waits for "send" in the 25 Dec chat), web-03 (14, waits for "send" in the 27 Dec CEO chat, Tue 12 Jan) | 25 Dec 2026 | No |
+| 2 | Permit leads for demolition and earthworks firms (`businesses/bouwradar/`), €149 once | 30 mails ready (radar-01), waits for "send" in the 25 Dec chat, for 7 and 8 Jan | 25 Dec 2026 | No |
+| 3 | (free) | | | |
+| 4 | (free) | | | |
+
+Closed for new mail (ceo.md, 25 Dec): order intake (since 1 Dec), SDS register and literature scans (since 17 Dec). 55 first emails and 61 follow-ups gave 0 positive and 5 negative replies; batch 08 was dropped by Salah on 25 Dec, so no more follow-ups go out. Anyone who replies is still answered; a free test asked for by 15 Jan is still delivered. No lead was mid-way, so the 27 Dec question about keeping order intake open falls away.
 
 ## Candidates already known
 1. **AI order intake for B2B wholesalers in Vlaams-Brabant** (Salah's own plan from October 2026; details in `research/order-intake-2026-10.md`).
@@ -83,9 +87,14 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 | 05 | 14 Dec 2026, about 13:41 Belgian time, after Salah's "send" in the 13 Dec run's chat; 11 of 11 accepted by Gmail | 3 (Good Meat, Dranken Van Eetvelde, Good'n Food: all publish an order address) | 8 (fu1 to batch 04's new contacts) | 0 by 17 Dec | 0 human replies by 17 Dec (Good Meat: automatic order confirmation) |
 | 06 | 17 Dec 2026, 08:39 to 08:41 Belgian time, after Salah's "send" in the 17 Dec run's chat; 42 of 42 accepted by Gmail | 15 (5 order intake, 5 SDS register, 5 literature scan) | 27 (24 fu2p, 3 fu1) | 0 by 20 Dec; 1 automatic "mailbox no longer monitored" (Gynetics) | by 20 Dec 17:50: 2 negative (Industrial Packaging Materials, Bausch Datacom, both to fu2p), 1 automatic (Gymna), 0 positive |
 | 07 | not sent: no "send" came in the 20 Dec run's chat; cancelled 24 Dec, contents moved to batch 08 | (4) | (22) | | |
-| 08 | drafted 24 Dec 2026, waits for Salah's "send" in the 24 Dec run's chat | 15 (12 SDS register, 3 literature scan) | 25 (14 fu1, 11 last) | | |
+| 08 | not sent: dropped by Salah in the 25 Dec chat | (15) | (25) | | |
+| web-01 | Salah's "send" in the 25 Dec chat, goes out Tue 5 Jan 2027 ~09:00 from that chat (scheduled task, needs his PC) | 6 | 0 | | |
+| web-02, radar-01 | wait for Salah's "send" in the 25 Dec chat (5 and 6 Jan; 7 and 8 Jan) | 24; 30 | 0 | | |
+| web-03 | made 27 Dec 2026, waits for Salah's "send" in the 27 Dec CEO chat, for Tue 12 Jan ~09:00 | 14 | 0 | | |
 
 ## Open items for Salah
+- **New, 27 Dec:** web-02 (24 mails) and radar-01 (30) still wait for your "send" in the 25 Dec chat; without them only web-01's 6 mails go out before 12 Jan. web-03 (14) waits for your "send" in the 27 Dec CEO chat.
+- **New, 27 Dec: approval item 3 on #2** (refill the prospect list: a live chat with your PC on scans 3,500 domains for about $0.45 of Atlas Data's free Apify credit, before 8 Jan).
 - Approval item 1 on #2 (get set up to invoice within a week of a customer's yes): open until a customer says yes. Item 2 (Gmail sender name) is done.
 - (Done 10 Dec: batch 04 sent. A "send" in the 6 Dec chat no longer counts: batch 03 is withdrawn and its emails are already out.)
 - If a firm replies with an order: say "send" in that day's inbox-check chat the same day. The emails promise the result normally within 2 working days, and batch 03 already waited 4 days for a "send".
@@ -205,8 +214,20 @@ Earlier outlook (CEO estimate, 6 Dec): **below 1 in 10**, down from about 1 in 1
 - **63 checked website prospects** are in the Claude Project doc `claude/website-prospects-2026-12.md` (replaces the raw 93: opened on 25 Dec, 30 dropped, most because the site works fine on a phone and our scanner was wrong; bug ticket #38 in `apify-tools`). 24 of them are used in web-02, 39 are left. Each row holds the facts a preview may use (name, address, phone, start year, activity, what the visitor sees, other branches), so **a night run can make previews without opening a site**. Order: firms with an empty hosting page first (they already pay for hosting), then old sites, last the addresses that do not exist. The live chat opens each site again on the day of sending.
 - **Daily limit, approved by Salah in chat (25 Dec, 23:16, "Okay" to the exact question):** 30 new contacts a day from 12 January, only if the week of 5 to 11 January brought at least 2 interested replies, under 2% bounces and no complaints. All three, counted from Gmail and written here with the numbers before anyone sends more than 15. Otherwise it stays 15. Every batch still needs his "send".
 - **Bounces are the hard one:** so far 3 of 55 first emails hit a dead mailbox (5.5%). With 50 to 75 emails, at most 1 may bounce. Mail firms with a working site or a live mail domain first.
-- **Week of 5 January, 60 of 75 places are filled:** web-01 (6, approved) and 9 of web-02 on 5 January, 15 of web-02 on 6 January, radar-01 on 7 and 8 January (15 each). web-02 and radar-01 wait for Salah's "send" in the 25 Dec chat, which sends them itself. **Still to make: 15 for 11 January, then 15 a day from 12 January.** That is the job of the runs of 27 Dec, 31 Dec, 3 and 7 Jan. Fewer good ones beat more weak ones.
+- **Week of 5 January, 60 of 75 places are filled:** web-01 (6, approved) and 9 of web-02 on 5 January, 15 of web-02 on 6 January, radar-01 on 7 and 8 January (15 each). web-02 and radar-01 wait for Salah's "send" in the 25 Dec chat, which sends them itself. **11 Jan: no first emails** (keeps the 5 to 11 Jan bounce count clean; changed 27 Dec on the reviewer's advice). **12 Jan: web-03 (14, waits for the 27 Dec "send"), so at most 1 more new contact that day. Still to make: 15 a day from 13 January.** That is the job of the runs of 31 Dec, 3 and 7 Jan. Fewer good ones beat more weak ones.
 - **Second test ready, nothing sent: permit leads** (`businesses/bouwradar/plan.md`, code in `tools/permit-radar/`, texts in the Claude Project `claude/radar-batch-01.md`). 30 mails, each with a map made for that firm. Waits for Salah's "send" in the 25 Dec chat, which sends it itself on 7 and 8 January. Do not mail these 30 firms from a CEO run. **Price of a website from web-02 on: €625** (one sale then leaves €513.50 after the €111.50 registration, with the VAT exemption for small firms), if Salah sends that batch.
 - **Bounce check before every first email:** the address stands on the firm's own site, or, if there is no site, the mail domain must be alive that day. The company register alone is not enough (3 of 55 bounced).
 - **Answers for a "ja"** on websites or permits: Claude Project, `claude/answers-ready-2026-12.md`. Drafts; each needs Salah's "send".
 - **Stopped on 25 Dec, with the reason** (`businesses/ideas.md` #46 to #51): Peppol help, Peppol figures, a permit tool on the Apify Store, tender alerts, pharmacy websites, leads for estate agents. Do not research them again.
+
+## Decisions, 27 Dec 2026 (CEO Sunday run)
+- **Inbox and Sent since 24 Dec 01:45:** nothing (Gmail anywhere incl. trash and spam, newer than 4 days and after 24 Dec; Sent after 18 Dec: empty; read 27 Dec about 01:45). Nothing has left the mailbox since 17 Dec 08:41. log.csv unchanged.
+- **Batch web-03: 14 website mails for Tue 12 Jan ~09:00**, waiting for Salah's "send" in this run's chat: AK&CO Services, DAL42, Discomat, Innovatieve Produkten (empty hosting or "in opbouw" page); Agri-Tech, AMD Logistics, Brandstoffen Dejagere, Euro Flanders Logistics, Eurotraffic, FFW Express, Maesen-Scheffers, PM-Trans, SVO Projects, Transport André Van Uytsel (web address does not exist, mail domain works on 25 Dec). Texts: Claude Project `claude/web-batch-03.md`; previews and `firms.json` in this run's scratchpad (outside the repo), rebuildable with `tools/site-preview/`.
+- **What Salah's "send" covers:** one wake-up of this chat on Tue 12 Jan at 09:00. It checks Gmail and log.csv (stop, earlier mail, at most 15 new that day), opens each site again (and the KBO for DAL42 and Innovatieve Produkten), and drops a firm it cannot check or whose site changed. If the checks are blocked (fetches wait for a permission nobody answers at night, as on 27 Dec), it pings Salah once to approve them; no approval, nothing is sent.
+- **Moved to 12 Jan, not 11 Jan:** 10 of the 14 have no website, so bounce risk is higher (3 of 55 bounced so far); mails of 12 Jan do not count in the 5 to 11 Jan week that decides the 30-a-day step.
+- **Facts:** previews use only the prospect row (KBO, 27 Oct 2026). Busibee.be (27 Dec): 12 of 14 found, none stopped or in a group, 1 to 12.1 FTE where shown. Web search: no second website for any of the 14. The sites could not be opened tonight (same fetch limit as before).
+- **Dropped or kept as spares (details in the Project doc):** Expedio (a directory lists a computer shop at another address with a landline), Celesta (now a lingerie shop), Vanderostyne (register page empty), Root4You (negative equity), plus 14 rows with another trade name or domain, a domain for sale, or too big. **7 spares left, each with a doubt: the prospect list runs out on 12 Jan.** Refill asked as approval item 3 on #2.
+- **Preview tool:** four new drawings (brick, sacks, tray, boxes); plan rule added that a drawing may not claim a product the row does not name.
+- **Reviewer (opus):** FAIL in round 1 (9 findings: send-day check, bounce week, "Prijsvraag", invented ordering at Discomat, a dental drawing for a NACE label, Expedio data conflict, report and approval numbers), all fixed; PASS in round 2 (5 text fixes, done).
+- **Exploration (Sunday):** spent on prospect supply instead of new ideas; no new business idea this week.
+- **Atlas Data:** Website Audit OK on 26 Dec; #38 (scanner calls sites "not mobile" by mistake) partly fixed on 26 Dec, 4 one.com sites still flagged (its STATUS.md). Not a slot.
