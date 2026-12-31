@@ -1,6 +1,6 @@
 # Websites for small firms with a broken or old site
 
-Test prepared on 25 Dec 2026 in a live chat with Salah. Not live yet: nothing has been sent. **44 mails are ready:** web-01 (6, approved for 5 January), web-02 (24, waits for Salah's "send" in the 25 Dec chat: 9 on 5 January, 15 on 6 January) and web-03 (14, made 27 Dec, waits for his "send" in the 27 Dec CEO chat, for Tue 12 January). Texts: Claude Project, `claude/web-batch-01.md`, `claude/web-batch-02.md`, `claude/web-batch-03.md`.
+Test prepared on 25 Dec 2026 in a live chat with Salah. Not live yet: nothing has been sent. **48 mails are ready:** web-01 (6, approved for 5 January), web-02 (24, waits for Salah's "send" in the 25 Dec chat: 9 on 5 January, 15 on 6 January), web-03 (14, made 27 Dec, waits for his "send" in the 27 Dec CEO chat, for Tue 12 January) and web-04 (4, made 31 Dec, waits for his "send" in the 31 Dec CEO chat, for Wed 13 January). Texts: Claude Project, `claude/web-batch-01.md` to `claude/web-batch-04.md`. **The prospect list is used up after web-04** (31 Dec); new prospects need a new scan (approval item 3 on issue #2).
 
 ## Offer
 - We make the new homepage first and send a picture of it (computer and phone) with the firm's own name and facts.
@@ -30,7 +30,7 @@ Many people sell websites by email, and a firm with a 2011 site has lived with i
 
 ## When someone says yes
 1. Send the ready answer (Claude Project, `claude/answers-ready-2026-12.md`): photos, changes, phone number, where the domain is. Salah's "send".
-2. Build the page from the preview and send a new picture.
+2. Build the page from the preview and send a new picture. The live page must also carry the legal name, legal form, seat and KBO number (reviewer note of 31 Dec: WVV art. 2:20; check before building).
 3. The customer or their web host uploads the files; agents never handle passwords. Salah may need 15 to 30 minutes if they want help (estimate).
 4. Approval item 1 on issue #2 (registration, VAT status) comes before any invoice.
 
@@ -42,3 +42,6 @@ Batch web-02: FAIL in round 1 (a filler start year, a firm with a possible secon
 
 ## Reviewer, 27 Dec 2026
 Batch web-03 (14): FAIL in round 1 with 9 findings (send-day check, bounce week, "Prijsvraag", invented ordering, a dental drawing for a NACE label, conflicting data at Expedio, report and approval numbers), all fixed; PASS in round 2. Moved to Tue 12 January so a bounce does not count in the 5 to 11 January week. Texts: Claude Project, `claude/web-batch-03.md`.
+
+## Reviewer, 31 Dec 2026
+Batch web-04 (4): FAIL in round 1 with 10 findings (Depannage Europe built without reading its live site, so dropped; send-day check gaps; exam-time ping; what "send" covers; P&F, PDV-Deuren and Duo Consult texts; address labels; left-out list), all fixed except the ping, which stays as one ignorable notification; PASS in round 2. Texts: Claude Project, `claude/web-batch-04.md`.
